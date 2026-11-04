@@ -1,0 +1,150 @@
+ 
+****************************************
+Report : area
+Design : riscv_core_dcache_top
+Version: V-2023.12-SP5
+Date   : Mon Sep 28 02:53:13 2026
+****************************************
+
+Library(s) Used:
+
+    saed32lvt_ss0p95v125c (File: /home/PRINEESH/BACKUP/myprojects/RISC_V/synthesis/inputs/saed32lvt_ss0p95v125c.db)
+    saed32hvt_ss0p95v125c (File: /home/PRINEESH/BACKUP/myprojects/RISC_V/synthesis/inputs/saed32hvt_ss0p95v125c.db)
+    saed32rvt_ss0p95v125c (File: /home/PRINEESH/BACKUP/myprojects/RISC_V/synthesis/inputs/saed32rvt_ss0p95v125c.db)
+
+Number of ports:                         6363
+Number of nets:                        447604
+Number of cells:                       439009
+Number of combinational cells:         304002
+Number of sequential cells:            134878
+Number of macros/black boxes:               0
+Number of buf/inv:                      56864
+Number of references:                       4
+
+Combinational area:             741741.629628
+Buf/Inv area:                   100286.242600
+Noncombinational area:          893188.100324
+Macro/Black Box area:                0.000000
+Net Interconnect area:         1437160.949055
+
+Total cell area:               1634929.729952
+Total area:                    3072090.679007
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area               Local cell area
+                                  ---------------------  -------------------------------- 
+Hierarchical cell                 Absolute      Percent  Combi-       Noncombi-    Black-
+                                  Total         Total    national     national     boxes   Design
+--------------------------------  ------------  -------  -----------  -----------  ------  -------------------------------------------------------------------------
+riscv_core_dcache_top             1634929.7300    100.0       2.0332       0.0000  0.0000  riscv_core_dcache_top
+u_l1_dcache                         13328.5823      0.8    5857.7651    7470.8172  0.0000  l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+u_main_memory                     1537027.8695     94.0  670702.7905  866325.0791  0.0000  main_memory_MEM_SIZE_WORDS4096_ADDR_WIDTH32_DATA_WIDTH32
+u_riscv_core                        84571.2450      5.2    2793.8051    3907.7182  0.0000  riscv_core
+u_riscv_core/add_784                  156.0444      0.0     156.0444       0.0000  0.0000  riscv_core_DW01_add_1
+u_riscv_core/add_799                  182.9837      0.0     182.9837       0.0000  0.0000  riscv_core_DW01_add_0
+u_riscv_core/add_81                   182.9837      0.0     182.9837       0.0000  0.0000  riscv_core_DW01_add_2
+u_riscv_core/u_alu                   2633.1860      0.2     934.4875       0.0000  0.0000  alu
+u_riscv_core/u_alu/add_15             156.0444      0.0     156.0444       0.0000  0.0000  alu_DW01_add_0_DW01_add_8
+u_riscv_core/u_alu/sll_17             515.1499      0.0     515.1499       0.0000  0.0000  alu_DW01_ash_0
+u_riscv_core/u_alu/sra_22             426.4536      0.0     426.4536       0.0000  0.0000  alu_DW_rash_0
+u_riscv_core/u_alu/srl_21             404.3431      0.0     404.3431       0.0000  0.0000  alu_DW_rash_1
+u_riscv_core/u_alu/sub_16             196.7075      0.0     196.7075       0.0000  0.0000  alu_DW01_sub_0_DW01_sub_10
+u_riscv_core/u_decoder                202.5528      0.0     202.5528       0.0000  0.0000  decoder
+u_riscv_core/u_forwarding             151.7240      0.0     151.7240       0.0000  0.0000  forwarding_unit
+u_riscv_core/u_hazard                  71.6686      0.0      71.6686       0.0000  0.0000  hazard_unit
+u_riscv_core/u_m_extension          27175.8720      1.7    1376.6981       0.0000  0.0000  m_extension
+u_riscv_core/u_m_extension/div_109
+                                     7954.7072      0.5    7954.7072       0.0000  0.0000  m_extension_DW_div_uns_3
+u_riscv_core/u_m_extension/mult_63
+                                     8269.8457      0.5    7822.2981       0.0000  0.0000  m_extension_DW02_mult_0
+u_riscv_core/u_m_extension/mult_63/FS_1
+                                      447.5476      0.0     447.5476       0.0000  0.0000  m_extension_DW01_add_0_DW01_add_9
+u_riscv_core/u_m_extension/rem_110
+                                     8364.6414      0.5    8364.6414       0.0000  0.0000  m_extension_DW_div_uns_2
+u_riscv_core/u_m_extension/sub_103
+                                      301.4148      0.0     301.4148       0.0000  0.0000  m_extension_DW01_sub_5
+u_riscv_core/u_m_extension/sub_127
+                                      315.3927      0.0     315.3927       0.0000  0.0000  m_extension_DW01_sub_6
+u_riscv_core/u_m_extension/sub_145
+                                      315.6468      0.0     315.6468       0.0000  0.0000  m_extension_DW01_sub_12
+u_riscv_core/u_m_extension/sub_98     277.5252      0.0     277.5252       0.0000  0.0000  m_extension_DW01_sub_7
+u_riscv_core/u_regfile              14890.8054      0.9    7831.7015    7059.1039  0.0000  regfile
+u_riscv_core/u_simd_accelerator     32221.9013      2.0     680.5976       0.0000  0.0000  simd_accelerator_top
+u_riscv_core/u_simd_accelerator/u_mac_engine
+                                    16694.9734      1.0     974.3881     227.7130  0.0000  simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[0].u_mac_lane
+                                     3608.5906      0.2     477.0283     227.7130  0.0000  simd_mac_lane_ACC_WIDTH32_0
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[0].u_mac_lane/add_96
+                                      160.8731      0.0     160.8731       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_0_DW01_add_0_DW01_add_7
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[0].u_mac_lane/mult_55
+                                      531.1610      0.0     442.4647       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_0_DW02_mult_0_DW02_mult_1
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[0].u_mac_lane/mult_55/FS_1
+                                       88.6963      0.0      88.6963       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_0_DW01_add_1_DW01_add_10
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[0].u_mac_lane/mult_59
+                                     1978.0027      0.1    1782.8201       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_0_DW02_mult_1_DW02_mult_8
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[0].u_mac_lane/mult_59/FS_1
+                                      195.1826      0.0     195.1826       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_0_DW01_add_2_DW01_add_17
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[0].u_mac_lane/sub_84
+                                      233.8125      0.0     233.8125       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_0_DW01_sub_0_DW01_sub_5
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[1].u_mac_lane
+                                     3610.6238      0.2     479.0614     227.7130  0.0000  simd_mac_lane_ACC_WIDTH32_3
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[1].u_mac_lane/add_96
+                                      160.8731      0.0     160.8731       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_3_DW01_add_0_DW01_add_6
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[1].u_mac_lane/mult_55
+                                      531.1610      0.0     442.4647       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_3_DW02_mult_0_DW02_mult_2
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[1].u_mac_lane/mult_55/FS_1
+                                       88.6963      0.0      88.6963       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_3_DW01_add_1_DW01_add_11
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[1].u_mac_lane/mult_59
+                                     1978.0027      0.1    1782.8201       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_3_DW02_mult_1_DW02_mult_3
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[1].u_mac_lane/mult_59/FS_1
+                                      195.1826      0.0     195.1826       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_3_DW01_add_2_DW01_add_12
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[1].u_mac_lane/sub_84
+                                      233.8125      0.0     233.8125       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_3_DW01_sub_0_DW01_sub_4
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[2].u_mac_lane
+                                     3608.5906      0.2     477.0283     227.7130  0.0000  simd_mac_lane_ACC_WIDTH32_2
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[2].u_mac_lane/add_96
+                                      160.8731      0.0     160.8731       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_2_DW01_add_0_DW01_add_5
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[2].u_mac_lane/mult_55
+                                      531.1610      0.0     442.4647       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_2_DW02_mult_0_DW02_mult_4
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[2].u_mac_lane/mult_55/FS_1
+                                       88.6963      0.0      88.6963       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_2_DW01_add_1_DW01_add_13
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[2].u_mac_lane/mult_59
+                                     1978.0027      0.1    1782.8201       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_2_DW02_mult_1_DW02_mult_5
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[2].u_mac_lane/mult_59/FS_1
+                                      195.1826      0.0     195.1826       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_2_DW01_add_2_DW01_add_14
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[2].u_mac_lane/sub_84
+                                      233.8125      0.0     233.8125       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_2_DW01_sub_0_DW01_sub_3
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[3].u_mac_lane
+                                     3608.5906      0.2     477.0283     227.7130  0.0000  simd_mac_lane_ACC_WIDTH32_1
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[3].u_mac_lane/add_96
+                                      160.8731      0.0     160.8731       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_1_DW01_add_0_DW01_add_4
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[3].u_mac_lane/mult_55
+                                      531.1610      0.0     442.4647       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_1_DW02_mult_0_DW02_mult_6
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[3].u_mac_lane/mult_55/FS_1
+                                       88.6963      0.0      88.6963       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_1_DW01_add_1_DW01_add_15
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[3].u_mac_lane/mult_59
+                                     1978.0027      0.1    1782.8201       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_1_DW02_mult_1_DW02_mult_7
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[3].u_mac_lane/mult_59/FS_1
+                                      195.1826      0.0     195.1826       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_1_DW01_add_2_DW01_add_16
+u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[3].u_mac_lane/sub_84
+                                      233.8125      0.0     233.8125       0.0000  0.0000  simd_mac_lane_ACC_WIDTH32_1_DW01_sub_0_DW01_sub_2
+u_riscv_core/u_simd_accelerator/u_mac_engine/add_0_root_add_0_root_add_186
+                                      156.0444      0.0     156.0444       0.0000  0.0000  simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64_DW01_add_1_DW01_add_18
+u_riscv_core/u_simd_accelerator/u_mac_engine/add_1_root_add_0_root_add_186
+                                      156.0444      0.0     156.0444       0.0000  0.0000  simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64_DW01_add_2_DW01_add_19
+u_riscv_core/u_simd_accelerator/u_mac_engine/add_230
+                                      156.0444      0.0     156.0444       0.0000  0.0000  simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64_DW01_add_0_DW01_add_3
+u_riscv_core/u_simd_accelerator/u_mac_engine/add_2_root_add_0_root_add_186
+                                      156.0444      0.0     156.0444       0.0000  0.0000  simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64_DW01_add_3_DW01_add_20
+u_riscv_core/u_simd_accelerator/u_mac_engine/sub_220
+                                      235.5915      0.0     235.5915       0.0000  0.0000  simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64_DW01_sub_1
+u_riscv_core/u_simd_accelerator/u_mac_engine/sub_226
+                                      196.7075      0.0     196.7075       0.0000  0.0000  simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64_DW01_sub_0
+u_riscv_core/u_simd_accelerator/u_vrf
+                                    14846.3302      0.9    7559.5133    7286.8169  0.0000  simd_vrf_NUM_REGS16_VEC_WIDTH64_ADDR_WIDTH4
+--------------------------------  ------------  -------  -----------  -----------  ------  -------------------------------------------------------------------------
+Total                                                    741741.6296  893188.1003  0.0000
+
+1

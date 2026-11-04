@@ -1,0 +1,13 @@
+flowchart TB
+    CPU["RISC-V Processor Core"]
+    SIMD["SIMD Accelerator"]
+    MAC["4-Lane SIMD MAC Engine"]
+    VRF["Vector Register File"]
+    CACHE["L1 Data Cache"]
+    MEM["Main Memory - 4096 Words"]
+
+    CPU <--> SIMD
+    SIMD --> MAC
+    SIMD <--> VRF
+    CPU <--> CACHE
+    CACHE <--> MEM

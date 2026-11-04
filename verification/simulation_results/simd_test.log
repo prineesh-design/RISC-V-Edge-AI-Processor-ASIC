@@ -1,0 +1,70 @@
+Command: /home/PRINEESH/BACKUP/myprojects/RISC_V/wrkdir/./simv -l simd_test.log
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version U-2023.03_Full64; Runtime version U-2023.03_Full64;  Sep  6 16:33 2026
+
+=================================================================
+       STARTING 4-LANE SIMD MAC ACCELERATOR TESTBENCH
+=================================================================
+
+--- TEST 1: Reset & Zero Verification ---
+  [PASS] Reset Lane 0 ACC                             : Got =           0 (0x00000000)
+  [PASS] Reset Lane 1 ACC                             : Got =           0 (0x00000000)
+  [PASS] Reset Lane 2 ACC                             : Got =           0 (0x00000000)
+  [PASS] Reset Lane 3 ACC                             : Got =           0 (0x00000000)
+  [PASS] Reset Dot Product ACC                        : Got =           0 (0x00000000)
+
+--- TEST 2: 4x8-bit Signed MAC across All 4 Lanes ---
+  [PASS] VMAC8 Lane 0 (+10 * +5)                      : Got =          50 (0x00000032)
+  [PASS] VMAC8 Lane 1 (+20 * -4)                      : Got =         -80 (0xffffffb0)
+  [PASS] VMAC8 Lane 2 (-15 * +3)                      : Got =         -45 (0xffffffd3)
+  [PASS] VMAC8 Lane 3 (-8  * -7)                      : Got =          56 (0x00000038)
+
+--- TEST 3: 4x8-bit Continuous Multi-Cycle Accumulation ---
+  [PASS] Accum Lane 0 (50 + 50)                       : Got =         100 (0x00000064)
+  [PASS] Accum Lane 1 (-80 + 50)                      : Got =         -30 (0xffffffe2)
+  [PASS] Accum Lane 2 (-45 + 50)                      : Got =           5 (0x00000005)
+  [PASS] Accum Lane 3 (56 + 50)                       : Got =         106 (0x0000006a)
+
+--- TEST 4: Signed Operand Quadrants (+x+, +x-, -x+, -x-) ---
+  [PASS] Quadrant (+x+) (+50 * +2)                    : Got =         100 (0x00000064)
+  [PASS] Quadrant (+x-) (+50 * -2)                    : Got =        -100 (0xffffff9c)
+  [PASS] Quadrant (-x+) (-50 * +2)                    : Got =        -100 (0xffffff9c)
+  [PASS] Quadrant (-x-) (-50 * -2)                    : Got =         100 (0x00000064)
+
+--- TEST 5: Zero Operand Corner Cases ---
+  [PASS] Zero (0 * 50)                                : Got =           0 (0x00000000)
+  [PASS] Zero (50 * 0)                                : Got =           0 (0x00000000)
+  [PASS] Zero (0 * 0)                                 : Got =           0 (0x00000000)
+  [PASS] Zero (0 * -50)                               : Got =           0 (0x00000000)
+  [PASS] All Zero Flags Set                           : Got = 1
+
+--- TEST 6: 4x16-bit Signed MAC with VRF ---
+  [PASS] VMAC16 Lane 0 (1000 * 20)                    : Got =       20000 (0x00004e20)
+  [PASS] VMAC16 Lane 1 (-500 * 40)                    : Got =      -20000 (0xffffb1e0)
+  [PASS] VMAC16 Lane 2 (1200 * -10)                   : Got =      -12000 (0xffffd120)
+  [PASS] VMAC16 Lane 3 (-300 * -30)                   : Got =        9000 (0x00002328)
+
+--- TEST 7: 4-Lane Dot Product Reduction (VDOT16) ---
+  [PASS] VDOT16 Reduction Sum                         : Got =       -3000 (0xfffff448)
+
+--- TEST 8: 5-Cycle Continuous Running MAC Loop ---
+  [PASS] 5-Cycle Accumulation Total                   : Got =          30 (0x0000001e)
+
+--- TEST 9: Overflow Detection & Saturation ---
+  [PASS] Preload Lane 0                               : Got =  2147483616 (0x7fffffe0)
+  [PASS] Positive Overflow Clamped (0x7FFFFFFF)       : Got =  2147483647 (0x7fffffff)
+  [PASS] Overflow Flag Asserted                       : Got = 1
+
+=================================================================
+                   SIMD ACCELERATOR TEST SUMMARY
+   Total Passed: 31 / 31
+   *** ALL 4-LANE SIMD MAC ACCELERATOR TESTS PASSED! ***
+=================================================================
+
+$finish called from file "../sim/testbench/simd_mac_tb.sv", line 366.
+$finish at simulation time               204000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 204000 ps
+CPU Time:      0.430 seconds;       Data structure size:   0.0Mb
+Sun Sep  6 16:33:44 2026

@@ -1,0 +1,244 @@
+Loading db file '/home/PRINEESH/BACKUP/myprojects/RISC_V/synthesis/inputs/saed32lvt_ss0p95v125c.db'
+Loading db file '/home/PRINEESH/BACKUP/myprojects/RISC_V/synthesis/inputs/saed32hvt_ss0p95v125c.db'
+Loading db file '/home/PRINEESH/BACKUP/myprojects/RISC_V/synthesis/inputs/saed32rvt_ss0p95v125c.db'
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -hier
+        -analysis_effort low
+Design : riscv_core_dcache_top
+Version: V-2023.12-SP5
+Date   : Mon Sep 28 02:54:32 2026
+****************************************
+
+
+Library(s) Used:
+
+    saed32lvt_ss0p95v125c (File: /home/PRINEESH/BACKUP/myprojects/RISC_V/synthesis/inputs/saed32lvt_ss0p95v125c.db)
+    saed32hvt_ss0p95v125c (File: /home/PRINEESH/BACKUP/myprojects/RISC_V/synthesis/inputs/saed32hvt_ss0p95v125c.db)
+    saed32rvt_ss0p95v125c (File: /home/PRINEESH/BACKUP/myprojects/RISC_V/synthesis/inputs/saed32rvt_ss0p95v125c.db)
+
+
+Operating Conditions: ss0p95v125c   Library: saed32hvt_ss0p95v125c
+Wire Load Model Mode: enclosed
+
+Design        Wire Load Model            Library
+------------------------------------------------
+riscv_core_dcache_top  2000000           saed32hvt_ss0p95v125c
+riscv_core             140000            saed32hvt_ss0p95v125c
+l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                       16000             saed32hvt_ss0p95v125c
+main_memory_MEM_SIZE_WORDS4096_ADDR_WIDTH32_DATA_WIDTH32
+                       2000000           saed32hvt_ss0p95v125c
+decoder                8000              saed32hvt_ss0p95v125c
+regfile                16000             saed32hvt_ss0p95v125c
+hazard_unit            ForQA             saed32hvt_ss0p95v125c
+forwarding_unit        ForQA             saed32hvt_ss0p95v125c
+alu                    8000              saed32hvt_ss0p95v125c
+m_extension            35000             saed32hvt_ss0p95v125c
+simd_accelerator_top   35000             saed32hvt_ss0p95v125c
+simd_vrf_NUM_REGS16_VEC_WIDTH64_ADDR_WIDTH4
+                       16000             saed32hvt_ss0p95v125c
+simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64
+                       35000             saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_0
+                       8000              saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_1
+                       8000              saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_2
+                       8000              saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_3
+                       8000              saed32hvt_ss0p95v125c
+riscv_core_DW01_add_0  ForQA             saed32hvt_ss0p95v125c
+riscv_core_DW01_add_1  ForQA             saed32hvt_ss0p95v125c
+riscv_core_DW01_add_2  ForQA             saed32hvt_ss0p95v125c
+simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64_DW01_add_0_DW01_add_3
+                       ForQA             saed32hvt_ss0p95v125c
+simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64_DW01_sub_0
+                       ForQA             saed32hvt_ss0p95v125c
+simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64_DW01_sub_1
+                       8000              saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_1_DW01_add_0_DW01_add_4
+                       ForQA             saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_1_DW01_sub_0_DW01_sub_2
+                       8000              saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_2_DW01_add_0_DW01_add_5
+                       ForQA             saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_2_DW01_sub_0_DW01_sub_3
+                       8000              saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_3_DW01_add_0_DW01_add_6
+                       ForQA             saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_3_DW01_sub_0_DW01_sub_4
+                       8000              saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_0_DW01_add_0_DW01_add_7
+                       ForQA             saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_0_DW01_sub_0_DW01_sub_5
+                       8000              saed32hvt_ss0p95v125c
+alu_DW_rash_0          8000              saed32hvt_ss0p95v125c
+alu_DW_rash_1          8000              saed32hvt_ss0p95v125c
+alu_DW01_ash_0         8000              saed32hvt_ss0p95v125c
+alu_DW01_sub_0_DW01_sub_10
+                       ForQA             saed32hvt_ss0p95v125c
+alu_DW01_add_0_DW01_add_8
+                       ForQA             saed32hvt_ss0p95v125c
+m_extension_DW02_mult_0
+                       16000             saed32hvt_ss0p95v125c
+m_extension_DW01_add_0_DW01_add_9
+                       8000              saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_0_DW02_mult_0_DW02_mult_1
+                       8000              saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_0_DW01_add_1_DW01_add_10
+                       ForQA             saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_3_DW02_mult_0_DW02_mult_2
+                       8000              saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_3_DW01_add_1_DW01_add_11
+                       ForQA             saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_3_DW02_mult_1_DW02_mult_3
+                       8000              saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_3_DW01_add_2_DW01_add_12
+                       ForQA             saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_2_DW02_mult_0_DW02_mult_4
+                       8000              saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_2_DW01_add_1_DW01_add_13
+                       ForQA             saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_2_DW02_mult_1_DW02_mult_5
+                       8000              saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_2_DW01_add_2_DW01_add_14
+                       ForQA             saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_1_DW02_mult_0_DW02_mult_6
+                       8000              saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_1_DW01_add_1_DW01_add_15
+                       ForQA             saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_1_DW02_mult_1_DW02_mult_7
+                       8000              saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_1_DW01_add_2_DW01_add_16
+                       ForQA             saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_0_DW02_mult_1_DW02_mult_8
+                       8000              saed32hvt_ss0p95v125c
+simd_mac_lane_ACC_WIDTH32_0_DW01_add_2_DW01_add_17
+                       ForQA             saed32hvt_ss0p95v125c
+simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64_DW01_add_1_DW01_add_18
+                       ForQA             saed32hvt_ss0p95v125c
+simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64_DW01_add_2_DW01_add_19
+                       ForQA             saed32hvt_ss0p95v125c
+simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64_DW01_add_3_DW01_add_20
+                       ForQA             saed32hvt_ss0p95v125c
+m_extension_DW01_sub_5 8000              saed32hvt_ss0p95v125c
+m_extension_DW_div_uns_2
+                       8000              saed32hvt_ss0p95v125c
+m_extension_DW01_sub_6 8000              saed32hvt_ss0p95v125c
+m_extension_DW_div_uns_3
+                       8000              saed32hvt_ss0p95v125c
+m_extension_DW01_sub_7 8000              saed32hvt_ss0p95v125c
+m_extension_DW01_sub_12
+                       8000              saed32hvt_ss0p95v125c
+
+
+Global Operating Voltage = 0.95 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+--------------------------------------------------------------------------------
+                                       Switch   Int      Leak     Total
+Hierarchy                              Power    Power    Power    Power    %
+--------------------------------------------------------------------------------
+riscv_core_dcache_top                    35.581 9.08e+04 6.43e+11 7.33e+05 100.0
+  u_main_memory (main_memory_MEM_SIZE_WORDS4096_ADDR_WIDTH32_DATA_WIDTH32)
+                                          4.117 8.81e+04 6.15e+11 7.03e+05  95.9
+  u_l1_dcache (l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32)
+                                          5.768  713.223 4.96e+09 5.68e+03   0.8
+  u_riscv_core (riscv_core)              25.717 1.86e+03 2.26e+10 2.45e+04   3.3
+    add_81 (riscv_core_DW01_add_2)     6.18e-02    0.414 4.04e+07   40.862   0.0
+    add_784 (riscv_core_DW01_add_1)    3.77e-02    0.186 3.29e+07   33.138   0.0
+    add_799 (riscv_core_DW01_add_0)    4.97e-02    0.339 4.02e+07   40.585   0.0
+    u_simd_accelerator (simd_accelerator_top)
+                                          9.964  808.108 7.85e+09 8.67e+03   1.2
+      u_mac_engine (simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64)
+                                          1.916  109.610 3.33e+09 3.44e+03   0.5
+        add_0_root_add_0_root_add_186 (simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64_DW01_add_1_DW01_add_18)
+                                       2.06e-04 4.46e-04 3.11e+07   31.081   0.0
+        add_1_root_add_0_root_add_186 (simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64_DW01_add_2_DW01_add_19)
+                                       7.05e-05 2.26e-04 3.11e+07   31.080   0.0
+        add_2_root_add_0_root_add_186 (simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64_DW01_add_3_DW01_add_20)
+                                       1.40e-04 7.57e-04 3.11e+07   31.082   0.0
+        sub_220 (simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64_DW01_sub_1)
+                                       7.02e-04 2.62e-03 6.24e+07   62.395   0.0
+        sub_226 (simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64_DW01_sub_0)
+                                       7.79e-04 1.53e-03 7.19e+07   71.885   0.0
+        add_230 (simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64_DW01_add_0_DW01_add_3)
+                                       2.63e-05 1.29e-04 3.11e+07   31.080   0.0
+        GEN_LANES[3].u_mac_lane (simd_mac_lane_ACC_WIDTH32_1)
+                                          0.305   21.875 6.77e+08  699.505   0.1
+          mult_59 (simd_mac_lane_ACC_WIDTH32_1_DW02_mult_1_DW02_mult_7)
+                                       7.14e-03 1.74e-02 2.86e+08  285.697   0.0
+          mult_55 (simd_mac_lane_ACC_WIDTH32_1_DW02_mult_0_DW02_mult_6)
+                                       2.13e-03 6.51e-03 6.60e+07   66.047   0.0
+          sub_84 (simd_mac_lane_ACC_WIDTH32_1_DW01_sub_0_DW01_sub_2)
+                                       1.92e-04 7.24e-04 6.16e+07   61.602   0.0
+          add_96 (simd_mac_lane_ACC_WIDTH32_1_DW01_add_0_DW01_add_4)
+                                       7.84e-06 3.52e-05 3.20e+07   32.037   0.0
+        GEN_LANES[2].u_mac_lane (simd_mac_lane_ACC_WIDTH32_2)
+                                          0.309   21.884 6.77e+08  699.561   0.1
+          mult_59 (simd_mac_lane_ACC_WIDTH32_2_DW02_mult_1_DW02_mult_5)
+                                       9.39e-03 2.30e-02 2.86e+08  285.711   0.0
+          mult_55 (simd_mac_lane_ACC_WIDTH32_2_DW02_mult_0_DW02_mult_4)
+                                       2.51e-03 7.62e-03 6.60e+07   66.050   0.0
+          sub_84 (simd_mac_lane_ACC_WIDTH32_2_DW01_sub_0_DW01_sub_3)
+                                       2.52e-04 1.09e-03 6.16e+07   61.602   0.0
+          add_96 (simd_mac_lane_ACC_WIDTH32_2_DW01_add_0_DW01_add_5)
+                                       4.36e-05 2.03e-04 3.20e+07   32.038   0.0
+        GEN_LANES[1].u_mac_lane (simd_mac_lane_ACC_WIDTH32_3)
+                                          0.308   21.891 6.79e+08  701.621   0.1
+          mult_59 (simd_mac_lane_ACC_WIDTH32_3_DW02_mult_1_DW02_mult_3)
+                                       9.34e-03 2.43e-02 2.86e+08  285.719   0.0
+          mult_55 (simd_mac_lane_ACC_WIDTH32_3_DW02_mult_0_DW02_mult_2)
+                                       2.88e-03 8.68e-03 6.60e+07   66.053   0.0
+          sub_84 (simd_mac_lane_ACC_WIDTH32_3_DW01_sub_0_DW01_sub_4)
+                                       1.42e-04 5.36e-04 6.16e+07   61.601   0.0
+          add_96 (simd_mac_lane_ACC_WIDTH32_3_DW01_add_0_DW01_add_6)
+                                       6.27e-06 2.82e-05 3.20e+07   32.037   0.0
+        GEN_LANES[0].u_mac_lane (simd_mac_lane_ACC_WIDTH32_0)
+                                          0.308   21.879 6.77e+08  699.647   0.1
+          mult_59 (simd_mac_lane_ACC_WIDTH32_0_DW02_mult_1_DW02_mult_8)
+                                       7.92e-03 1.84e-02 2.86e+08  285.697   0.0
+          mult_55 (simd_mac_lane_ACC_WIDTH32_0_DW02_mult_0_DW02_mult_1)
+                                       2.70e-03 8.09e-03 6.62e+07   66.186   0.0
+          sub_84 (simd_mac_lane_ACC_WIDTH32_0_DW01_sub_0_DW01_sub_5)
+                                       4.85e-04 1.80e-03 6.16e+07   61.603   0.0
+          add_96 (simd_mac_lane_ACC_WIDTH32_0_DW01_add_0_DW01_add_7)
+                                       1.25e-05 5.64e-05 3.20e+07   32.038   0.0
+      u_vrf (simd_vrf_NUM_REGS16_VEC_WIDTH64_ADDR_WIDTH4)
+                                          7.401  698.039 4.33e+09 5.03e+03   0.7
+    u_m_extension (m_extension)           0.714    1.932 6.19e+09 6.19e+03   0.8
+      sub_145 (m_extension_DW01_sub_12)
+                                       9.49e-03 2.82e-02 8.20e+07   82.078   0.0
+      sub_98 (m_extension_DW01_sub_7)  8.13e-03 2.43e-02 3.84e+07   38.455   0.0
+      sub_103 (m_extension_DW01_sub_5) 1.02e-02 3.34e-02 7.85e+07   78.500   0.0
+      sub_127 (m_extension_DW01_sub_6) 1.66e-02 7.75e-02 7.80e+07   78.044   0.0
+      div_109 (m_extension_DW_div_uns_3)
+                                          0.270    0.751 2.08e+09 2.08e+03   0.3
+      rem_110 (m_extension_DW_div_uns_2)
+                                          0.281    0.805 2.18e+09 2.18e+03   0.3
+      mult_63 (m_extension_DW02_mult_0)
+                                       7.33e-02    0.145 1.34e+09 1.34e+03   0.2
+    u_alu (alu)                           0.414    0.853 4.42e+08  443.636   0.1
+      add_15 (alu_DW01_add_0_DW01_add_8)
+                                       9.23e-03 4.54e-02 3.15e+07   31.556   0.0
+      sub_16 (alu_DW01_sub_0_DW01_sub_10)
+                                       9.37e-02    0.232 7.18e+07   72.080   0.0
+      sll_17 (alu_DW01_ash_0)          7.36e-02    0.118 8.60e+07   86.207   0.0
+      srl_21 (alu_DW_rash_1)           5.50e-02 2.74e-02 2.55e+07   25.596   0.0
+      sra_22 (alu_DW_rash_0)           5.50e-02 2.40e-02 2.12e+07   21.318   0.0
+    u_forwarding (forwarding_unit)        0.232    1.023 3.65e+07   37.754   0.0
+    u_hazard (hazard_unit)                0.137    0.438 2.66e+06    3.231   0.0
+    u_regfile (regfile)                   7.857  676.555 5.39e+09 6.08e+03   0.8
+    u_decoder (decoder)                   0.283    0.548 4.42e+07   45.032   0.0
+1

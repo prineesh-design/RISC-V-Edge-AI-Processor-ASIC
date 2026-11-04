@@ -1,0 +1,33 @@
+ 
+****************************************
+Report : reference
+Design : riscv_core_dcache_top
+Version: V-2023.12-SP5
+Date   : Mon Sep 28 02:54:54 2026
+****************************************
+
+Attributes:
+    b - black box (unknown)
+   bo - allows boundary optimization
+    d - dont_touch
+   mo - map_only
+    h - hierarchical
+    n - noncombinational
+    r - removable
+    s - synthetic operator
+    u - contains unmapped logic
+
+Reference          Library       Unit Area   Count    Total Area   Attributes
+-----------------------------------------------------------------------------
+OR2X1_LVT          saed32lvt_ss0p95v125c
+                                  2.033152       1      2.033152  
+l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                              13328.582257       1  13328.582257  h, n
+main_memory_MEM_SIZE_WORDS4096_ADDR_WIDTH32_DATA_WIDTH32
+                              1537027.869517
+                                                 1  1537027.869517
+                                                                  h, n
+riscv_core                    84571.245025       1  84571.245025  h, n
+-----------------------------------------------------------------------------
+Total 4 references                                  1634929.729952
+1

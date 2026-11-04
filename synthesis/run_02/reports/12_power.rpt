@@ -1,0 +1,66 @@
+ 
+****************************************
+Report : power
+        -hier
+        -analysis_effort low
+Design : riscv_core_dcache_top
+Version: V-2023.12-SP5
+Date   : Sat Oct  3 03:31:05 2026
+****************************************
+
+
+Library(s) Used:
+
+    saed32hvt_ss0p95v125c (File: /home/PRINEESH/BACKUP/myprojects/RISC_V/synthesis_02/inputs/saed32hvt_ss0p95v125c.db)
+    saed32rvt_ss0p95v125c (File: /home/PRINEESH/BACKUP/myprojects/RISC_V/synthesis_02/inputs/saed32rvt_ss0p95v125c.db)
+    saed32lvt_ss0p95v125c (File: /home/PRINEESH/BACKUP/myprojects/RISC_V/synthesis_02/inputs/saed32lvt_ss0p95v125c.db)
+
+
+Operating Conditions: ss0p95v125c   Library: saed32hvt_ss0p95v125c
+Wire Load Model Mode: enclosed
+
+Design        Wire Load Model            Library
+------------------------------------------------
+riscv_core_dcache_top  2000000           saed32hvt_ss0p95v125c
+riscv_core             70000             saed32hvt_ss0p95v125c
+l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                       16000             saed32hvt_ss0p95v125c
+main_memory_MEM_SIZE_WORDS4096_ADDR_WIDTH32_DATA_WIDTH32
+                       2000000           saed32hvt_ss0p95v125c
+regfile                16000             saed32hvt_ss0p95v125c
+m_extension            16000             saed32hvt_ss0p95v125c
+simd_accelerator_top   35000             saed32hvt_ss0p95v125c
+simd_vrf_NUM_REGS16_VEC_WIDTH64_ADDR_WIDTH4
+                       16000             saed32hvt_ss0p95v125c
+simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64
+                       16000             saed32hvt_ss0p95v125c
+
+
+Global Operating Voltage = 0.95 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+--------------------------------------------------------------------------------
+                                       Switch   Int      Leak     Total
+Hierarchy                              Power    Power    Power    Power    %
+--------------------------------------------------------------------------------
+riscv_core_dcache_top                    30.379 6.61e+04 2.61e+10 9.23e+04 100.0
+  u_main_memory (main_memory_MEM_SIZE_WORDS4096_ADDR_WIDTH32_DATA_WIDTH32)
+                                          0.977 6.40e+04 2.49e+10 8.90e+04  96.4
+  u_l1_dcache (l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32)
+                                          5.620  529.122 2.39e+08  773.244   0.8
+  u_riscv_core (riscv_core)              23.788 1.48e+03 9.42e+08 2.44e+03   2.6
+    u_simd_accelerator (simd_accelerator_top)
+                                          9.305  599.961 4.26e+08 1.04e+03   1.1
+      u_mac_engine (simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64)
+                                          1.583   81.499 1.79e+08  262.360   0.3
+      u_vrf (simd_vrf_NUM_REGS16_VEC_WIDTH64_ADDR_WIDTH4)
+                                          7.077  518.424 2.38e+08  763.151   0.8
+    u_m_extension (m_extension)           0.981   85.918 1.47e+08  233.457   0.3
+    u_regfile (regfile)                   6.267  502.206 2.15e+08  723.929   0.8
+1

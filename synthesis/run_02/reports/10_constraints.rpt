@@ -1,0 +1,31 @@
+ 
+****************************************
+Report : constraint
+        -all_violators
+Design : riscv_core_dcache_top
+Version: V-2023.12-SP5
+Date   : Sat Oct  3 03:30:48 2026
+****************************************
+
+
+   max_capacitance
+
+                             Required        Actual
+   Net                      Capacitance    Capacitance       Slack
+   -----------------------------------------------------------------
+   mem_wdata[2]                 8.00           8.98          -0.98  (VIOLATED)
+   mem_wdata[1]                 8.00           8.35          -0.35  (VIOLATED)
+
+   -----------------------------------------------------------------
+   Total                      2                  -1.33  
+
+   max_leakage_power
+
+                             Required        Actual
+   Design                   Leakage Power  Leakage Power     Slack
+   -----------------------------------------------------------------
+   riscv_core_dcache_top        0.00       29161879552.00 -29161879552.00
+                                                                    (VIOLATED)
+
+
+1

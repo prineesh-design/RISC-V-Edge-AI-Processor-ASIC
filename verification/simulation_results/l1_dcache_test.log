@@ -1,0 +1,45 @@
+Command: /home/PRINEESH/BACKUP/myprojects/RISC_V/wrkdir/./simv -l l1_dcache_test.log
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version U-2023.03_Full64; Runtime version U-2023.03_Full64;  Sep  6 16:34 2026
+
+========================================================
+STARTING L1 DATA CACHE VERIFICATION TEST SUITE
+========================================================
+
+[PASS] TEST 1: Reset Ready Signal Verification | Expected: 0x00000001, Actual: 0x00000001
+[PASS] TEST 2: First Read (Cache Miss -> Memory Refill) | Expected: 0x10001000, Actual: 0x10001000
+[PASS] TEST 3: Second Read Same Address (Cache Hit) | Expected: 0x10001000, Actual: 0x10001000
+[PASS] TEST 4: Write Address (Main Memory Write-Through Check) | Expected: 0xdeadbeef, Actual: 0xdeadbeef
+[PASS] TEST 5: Read-After-Write (Cache Hit returning written data) | Expected: 0xdeadbeef, Actual: 0xdeadbeef
+[PASS] TEST 6A: Multiple Addresses Read (0x1004) | Expected: 0x11112222, Actual: 0x11112222
+[PASS] TEST 6B: Multiple Addresses Read (0x1008) | Expected: 0x33334444, Actual: 0x33334444
+[PASS] TEST 6C: Multiple Addresses Read (0x100C) | Expected: 0x55556666, Actual: 0x55556666
+[PASS] TEST 7A: Line 0 Concurrent Read Check | Expected: 0xdeadbeef, Actual: 0xdeadbeef
+[PASS] TEST 7B: Line 1 Concurrent Read Check | Expected: 0x11112222, Actual: 0x11112222
+[PASS] TEST 8A: Cache Line Eviction & Replacement Read (0x2000) | Expected: 0xcafebabe, Actual: 0xcafebabe
+[PASS] TEST 8B: Cache Line Evicted Line Re-fetch (0x1000) | Expected: 0xdeadbeef, Actual: 0xdeadbeef
+[PASS] TEST 9: Post-Reset Read (Valid Bit Cleared -> Re-fetch) | Expected: 0xdeadbeef, Actual: 0xdeadbeef
+[PASS] TEST 10A: Boundary Address Read (0x0000_0000) | Expected: 0xaaaa5555, Actual: 0xaaaa5555
+[PASS] TEST 10B: Boundary Address Read (0x0000_0FFC) | Expected: 0x5555aaaa, Actual: 0x5555aaaa
+[PASS] TEST 11A: Back-to-Back Read 1 (Hit) | Expected: 0xaaaa5555, Actual: 0xaaaa5555
+[PASS] TEST 11B: Back-to-Back Read 2 (Hit) | Expected: 0x5555aaaa, Actual: 0x5555aaaa
+[PASS] TEST 12A: Back-to-Back Write Verification 1 | Expected: 0x12345678, Actual: 0x12345678
+[PASS] TEST 12B: Back-to-Back Write Verification 2 | Expected: 0x87654321, Actual: 0x87654321
+
+========================================================
+FINAL VERIFICATION RESULTS
+========================================================
+TOTAL TESTS : 19
+PASSED      : 19
+FAILED      : 0
+========================================================
+
+ALL L1 DATA CACHE TESTS PASSED
+
+$finish called from file "../sim/testbench/l1_dcache_tb.sv", line 300.
+$finish at simulation time              1255000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 1255000 ps
+CPU Time:      0.430 seconds;       Data structure size:   0.0Mb
+Sun Sep  6 16:34:54 2026

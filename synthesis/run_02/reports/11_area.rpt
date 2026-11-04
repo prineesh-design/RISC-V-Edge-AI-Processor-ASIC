@@ -1,0 +1,55 @@
+ 
+****************************************
+Report : area
+Design : riscv_core_dcache_top
+Version: V-2023.12-SP5
+Date   : Sat Oct  3 03:30:57 2026
+****************************************
+
+Library(s) Used:
+
+    saed32hvt_ss0p95v125c (File: /home/PRINEESH/BACKUP/myprojects/RISC_V/synthesis_02/inputs/saed32hvt_ss0p95v125c.db)
+    saed32rvt_ss0p95v125c (File: /home/PRINEESH/BACKUP/myprojects/RISC_V/synthesis_02/inputs/saed32rvt_ss0p95v125c.db)
+    saed32lvt_ss0p95v125c (File: /home/PRINEESH/BACKUP/myprojects/RISC_V/synthesis_02/inputs/saed32lvt_ss0p95v125c.db)
+
+Number of ports:                         1558
+Number of nets:                        390867
+Number of cells:                       388116
+Number of combinational cells:         253066
+Number of sequential cells:            135042
+Number of macros/black boxes:               0
+Number of buf/inv:                      13278
+Number of references:                       4
+
+Combinational area:             644956.986830
+Buf/Inv area:                    25512.753964
+Noncombinational area:          894344.963834
+Macro/Black Box area:                0.000000
+Net Interconnect area:         2734804.949673
+
+Total cell area:               1539301.950663
+Total area:                    4274106.900336
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area               Local cell area
+                                  ---------------------  -------------------------------- 
+Hierarchical cell                 Absolute      Percent  Combi-       Noncombi-    Black-
+                                  Total         Total    national     national     boxes   Design
+--------------------------------  ------------  -------  -----------  -----------  ------  --------------------------------------------------------
+riscv_core_dcache_top             1539301.9507    100.0       2.0332       0.0000  0.0000  riscv_core_dcache_top
+u_l1_dcache                         12555.4762      0.8    5129.3884    7426.0878  0.0000  l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+u_main_memory                     1462222.3625     95.0  595897.2834  866325.0791  0.0000  main_memory_MEM_SIZE_WORDS4096_ADDR_WIDTH32_DATA_WIDTH32
+u_riscv_core                        64522.0788      4.2    6560.2191    3906.7016  0.0000  riscv_core
+u_riscv_core/u_m_extension          11239.0100      0.7   10036.4006    1202.6094  0.0000  m_extension
+u_riscv_core/u_regfile              13662.0191      0.9    6602.9153    7059.1039  0.0000  regfile
+u_riscv_core/u_simd_accelerator     29154.1290      1.9     591.6472       0.0000  0.0000  simd_accelerator_top
+u_riscv_core/u_simd_accelerator/u_mac_engine
+                                    14237.4009      0.9   13098.8357    1138.5651  0.0000  simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64
+u_riscv_core/u_simd_accelerator/u_vrf
+                                    14325.0808      0.9    7038.2639    7286.8169  0.0000  simd_vrf_NUM_REGS16_VEC_WIDTH64_ADDR_WIDTH4
+--------------------------------  ------------  -------  -----------  -----------  ------  --------------------------------------------------------
+Total                                                    644956.9868  894344.9638  0.0000
+
+1

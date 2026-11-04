@@ -1,0 +1,757 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay min
+        -max_paths 20
+Design : riscv_core_dcache_top
+Version: V-2023.12-SP5
+Date   : Sat Oct  3 03:30:46 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: ss0p95v125c   Library: saed32hvt_ss0p95v125c
+Wire Load Model Mode: enclosed
+
+  Startpoint: u_l1_dcache/req_addr_q_reg[7]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_l1_dcache/tag_array_reg[6][1]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_l1_dcache/req_addr_q_reg[7]/CLK (DFFARX2_LVT)         0.00 #     0.00 r
+  u_l1_dcache/req_addr_q_reg[7]/Q (DFFARX2_LVT)           0.16       0.16 f
+  u_l1_dcache/U676/Y (AO22X1_HVT)                         0.10       0.26 f
+  u_l1_dcache/tag_array_reg[6][1]/D (DFFARX1_HVT)         0.00       0.26 f
+  data arrival time                                                  0.26
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.20       0.20
+  u_l1_dcache/tag_array_reg[6][1]/CLK (DFFARX1_HVT)       0.00       0.20 r
+  library hold time                                       0.03       0.23
+  data required time                                                 0.23
+  --------------------------------------------------------------------------
+  data required time                                                 0.23
+  data arrival time                                                 -0.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: u_l1_dcache/req_addr_q_reg[7]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_l1_dcache/tag_array_reg[4][1]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_l1_dcache/req_addr_q_reg[7]/CLK (DFFARX2_LVT)         0.00 #     0.00 r
+  u_l1_dcache/req_addr_q_reg[7]/Q (DFFARX2_LVT)           0.16       0.16 f
+  u_l1_dcache/U678/Y (AO22X1_HVT)                         0.10       0.26 f
+  u_l1_dcache/tag_array_reg[4][1]/D (DFFARX1_HVT)         0.00       0.26 f
+  data arrival time                                                  0.26
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.20       0.20
+  u_l1_dcache/tag_array_reg[4][1]/CLK (DFFARX1_HVT)       0.00       0.20 r
+  library hold time                                       0.03       0.23
+  data required time                                                 0.23
+  --------------------------------------------------------------------------
+  data required time                                                 0.23
+  data arrival time                                                 -0.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: u_l1_dcache/req_addr_q_reg[7]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_l1_dcache/tag_array_reg[2][1]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_l1_dcache/req_addr_q_reg[7]/CLK (DFFARX2_LVT)         0.00 #     0.00 r
+  u_l1_dcache/req_addr_q_reg[7]/Q (DFFARX2_LVT)           0.16       0.16 f
+  u_l1_dcache/U680/Y (AO22X1_HVT)                         0.10       0.26 f
+  u_l1_dcache/tag_array_reg[2][1]/D (DFFARX1_HVT)         0.00       0.26 f
+  data arrival time                                                  0.26
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.20       0.20
+  u_l1_dcache/tag_array_reg[2][1]/CLK (DFFARX1_HVT)       0.00       0.20 r
+  library hold time                                       0.03       0.23
+  data required time                                                 0.23
+  --------------------------------------------------------------------------
+  data required time                                                 0.23
+  data arrival time                                                 -0.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: u_l1_dcache/req_addr_q_reg[7]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_l1_dcache/tag_array_reg[0][1]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_l1_dcache/req_addr_q_reg[7]/CLK (DFFARX2_LVT)         0.00 #     0.00 r
+  u_l1_dcache/req_addr_q_reg[7]/Q (DFFARX2_LVT)           0.16       0.16 f
+  u_l1_dcache/U682/Y (AO22X1_HVT)                         0.10       0.26 f
+  u_l1_dcache/tag_array_reg[0][1]/D (DFFARX1_HVT)         0.00       0.26 f
+  data arrival time                                                  0.26
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.20       0.20
+  u_l1_dcache/tag_array_reg[0][1]/CLK (DFFARX1_HVT)       0.00       0.20 r
+  library hold time                                       0.03       0.23
+  data required time                                                 0.23
+  --------------------------------------------------------------------------
+  data required time                                                 0.23
+  data arrival time                                                 -0.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: u_l1_dcache/req_addr_q_reg[9]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_l1_dcache/tag_array_reg[6][3]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_l1_dcache/req_addr_q_reg[9]/CLK (DFFARX2_LVT)         0.00 #     0.00 r
+  u_l1_dcache/req_addr_q_reg[9]/Q (DFFARX2_LVT)           0.16       0.16 f
+  u_l1_dcache/U723/Y (AO22X1_HVT)                         0.10       0.26 f
+  u_l1_dcache/tag_array_reg[6][3]/D (DFFARX1_HVT)         0.00       0.26 f
+  data arrival time                                                  0.26
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.20       0.20
+  u_l1_dcache/tag_array_reg[6][3]/CLK (DFFARX1_HVT)       0.00       0.20 r
+  library hold time                                       0.03       0.23
+  data required time                                                 0.23
+  --------------------------------------------------------------------------
+  data required time                                                 0.23
+  data arrival time                                                 -0.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: u_l1_dcache/req_addr_q_reg[9]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_l1_dcache/tag_array_reg[4][3]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_l1_dcache/req_addr_q_reg[9]/CLK (DFFARX2_LVT)         0.00 #     0.00 r
+  u_l1_dcache/req_addr_q_reg[9]/Q (DFFARX2_LVT)           0.16       0.16 f
+  u_l1_dcache/U725/Y (AO22X1_HVT)                         0.10       0.26 f
+  u_l1_dcache/tag_array_reg[4][3]/D (DFFARX1_HVT)         0.00       0.26 f
+  data arrival time                                                  0.26
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.20       0.20
+  u_l1_dcache/tag_array_reg[4][3]/CLK (DFFARX1_HVT)       0.00       0.20 r
+  library hold time                                       0.03       0.23
+  data required time                                                 0.23
+  --------------------------------------------------------------------------
+  data required time                                                 0.23
+  data arrival time                                                 -0.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: u_l1_dcache/req_addr_q_reg[9]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_l1_dcache/tag_array_reg[2][3]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_l1_dcache/req_addr_q_reg[9]/CLK (DFFARX2_LVT)         0.00 #     0.00 r
+  u_l1_dcache/req_addr_q_reg[9]/Q (DFFARX2_LVT)           0.16       0.16 f
+  u_l1_dcache/U727/Y (AO22X1_HVT)                         0.10       0.26 f
+  u_l1_dcache/tag_array_reg[2][3]/D (DFFARX1_HVT)         0.00       0.26 f
+  data arrival time                                                  0.26
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.20       0.20
+  u_l1_dcache/tag_array_reg[2][3]/CLK (DFFARX1_HVT)       0.00       0.20 r
+  library hold time                                       0.03       0.23
+  data required time                                                 0.23
+  --------------------------------------------------------------------------
+  data required time                                                 0.23
+  data arrival time                                                 -0.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: u_l1_dcache/req_addr_q_reg[9]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_l1_dcache/tag_array_reg[0][3]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_l1_dcache/req_addr_q_reg[9]/CLK (DFFARX2_LVT)         0.00 #     0.00 r
+  u_l1_dcache/req_addr_q_reg[9]/Q (DFFARX2_LVT)           0.16       0.16 f
+  u_l1_dcache/U729/Y (AO22X1_HVT)                         0.10       0.26 f
+  u_l1_dcache/tag_array_reg[0][3]/D (DFFARX1_HVT)         0.00       0.26 f
+  data arrival time                                                  0.26
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.20       0.20
+  u_l1_dcache/tag_array_reg[0][3]/CLK (DFFARX1_HVT)       0.00       0.20 r
+  library hold time                                       0.03       0.23
+  data required time                                                 0.23
+  --------------------------------------------------------------------------
+  data required time                                                 0.23
+  data arrival time                                                 -0.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: u_l1_dcache/req_addr_q_reg[10]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_l1_dcache/tag_array_reg[4][4]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_l1_dcache/req_addr_q_reg[10]/CLK (DFFARX2_LVT)        0.00 #     0.00 r
+  u_l1_dcache/req_addr_q_reg[10]/Q (DFFARX2_LVT)          0.16       0.16 f
+  u_l1_dcache/U741/Y (AO22X1_HVT)                         0.10       0.26 f
+  u_l1_dcache/tag_array_reg[4][4]/D (DFFARX1_HVT)         0.00       0.26 f
+  data arrival time                                                  0.26
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.20       0.20
+  u_l1_dcache/tag_array_reg[4][4]/CLK (DFFARX1_HVT)       0.00       0.20 r
+  library hold time                                       0.03       0.23
+  data required time                                                 0.23
+  --------------------------------------------------------------------------
+  data required time                                                 0.23
+  data arrival time                                                 -0.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: u_l1_dcache/req_addr_q_reg[10]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_l1_dcache/tag_array_reg[2][4]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_l1_dcache/req_addr_q_reg[10]/CLK (DFFARX2_LVT)        0.00 #     0.00 r
+  u_l1_dcache/req_addr_q_reg[10]/Q (DFFARX2_LVT)          0.16       0.16 f
+  u_l1_dcache/U743/Y (AO22X1_HVT)                         0.10       0.26 f
+  u_l1_dcache/tag_array_reg[2][4]/D (DFFARX1_HVT)         0.00       0.26 f
+  data arrival time                                                  0.26
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.20       0.20
+  u_l1_dcache/tag_array_reg[2][4]/CLK (DFFARX1_HVT)       0.00       0.20 r
+  library hold time                                       0.03       0.23
+  data required time                                                 0.23
+  --------------------------------------------------------------------------
+  data required time                                                 0.23
+  data arrival time                                                 -0.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: u_l1_dcache/req_addr_q_reg[10]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_l1_dcache/tag_array_reg[0][4]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_l1_dcache/req_addr_q_reg[10]/CLK (DFFARX2_LVT)        0.00 #     0.00 r
+  u_l1_dcache/req_addr_q_reg[10]/Q (DFFARX2_LVT)          0.16       0.16 f
+  u_l1_dcache/U745/Y (AO22X1_HVT)                         0.10       0.26 f
+  u_l1_dcache/tag_array_reg[0][4]/D (DFFARX1_HVT)         0.00       0.26 f
+  data arrival time                                                  0.26
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.20       0.20
+  u_l1_dcache/tag_array_reg[0][4]/CLK (DFFARX1_HVT)       0.00       0.20 r
+  library hold time                                       0.03       0.23
+  data required time                                                 0.23
+  --------------------------------------------------------------------------
+  data required time                                                 0.23
+  data arrival time                                                 -0.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: u_l1_dcache/req_addr_q_reg[11]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_l1_dcache/tag_array_reg[4][5]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_l1_dcache/req_addr_q_reg[11]/CLK (DFFARX2_LVT)        0.00 #     0.00 r
+  u_l1_dcache/req_addr_q_reg[11]/Q (DFFARX2_LVT)          0.16       0.16 f
+  u_l1_dcache/U757/Y (AO22X1_HVT)                         0.10       0.26 f
+  u_l1_dcache/tag_array_reg[4][5]/D (DFFARX1_HVT)         0.00       0.26 f
+  data arrival time                                                  0.26
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.20       0.20
+  u_l1_dcache/tag_array_reg[4][5]/CLK (DFFARX1_HVT)       0.00       0.20 r
+  library hold time                                       0.03       0.23
+  data required time                                                 0.23
+  --------------------------------------------------------------------------
+  data required time                                                 0.23
+  data arrival time                                                 -0.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: u_l1_dcache/req_addr_q_reg[11]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_l1_dcache/tag_array_reg[2][5]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_l1_dcache/req_addr_q_reg[11]/CLK (DFFARX2_LVT)        0.00 #     0.00 r
+  u_l1_dcache/req_addr_q_reg[11]/Q (DFFARX2_LVT)          0.16       0.16 f
+  u_l1_dcache/U759/Y (AO22X1_HVT)                         0.10       0.26 f
+  u_l1_dcache/tag_array_reg[2][5]/D (DFFARX1_HVT)         0.00       0.26 f
+  data arrival time                                                  0.26
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.20       0.20
+  u_l1_dcache/tag_array_reg[2][5]/CLK (DFFARX1_HVT)       0.00       0.20 r
+  library hold time                                       0.03       0.23
+  data required time                                                 0.23
+  --------------------------------------------------------------------------
+  data required time                                                 0.23
+  data arrival time                                                 -0.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: u_l1_dcache/req_addr_q_reg[11]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_l1_dcache/tag_array_reg[0][5]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_l1_dcache/req_addr_q_reg[11]/CLK (DFFARX2_LVT)        0.00 #     0.00 r
+  u_l1_dcache/req_addr_q_reg[11]/Q (DFFARX2_LVT)          0.16       0.16 f
+  u_l1_dcache/U761/Y (AO22X1_HVT)                         0.10       0.26 f
+  u_l1_dcache/tag_array_reg[0][5]/D (DFFARX1_HVT)         0.00       0.26 f
+  data arrival time                                                  0.26
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.20       0.20
+  u_l1_dcache/tag_array_reg[0][5]/CLK (DFFARX1_HVT)       0.00       0.20 r
+  library hold time                                       0.03       0.23
+  data required time                                                 0.23
+  --------------------------------------------------------------------------
+  data required time                                                 0.23
+  data arrival time                                                 -0.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: u_l1_dcache/req_addr_q_reg[12]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_l1_dcache/tag_array_reg[4][6]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_l1_dcache/req_addr_q_reg[12]/CLK (DFFARX2_LVT)        0.00 #     0.00 r
+  u_l1_dcache/req_addr_q_reg[12]/Q (DFFARX2_LVT)          0.16       0.16 f
+  u_l1_dcache/U773/Y (AO22X1_HVT)                         0.10       0.26 f
+  u_l1_dcache/tag_array_reg[4][6]/D (DFFARX1_HVT)         0.00       0.26 f
+  data arrival time                                                  0.26
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.20       0.20
+  u_l1_dcache/tag_array_reg[4][6]/CLK (DFFARX1_HVT)       0.00       0.20 r
+  library hold time                                       0.03       0.23
+  data required time                                                 0.23
+  --------------------------------------------------------------------------
+  data required time                                                 0.23
+  data arrival time                                                 -0.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: u_l1_dcache/req_addr_q_reg[12]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_l1_dcache/tag_array_reg[2][6]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_l1_dcache/req_addr_q_reg[12]/CLK (DFFARX2_LVT)        0.00 #     0.00 r
+  u_l1_dcache/req_addr_q_reg[12]/Q (DFFARX2_LVT)          0.16       0.16 f
+  u_l1_dcache/U775/Y (AO22X1_HVT)                         0.10       0.26 f
+  u_l1_dcache/tag_array_reg[2][6]/D (DFFARX1_HVT)         0.00       0.26 f
+  data arrival time                                                  0.26
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.20       0.20
+  u_l1_dcache/tag_array_reg[2][6]/CLK (DFFARX1_HVT)       0.00       0.20 r
+  library hold time                                       0.03       0.23
+  data required time                                                 0.23
+  --------------------------------------------------------------------------
+  data required time                                                 0.23
+  data arrival time                                                 -0.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: u_l1_dcache/req_addr_q_reg[12]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_l1_dcache/tag_array_reg[0][6]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_l1_dcache/req_addr_q_reg[12]/CLK (DFFARX2_LVT)        0.00 #     0.00 r
+  u_l1_dcache/req_addr_q_reg[12]/Q (DFFARX2_LVT)          0.16       0.16 f
+  u_l1_dcache/U777/Y (AO22X1_HVT)                         0.10       0.26 f
+  u_l1_dcache/tag_array_reg[0][6]/D (DFFARX1_HVT)         0.00       0.26 f
+  data arrival time                                                  0.26
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.20       0.20
+  u_l1_dcache/tag_array_reg[0][6]/CLK (DFFARX1_HVT)       0.00       0.20 r
+  library hold time                                       0.03       0.23
+  data required time                                                 0.23
+  --------------------------------------------------------------------------
+  data required time                                                 0.23
+  data arrival time                                                 -0.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: u_l1_dcache/req_addr_q_reg[13]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_l1_dcache/tag_array_reg[4][7]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_l1_dcache/req_addr_q_reg[13]/CLK (DFFARX2_LVT)        0.00 #     0.00 r
+  u_l1_dcache/req_addr_q_reg[13]/Q (DFFARX2_LVT)          0.16       0.16 f
+  u_l1_dcache/U789/Y (AO22X1_HVT)                         0.10       0.26 f
+  u_l1_dcache/tag_array_reg[4][7]/D (DFFARX1_HVT)         0.00       0.26 f
+  data arrival time                                                  0.26
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.20       0.20
+  u_l1_dcache/tag_array_reg[4][7]/CLK (DFFARX1_HVT)       0.00       0.20 r
+  library hold time                                       0.03       0.23
+  data required time                                                 0.23
+  --------------------------------------------------------------------------
+  data required time                                                 0.23
+  data arrival time                                                 -0.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: u_l1_dcache/req_addr_q_reg[13]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_l1_dcache/tag_array_reg[2][7]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_l1_dcache/req_addr_q_reg[13]/CLK (DFFARX2_LVT)        0.00 #     0.00 r
+  u_l1_dcache/req_addr_q_reg[13]/Q (DFFARX2_LVT)          0.16       0.16 f
+  u_l1_dcache/U791/Y (AO22X1_HVT)                         0.10       0.26 f
+  u_l1_dcache/tag_array_reg[2][7]/D (DFFARX1_HVT)         0.00       0.26 f
+  data arrival time                                                  0.26
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.20       0.20
+  u_l1_dcache/tag_array_reg[2][7]/CLK (DFFARX1_HVT)       0.00       0.20 r
+  library hold time                                       0.03       0.23
+  data required time                                                 0.23
+  --------------------------------------------------------------------------
+  data required time                                                 0.23
+  data arrival time                                                 -0.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+  Startpoint: u_l1_dcache/req_addr_q_reg[13]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_l1_dcache/tag_array_reg[0][7]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: min
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  l1_dcache_CACHE_LINES16_ADDR_WIDTH32_DATA_WIDTH32
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_l1_dcache/req_addr_q_reg[13]/CLK (DFFARX2_LVT)        0.00 #     0.00 r
+  u_l1_dcache/req_addr_q_reg[13]/Q (DFFARX2_LVT)          0.16       0.16 f
+  u_l1_dcache/U793/Y (AO22X1_HVT)                         0.10       0.26 f
+  u_l1_dcache/tag_array_reg[0][7]/D (DFFARX1_HVT)         0.00       0.26 f
+  data arrival time                                                  0.26
+
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.20       0.20
+  u_l1_dcache/tag_array_reg[0][7]/CLK (DFFARX1_HVT)       0.00       0.20 r
+  library hold time                                       0.03       0.23
+  data required time                                                 0.23
+  --------------------------------------------------------------------------
+  data required time                                                 0.23
+  data arrival time                                                 -0.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.03
+
+
+1

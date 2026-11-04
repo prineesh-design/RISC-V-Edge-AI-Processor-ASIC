@@ -1,0 +1,2347 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 20
+Design : riscv_core_dcache_top
+Version: V-2023.12-SP5
+Date   : Sat Oct  3 03:30:45 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: ss0p95v125c   Library: saed32hvt_ss0p95v125c
+Wire Load Model Mode: enclosed
+
+  Startpoint: u_riscv_core/rs2_addr_ex_reg[2]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_riscv_core/pc_if_reg[31]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  riscv_core         70000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_riscv_core/rs2_addr_ex_reg[2]/CLK (DFFARX1_HVT)       0.00 #     0.00 r
+  u_riscv_core/rs2_addr_ex_reg[2]/Q (DFFARX1_HVT)         0.32       0.32 f
+  u_riscv_core/U399/Y (XOR2X1_HVT)                        0.19       0.52 r
+  u_riscv_core/U400/Y (AND3X1_HVT)                        0.11       0.62 r
+  u_riscv_core/U204/Y (NAND4X0_RVT)                       0.12       0.74 f
+  u_riscv_core/U78/Y (NAND3X0_RVT)                        0.11       0.86 r
+  u_riscv_core/U17/Y (AND2X4_HVT)                         0.18       1.03 r
+  u_riscv_core/U181/Y (AO21X2_RVT)                        0.16       1.19 r
+  u_riscv_core/U474/Y (OA21X2_HVT)                        0.19       1.38 r
+  u_riscv_core/U63/Y (XOR2X1_HVT)                         0.13       1.52 r
+  u_riscv_core/U649/Y (NAND2X0_HVT)                       0.07       1.59 f
+  u_riscv_core/U40/Y (INVX0_HVT)                          0.05       1.64 r
+  u_riscv_core/U651/Y (AOI21X1_HVT)                       0.14       1.77 f
+  u_riscv_core/U652/Y (OAI21X1_HVT)                       0.12       1.89 r
+  u_riscv_core/U653/Y (AOI21X1_HVT)                       0.10       2.00 f
+  u_riscv_core/U143/Y (OAI21X1_HVT)                       0.15       2.15 r
+  u_riscv_core/U34/Y (AO21X1_HVT)                         0.12       2.26 r
+  u_riscv_core/U1415/CO (FADDX1_HVT)                      0.14       2.40 r
+  u_riscv_core/U1382/CO (FADDX1_HVT)                      0.14       2.54 r
+  u_riscv_core/U1185/CO (FADDX1_HVT)                      0.14       2.68 r
+  u_riscv_core/U1426/CO (FADDX1_HVT)                      0.14       2.82 r
+  u_riscv_core/U974/CO (FADDX1_HVT)                       0.14       2.97 r
+  u_riscv_core/U1173/CO (FADDX1_HVT)                      0.14       3.11 r
+  u_riscv_core/U1455/CO (FADDX1_HVT)                      0.14       3.25 r
+  u_riscv_core/U1362/CO (FADDX1_HVT)                      0.14       3.39 r
+  u_riscv_core/U779/CO (FADDX1_HVT)                       0.14       3.53 r
+  u_riscv_core/U889/CO (FADDX1_HVT)                       0.14       3.68 r
+  u_riscv_core/U1239/CO (FADDX1_HVT)                      0.14       3.82 r
+  u_riscv_core/U1033/CO (FADDX1_HVT)                      0.14       3.96 r
+  u_riscv_core/U739/CO (FADDX1_HVT)                       0.14       4.10 r
+  u_riscv_core/U1136/CO (FADDX1_HVT)                      0.14       4.24 r
+  u_riscv_core/U1116/CO (FADDX1_HVT)                      0.14       4.39 r
+  u_riscv_core/U1322/CO (FADDX1_HVT)                      0.14       4.53 r
+  u_riscv_core/U1300/CO (FADDX1_HVT)                      0.14       4.67 r
+  u_riscv_core/U1283/S (FADDX1_HVT)                       0.21       4.88 f
+  u_riscv_core/U1284/Y (NAND2X0_HVT)                      0.05       4.93 r
+  u_riscv_core/U1286/Y (AND4X1_HVT)                       0.15       5.07 r
+  u_riscv_core/U31/Y (NAND3X0_HVT)                        0.08       5.15 f
+  u_riscv_core/U140/Y (AOI21X1_HVT)                       0.11       5.26 r
+  u_riscv_core/U1288/Y (OA21X1_HVT)                       0.09       5.35 r
+  u_riscv_core/U1330/Y (AND4X1_HVT)                       0.13       5.48 r
+  u_riscv_core/U137/Y (AND3X1_HVT)                        0.09       5.57 r
+  u_riscv_core/U134/Y (NAND4X0_RVT)                       0.06       5.63 f
+  u_riscv_core/U14/Y (OA21X1_RVT)                         0.14       5.77 f
+  u_riscv_core/U15/Y (INVX4_RVT)                          0.09       5.86 r
+  u_riscv_core/U1606/Y (NAND2X0_HVT)                      0.07       5.92 f
+  u_riscv_core/U1608/Y (NAND2X0_HVT)                      0.07       6.00 r
+  u_riscv_core/U1610/Y (NAND2X0_HVT)                      0.10       6.09 f
+  u_riscv_core/U1616/Y (OAI21X1_HVT)                      0.20       6.29 r
+  u_riscv_core/U1627/Y (AOI21X1_HVT)                      0.14       6.43 f
+  u_riscv_core/U108/Y (OAI21X1_HVT)                       0.15       6.58 r
+  u_riscv_core/U105/Y (AO21X1_HVT)                        0.12       6.69 r
+  u_riscv_core/U1879/CO (FADDX1_HVT)                      0.14       6.83 r
+  u_riscv_core/U1897/CO (FADDX1_HVT)                      0.14       6.97 r
+  u_riscv_core/U1913/CO (FADDX1_HVT)                      0.14       7.11 r
+  u_riscv_core/U1929/CO (FADDX1_HVT)                      0.15       7.27 r
+  u_riscv_core/U1676/Y (NAND2X0_HVT)                      0.07       7.34 f
+  u_riscv_core/U103/Y (NAND3X0_RVT)                       0.06       7.40 r
+  u_riscv_core/U1938/CO (FADDX1_HVT)                      0.14       7.53 r
+  u_riscv_core/U1939/CO (FADDX1_HVT)                      0.15       7.69 r
+  u_riscv_core/U1677/Y (NAND2X0_HVT)                      0.07       7.76 f
+  u_riscv_core/U22/Y (NAND3X0_RVT)                        0.06       7.82 r
+  u_riscv_core/U2437/Y (NAND2X0_HVT)                      0.06       7.89 f
+  u_riscv_core/U101/Y (NAND3X0_RVT)                       0.06       7.94 r
+  u_riscv_core/U2465/CO (FADDX1_HVT)                      0.14       8.08 r
+  u_riscv_core/U2461/CO (FADDX1_HVT)                      0.14       8.22 r
+  u_riscv_core/U2457/CO (FADDX1_HVT)                      0.14       8.36 r
+  u_riscv_core/U2453/CO (FADDX1_HVT)                      0.14       8.51 r
+  u_riscv_core/U2449/CO (FADDX1_HVT)                      0.14       8.65 r
+  u_riscv_core/U2445/CO (FADDX1_HVT)                      0.14       8.78 r
+  u_riscv_core/U100/Y (XOR2X1_HVT)                        0.16       8.94 f
+  u_riscv_core/U2442/Y (MUX21X1_HVT)                      0.11       9.06 f
+  u_riscv_core/pc_if_reg[31]/D (DFFARX1_HVT)              0.00       9.06 f
+  data arrival time                                                  9.06
+
+  clock clk (rise edge)                                  10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.20       9.80
+  u_riscv_core/pc_if_reg[31]/CLK (DFFARX1_HVT)            0.00       9.80 r
+  library setup time                                     -0.04       9.76
+  data required time                                                 9.76
+  --------------------------------------------------------------------------
+  data required time                                                 9.76
+  data arrival time                                                 -9.06
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.71
+
+
+  Startpoint: u_riscv_core/rs2_addr_ex_reg[2]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_riscv_core/pc_if_reg[30]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  riscv_core         70000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_riscv_core/rs2_addr_ex_reg[2]/CLK (DFFARX1_HVT)       0.00 #     0.00 r
+  u_riscv_core/rs2_addr_ex_reg[2]/Q (DFFARX1_HVT)         0.32       0.32 f
+  u_riscv_core/U399/Y (XOR2X1_HVT)                        0.19       0.52 r
+  u_riscv_core/U400/Y (AND3X1_HVT)                        0.11       0.62 r
+  u_riscv_core/U204/Y (NAND4X0_RVT)                       0.12       0.74 f
+  u_riscv_core/U78/Y (NAND3X0_RVT)                        0.11       0.86 r
+  u_riscv_core/U17/Y (AND2X4_HVT)                         0.18       1.03 r
+  u_riscv_core/U181/Y (AO21X2_RVT)                        0.16       1.19 r
+  u_riscv_core/U474/Y (OA21X2_HVT)                        0.19       1.38 r
+  u_riscv_core/U63/Y (XOR2X1_HVT)                         0.13       1.52 r
+  u_riscv_core/U649/Y (NAND2X0_HVT)                       0.07       1.59 f
+  u_riscv_core/U40/Y (INVX0_HVT)                          0.05       1.64 r
+  u_riscv_core/U651/Y (AOI21X1_HVT)                       0.14       1.77 f
+  u_riscv_core/U652/Y (OAI21X1_HVT)                       0.12       1.89 r
+  u_riscv_core/U653/Y (AOI21X1_HVT)                       0.10       2.00 f
+  u_riscv_core/U143/Y (OAI21X1_HVT)                       0.15       2.15 r
+  u_riscv_core/U34/Y (AO21X1_HVT)                         0.12       2.26 r
+  u_riscv_core/U1415/CO (FADDX1_HVT)                      0.14       2.40 r
+  u_riscv_core/U1382/CO (FADDX1_HVT)                      0.14       2.54 r
+  u_riscv_core/U1185/CO (FADDX1_HVT)                      0.14       2.68 r
+  u_riscv_core/U1426/CO (FADDX1_HVT)                      0.14       2.82 r
+  u_riscv_core/U974/CO (FADDX1_HVT)                       0.14       2.97 r
+  u_riscv_core/U1173/CO (FADDX1_HVT)                      0.14       3.11 r
+  u_riscv_core/U1455/CO (FADDX1_HVT)                      0.14       3.25 r
+  u_riscv_core/U1362/CO (FADDX1_HVT)                      0.14       3.39 r
+  u_riscv_core/U779/CO (FADDX1_HVT)                       0.14       3.53 r
+  u_riscv_core/U889/CO (FADDX1_HVT)                       0.14       3.68 r
+  u_riscv_core/U1239/CO (FADDX1_HVT)                      0.14       3.82 r
+  u_riscv_core/U1033/CO (FADDX1_HVT)                      0.14       3.96 r
+  u_riscv_core/U739/CO (FADDX1_HVT)                       0.14       4.10 r
+  u_riscv_core/U1136/CO (FADDX1_HVT)                      0.14       4.24 r
+  u_riscv_core/U1116/CO (FADDX1_HVT)                      0.14       4.39 r
+  u_riscv_core/U1322/CO (FADDX1_HVT)                      0.14       4.53 r
+  u_riscv_core/U1300/CO (FADDX1_HVT)                      0.14       4.67 r
+  u_riscv_core/U1283/S (FADDX1_HVT)                       0.21       4.88 f
+  u_riscv_core/U1284/Y (NAND2X0_HVT)                      0.05       4.93 r
+  u_riscv_core/U1286/Y (AND4X1_HVT)                       0.15       5.07 r
+  u_riscv_core/U31/Y (NAND3X0_HVT)                        0.08       5.15 f
+  u_riscv_core/U140/Y (AOI21X1_HVT)                       0.11       5.26 r
+  u_riscv_core/U1288/Y (OA21X1_HVT)                       0.09       5.35 r
+  u_riscv_core/U1330/Y (AND4X1_HVT)                       0.13       5.48 r
+  u_riscv_core/U137/Y (AND3X1_HVT)                        0.09       5.57 r
+  u_riscv_core/U134/Y (NAND4X0_RVT)                       0.06       5.63 f
+  u_riscv_core/U14/Y (OA21X1_RVT)                         0.14       5.77 f
+  u_riscv_core/U15/Y (INVX4_RVT)                          0.09       5.86 r
+  u_riscv_core/U1606/Y (NAND2X0_HVT)                      0.07       5.92 f
+  u_riscv_core/U1608/Y (NAND2X0_HVT)                      0.07       6.00 r
+  u_riscv_core/U1610/Y (NAND2X0_HVT)                      0.10       6.09 f
+  u_riscv_core/U1616/Y (OAI21X1_HVT)                      0.20       6.29 r
+  u_riscv_core/U1627/Y (AOI21X1_HVT)                      0.14       6.43 f
+  u_riscv_core/U108/Y (OAI21X1_HVT)                       0.15       6.58 r
+  u_riscv_core/U105/Y (AO21X1_HVT)                        0.12       6.69 r
+  u_riscv_core/U1879/CO (FADDX1_HVT)                      0.14       6.83 r
+  u_riscv_core/U1897/CO (FADDX1_HVT)                      0.14       6.97 r
+  u_riscv_core/U1913/CO (FADDX1_HVT)                      0.14       7.11 r
+  u_riscv_core/U1929/CO (FADDX1_HVT)                      0.15       7.27 r
+  u_riscv_core/U1676/Y (NAND2X0_HVT)                      0.07       7.34 f
+  u_riscv_core/U103/Y (NAND3X0_RVT)                       0.06       7.40 r
+  u_riscv_core/U1938/CO (FADDX1_HVT)                      0.14       7.53 r
+  u_riscv_core/U1939/CO (FADDX1_HVT)                      0.15       7.69 r
+  u_riscv_core/U1677/Y (NAND2X0_HVT)                      0.07       7.76 f
+  u_riscv_core/U22/Y (NAND3X0_RVT)                        0.06       7.82 r
+  u_riscv_core/U2437/Y (NAND2X0_HVT)                      0.06       7.89 f
+  u_riscv_core/U101/Y (NAND3X0_RVT)                       0.06       7.94 r
+  u_riscv_core/U2465/CO (FADDX1_HVT)                      0.14       8.08 r
+  u_riscv_core/U2461/CO (FADDX1_HVT)                      0.14       8.22 r
+  u_riscv_core/U2457/CO (FADDX1_HVT)                      0.14       8.36 r
+  u_riscv_core/U2453/CO (FADDX1_HVT)                      0.14       8.51 r
+  u_riscv_core/U2449/CO (FADDX1_HVT)                      0.14       8.65 r
+  u_riscv_core/U2445/S (FADDX1_HVT)                       0.21       8.85 f
+  u_riscv_core/U2446/Y (MUX21X1_HVT)                      0.11       8.97 f
+  u_riscv_core/pc_if_reg[30]/D (DFFARX1_HVT)              0.00       8.97 f
+  data arrival time                                                  8.97
+
+  clock clk (rise edge)                                  10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.20       9.80
+  u_riscv_core/pc_if_reg[30]/CLK (DFFARX1_HVT)            0.00       9.80 r
+  library setup time                                     -0.04       9.76
+  data required time                                                 9.76
+  --------------------------------------------------------------------------
+  data required time                                                 9.76
+  data arrival time                                                 -8.97
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.80
+
+
+  Startpoint: u_riscv_core/rs2_addr_ex_reg[2]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_riscv_core/pc_if_reg[29]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  riscv_core         70000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_riscv_core/rs2_addr_ex_reg[2]/CLK (DFFARX1_HVT)       0.00 #     0.00 r
+  u_riscv_core/rs2_addr_ex_reg[2]/Q (DFFARX1_HVT)         0.32       0.32 f
+  u_riscv_core/U399/Y (XOR2X1_HVT)                        0.19       0.52 r
+  u_riscv_core/U400/Y (AND3X1_HVT)                        0.11       0.62 r
+  u_riscv_core/U204/Y (NAND4X0_RVT)                       0.12       0.74 f
+  u_riscv_core/U78/Y (NAND3X0_RVT)                        0.11       0.86 r
+  u_riscv_core/U17/Y (AND2X4_HVT)                         0.18       1.03 r
+  u_riscv_core/U181/Y (AO21X2_RVT)                        0.16       1.19 r
+  u_riscv_core/U474/Y (OA21X2_HVT)                        0.19       1.38 r
+  u_riscv_core/U63/Y (XOR2X1_HVT)                         0.13       1.52 r
+  u_riscv_core/U649/Y (NAND2X0_HVT)                       0.07       1.59 f
+  u_riscv_core/U40/Y (INVX0_HVT)                          0.05       1.64 r
+  u_riscv_core/U651/Y (AOI21X1_HVT)                       0.14       1.77 f
+  u_riscv_core/U652/Y (OAI21X1_HVT)                       0.12       1.89 r
+  u_riscv_core/U653/Y (AOI21X1_HVT)                       0.10       2.00 f
+  u_riscv_core/U143/Y (OAI21X1_HVT)                       0.15       2.15 r
+  u_riscv_core/U34/Y (AO21X1_HVT)                         0.12       2.26 r
+  u_riscv_core/U1415/CO (FADDX1_HVT)                      0.14       2.40 r
+  u_riscv_core/U1382/CO (FADDX1_HVT)                      0.14       2.54 r
+  u_riscv_core/U1185/CO (FADDX1_HVT)                      0.14       2.68 r
+  u_riscv_core/U1426/CO (FADDX1_HVT)                      0.14       2.82 r
+  u_riscv_core/U974/CO (FADDX1_HVT)                       0.14       2.97 r
+  u_riscv_core/U1173/CO (FADDX1_HVT)                      0.14       3.11 r
+  u_riscv_core/U1455/CO (FADDX1_HVT)                      0.14       3.25 r
+  u_riscv_core/U1362/CO (FADDX1_HVT)                      0.14       3.39 r
+  u_riscv_core/U779/CO (FADDX1_HVT)                       0.14       3.53 r
+  u_riscv_core/U889/CO (FADDX1_HVT)                       0.14       3.68 r
+  u_riscv_core/U1239/CO (FADDX1_HVT)                      0.14       3.82 r
+  u_riscv_core/U1033/CO (FADDX1_HVT)                      0.14       3.96 r
+  u_riscv_core/U739/CO (FADDX1_HVT)                       0.14       4.10 r
+  u_riscv_core/U1136/CO (FADDX1_HVT)                      0.14       4.24 r
+  u_riscv_core/U1116/CO (FADDX1_HVT)                      0.14       4.39 r
+  u_riscv_core/U1322/CO (FADDX1_HVT)                      0.14       4.53 r
+  u_riscv_core/U1300/CO (FADDX1_HVT)                      0.14       4.67 r
+  u_riscv_core/U1283/S (FADDX1_HVT)                       0.21       4.88 f
+  u_riscv_core/U1284/Y (NAND2X0_HVT)                      0.05       4.93 r
+  u_riscv_core/U1286/Y (AND4X1_HVT)                       0.15       5.07 r
+  u_riscv_core/U31/Y (NAND3X0_HVT)                        0.08       5.15 f
+  u_riscv_core/U140/Y (AOI21X1_HVT)                       0.11       5.26 r
+  u_riscv_core/U1288/Y (OA21X1_HVT)                       0.09       5.35 r
+  u_riscv_core/U1330/Y (AND4X1_HVT)                       0.13       5.48 r
+  u_riscv_core/U137/Y (AND3X1_HVT)                        0.09       5.57 r
+  u_riscv_core/U134/Y (NAND4X0_RVT)                       0.06       5.63 f
+  u_riscv_core/U14/Y (OA21X1_RVT)                         0.14       5.77 f
+  u_riscv_core/U15/Y (INVX4_RVT)                          0.09       5.86 r
+  u_riscv_core/U1606/Y (NAND2X0_HVT)                      0.07       5.92 f
+  u_riscv_core/U1608/Y (NAND2X0_HVT)                      0.07       6.00 r
+  u_riscv_core/U1610/Y (NAND2X0_HVT)                      0.10       6.09 f
+  u_riscv_core/U1616/Y (OAI21X1_HVT)                      0.20       6.29 r
+  u_riscv_core/U1627/Y (AOI21X1_HVT)                      0.14       6.43 f
+  u_riscv_core/U108/Y (OAI21X1_HVT)                       0.15       6.58 r
+  u_riscv_core/U105/Y (AO21X1_HVT)                        0.12       6.69 r
+  u_riscv_core/U1879/CO (FADDX1_HVT)                      0.14       6.83 r
+  u_riscv_core/U1897/CO (FADDX1_HVT)                      0.14       6.97 r
+  u_riscv_core/U1913/CO (FADDX1_HVT)                      0.14       7.11 r
+  u_riscv_core/U1929/CO (FADDX1_HVT)                      0.15       7.27 r
+  u_riscv_core/U1676/Y (NAND2X0_HVT)                      0.07       7.34 f
+  u_riscv_core/U103/Y (NAND3X0_RVT)                       0.06       7.40 r
+  u_riscv_core/U1938/CO (FADDX1_HVT)                      0.14       7.53 r
+  u_riscv_core/U1939/CO (FADDX1_HVT)                      0.15       7.69 r
+  u_riscv_core/U1677/Y (NAND2X0_HVT)                      0.07       7.76 f
+  u_riscv_core/U22/Y (NAND3X0_RVT)                        0.06       7.82 r
+  u_riscv_core/U2437/Y (NAND2X0_HVT)                      0.06       7.89 f
+  u_riscv_core/U101/Y (NAND3X0_RVT)                       0.06       7.94 r
+  u_riscv_core/U2465/CO (FADDX1_HVT)                      0.14       8.08 r
+  u_riscv_core/U2461/CO (FADDX1_HVT)                      0.14       8.22 r
+  u_riscv_core/U2457/CO (FADDX1_HVT)                      0.14       8.36 r
+  u_riscv_core/U2453/CO (FADDX1_HVT)                      0.14       8.51 r
+  u_riscv_core/U2449/S (FADDX1_HVT)                       0.21       8.71 f
+  u_riscv_core/U2450/Y (MUX21X1_HVT)                      0.11       8.83 f
+  u_riscv_core/pc_if_reg[29]/D (DFFARX1_HVT)              0.00       8.83 f
+  data arrival time                                                  8.83
+
+  clock clk (rise edge)                                  10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.20       9.80
+  u_riscv_core/pc_if_reg[29]/CLK (DFFARX1_HVT)            0.00       9.80 r
+  library setup time                                     -0.04       9.76
+  data required time                                                 9.76
+  --------------------------------------------------------------------------
+  data required time                                                 9.76
+  data arrival time                                                 -8.83
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.94
+
+
+  Startpoint: u_riscv_core/rs2_addr_ex_reg[2]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_riscv_core/alu_result_mem_reg[31]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  riscv_core         70000                 saed32hvt_ss0p95v125c
+  m_extension        16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_riscv_core/rs2_addr_ex_reg[2]/CLK (DFFARX1_HVT)       0.00 #     0.00 r
+  u_riscv_core/rs2_addr_ex_reg[2]/Q (DFFARX1_HVT)         0.32       0.32 f
+  u_riscv_core/U399/Y (XOR2X1_HVT)                        0.19       0.52 r
+  u_riscv_core/U400/Y (AND3X1_HVT)                        0.11       0.62 r
+  u_riscv_core/U204/Y (NAND4X0_RVT)                       0.12       0.74 f
+  u_riscv_core/U78/Y (NAND3X0_RVT)                        0.11       0.86 r
+  u_riscv_core/U71/Y (INVX1_HVT)                          0.06       0.91 f
+  u_riscv_core/U70/Y (INVX1_HVT)                          0.06       0.97 r
+  u_riscv_core/U178/Y (NBUFFX2_HVT)                       0.12       1.09 r
+  u_riscv_core/U421/Y (OAI22X1_HVT)                       0.13       1.22 f
+  u_riscv_core/U160/Y (AO21X2_HVT)                        0.12       1.34 f
+  u_riscv_core/u_m_extension/operand_b_i[11] (m_extension)
+                                                          0.00       1.34 f
+  u_riscv_core/u_m_extension/U897/Y (NBUFFX2_HVT)         0.15       1.48 f
+  u_riscv_core/u_m_extension/U907/Y (NOR2X0_HVT)          0.14       1.63 r
+  u_riscv_core/u_m_extension/U908/Y (NOR2X0_HVT)          0.10       1.73 f
+  u_riscv_core/u_m_extension/U916/Y (AOI21X1_HVT)         0.13       1.85 r
+  u_riscv_core/u_m_extension/U924/Y (OAI21X1_HVT)         0.15       2.00 f
+  u_riscv_core/u_m_extension/U925/Y (AOI21X1_HVT)         0.10       2.10 r
+  u_riscv_core/u_m_extension/U926/Y (INVX0_HVT)           0.15       2.25 f
+  u_riscv_core/u_m_extension/U1206/Y (AOI21X1_HVT)        0.21       2.45 r
+  u_riscv_core/u_m_extension/U284/Y (XNOR2X1_HVT)         0.20       2.65 r
+  u_riscv_core/u_m_extension/U1688/Y (OAI21X1_HVT)        0.18       2.83 f
+  u_riscv_core/u_m_extension/U248/Y (XOR2X1_HVT)          0.16       2.99 r
+  u_riscv_core/u_m_extension/U1716/CO (FADDX1_HVT)        0.16       3.16 r
+  u_riscv_core/u_m_extension/U1701/CO (FADDX1_HVT)        0.14       3.30 r
+  u_riscv_core/u_m_extension/U1730/S (FADDX1_HVT)         0.22       3.52 f
+  u_riscv_core/u_m_extension/U1732/S (FADDX1_HVT)         0.20       3.72 r
+  u_riscv_core/u_m_extension/U2052/Y (NAND2X0_HVT)        0.07       3.79 f
+  u_riscv_core/u_m_extension/U197/Y (INVX0_HVT)           0.05       3.84 r
+  u_riscv_core/u_m_extension/U2055/Y (AOI21X1_HVT)        0.15       3.99 f
+  u_riscv_core/u_m_extension/U196/Y (OAI21X1_HVT)         0.15       4.13 r
+  u_riscv_core/u_m_extension/U2060/Y (AOI21X1_HVT)        0.13       4.27 f
+  u_riscv_core/u_m_extension/U195/Y (OAI21X1_HVT)         0.13       4.39 r
+  u_riscv_core/u_m_extension/U107/Y (AO21X1_HVT)          0.12       4.51 r
+  u_riscv_core/u_m_extension/U106/CO (FADDX1_RVT)         0.10       4.61 r
+  u_riscv_core/u_m_extension/U78/CO (FADDX1_HVT)          0.14       4.74 r
+  u_riscv_core/u_m_extension/U105/CO (FADDX1_RVT)         0.10       4.85 r
+  u_riscv_core/u_m_extension/U82/CO (FADDX1_HVT)          0.14       4.98 r
+  u_riscv_core/u_m_extension/U103/CO (FADDX1_RVT)         0.10       5.08 r
+  u_riscv_core/u_m_extension/U75/CO (FADDX1_HVT)          0.14       5.22 r
+  u_riscv_core/u_m_extension/U76/CO (FADDX1_HVT)          0.14       5.36 r
+  u_riscv_core/u_m_extension/U102/CO (FADDX1_RVT)         0.10       5.46 r
+  u_riscv_core/u_m_extension/U101/CO (FADDX1_RVT)         0.10       5.56 r
+  u_riscv_core/u_m_extension/U83/CO (FADDX1_HVT)          0.14       5.69 r
+  u_riscv_core/u_m_extension/U100/CO (FADDX1_RVT)         0.10       5.79 r
+  u_riscv_core/u_m_extension/U99/CO (FADDX1_RVT)          0.10       5.89 r
+  u_riscv_core/u_m_extension/U98/CO (FADDX1_RVT)          0.10       5.99 r
+  u_riscv_core/u_m_extension/U79/CO (FADDX1_HVT)          0.14       6.12 r
+  u_riscv_core/u_m_extension/U97/CO (FADDX1_RVT)          0.10       6.22 r
+  u_riscv_core/u_m_extension/U89/CO (FADDX1_HVT)          0.14       6.36 r
+  u_riscv_core/u_m_extension/U77/CO (FADDX1_HVT)          0.14       6.50 r
+  u_riscv_core/u_m_extension/U80/CO (FADDX1_HVT)          0.14       6.64 r
+  u_riscv_core/u_m_extension/U96/CO (FADDX1_RVT)          0.10       6.74 r
+  u_riscv_core/u_m_extension/U86/CO (FADDX1_HVT)          0.14       6.88 r
+  u_riscv_core/u_m_extension/U81/CO (FADDX1_HVT)          0.14       7.02 r
+  u_riscv_core/u_m_extension/U85/CO (FADDX1_HVT)          0.14       7.16 r
+  u_riscv_core/u_m_extension/U84/CO (FADDX1_HVT)          0.14       7.31 r
+  u_riscv_core/u_m_extension/U88/CO (FADDX1_HVT)          0.14       7.45 r
+  u_riscv_core/u_m_extension/U87/CO (FADDX1_HVT)          0.14       7.59 r
+  u_riscv_core/u_m_extension/U91/CO (FADDX1_HVT)          0.14       7.73 r
+  u_riscv_core/u_m_extension/U90/CO (FADDX1_HVT)          0.14       7.87 r
+  u_riscv_core/u_m_extension/U92/CO (FADDX1_HVT)          0.14       8.02 r
+  u_riscv_core/u_m_extension/U93/CO (FADDX1_HVT)          0.14       8.16 r
+  u_riscv_core/u_m_extension/U95/CO (FADDX1_RVT)          0.10       8.25 r
+  u_riscv_core/u_m_extension/U94/Y (XOR2X1_HVT)           0.10       8.35 r
+  u_riscv_core/u_m_extension/U3104/Y (AO21X1_HVT)         0.11       8.46 r
+  u_riscv_core/u_m_extension/m_result_o[31] (m_extension)
+                                                          0.00       8.46 r
+  u_riscv_core/U21/Y (AOI21X1_HVT)                        0.13       8.59 f
+  u_riscv_core/U19/Y (OAI21X1_HVT)                        0.12       8.71 r
+  u_riscv_core/alu_result_mem_reg[31]/D (DFFARX1_HVT)     0.00       8.71 r
+  data arrival time                                                  8.71
+
+  clock clk (rise edge)                                  10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.20       9.80
+  u_riscv_core/alu_result_mem_reg[31]/CLK (DFFARX1_HVT)
+                                                          0.00       9.80 r
+  library setup time                                     -0.08       9.72
+  data required time                                                 9.72
+  --------------------------------------------------------------------------
+  data required time                                                 9.72
+  data arrival time                                                 -8.71
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.01
+
+
+  Startpoint: u_riscv_core/rs2_addr_ex_reg[2]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_riscv_core/pc_if_reg[28]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  riscv_core         70000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_riscv_core/rs2_addr_ex_reg[2]/CLK (DFFARX1_HVT)       0.00 #     0.00 r
+  u_riscv_core/rs2_addr_ex_reg[2]/Q (DFFARX1_HVT)         0.32       0.32 f
+  u_riscv_core/U399/Y (XOR2X1_HVT)                        0.19       0.52 r
+  u_riscv_core/U400/Y (AND3X1_HVT)                        0.11       0.62 r
+  u_riscv_core/U204/Y (NAND4X0_RVT)                       0.12       0.74 f
+  u_riscv_core/U78/Y (NAND3X0_RVT)                        0.11       0.86 r
+  u_riscv_core/U17/Y (AND2X4_HVT)                         0.18       1.03 r
+  u_riscv_core/U181/Y (AO21X2_RVT)                        0.16       1.19 r
+  u_riscv_core/U474/Y (OA21X2_HVT)                        0.19       1.38 r
+  u_riscv_core/U63/Y (XOR2X1_HVT)                         0.13       1.52 r
+  u_riscv_core/U649/Y (NAND2X0_HVT)                       0.07       1.59 f
+  u_riscv_core/U40/Y (INVX0_HVT)                          0.05       1.64 r
+  u_riscv_core/U651/Y (AOI21X1_HVT)                       0.14       1.77 f
+  u_riscv_core/U652/Y (OAI21X1_HVT)                       0.12       1.89 r
+  u_riscv_core/U653/Y (AOI21X1_HVT)                       0.10       2.00 f
+  u_riscv_core/U143/Y (OAI21X1_HVT)                       0.15       2.15 r
+  u_riscv_core/U34/Y (AO21X1_HVT)                         0.12       2.26 r
+  u_riscv_core/U1415/CO (FADDX1_HVT)                      0.14       2.40 r
+  u_riscv_core/U1382/CO (FADDX1_HVT)                      0.14       2.54 r
+  u_riscv_core/U1185/CO (FADDX1_HVT)                      0.14       2.68 r
+  u_riscv_core/U1426/CO (FADDX1_HVT)                      0.14       2.82 r
+  u_riscv_core/U974/CO (FADDX1_HVT)                       0.14       2.97 r
+  u_riscv_core/U1173/CO (FADDX1_HVT)                      0.14       3.11 r
+  u_riscv_core/U1455/CO (FADDX1_HVT)                      0.14       3.25 r
+  u_riscv_core/U1362/CO (FADDX1_HVT)                      0.14       3.39 r
+  u_riscv_core/U779/CO (FADDX1_HVT)                       0.14       3.53 r
+  u_riscv_core/U889/CO (FADDX1_HVT)                       0.14       3.68 r
+  u_riscv_core/U1239/CO (FADDX1_HVT)                      0.14       3.82 r
+  u_riscv_core/U1033/CO (FADDX1_HVT)                      0.14       3.96 r
+  u_riscv_core/U739/CO (FADDX1_HVT)                       0.14       4.10 r
+  u_riscv_core/U1136/CO (FADDX1_HVT)                      0.14       4.24 r
+  u_riscv_core/U1116/CO (FADDX1_HVT)                      0.14       4.39 r
+  u_riscv_core/U1322/CO (FADDX1_HVT)                      0.14       4.53 r
+  u_riscv_core/U1300/CO (FADDX1_HVT)                      0.14       4.67 r
+  u_riscv_core/U1283/S (FADDX1_HVT)                       0.21       4.88 f
+  u_riscv_core/U1284/Y (NAND2X0_HVT)                      0.05       4.93 r
+  u_riscv_core/U1286/Y (AND4X1_HVT)                       0.15       5.07 r
+  u_riscv_core/U31/Y (NAND3X0_HVT)                        0.08       5.15 f
+  u_riscv_core/U140/Y (AOI21X1_HVT)                       0.11       5.26 r
+  u_riscv_core/U1288/Y (OA21X1_HVT)                       0.09       5.35 r
+  u_riscv_core/U1330/Y (AND4X1_HVT)                       0.13       5.48 r
+  u_riscv_core/U137/Y (AND3X1_HVT)                        0.09       5.57 r
+  u_riscv_core/U134/Y (NAND4X0_RVT)                       0.06       5.63 f
+  u_riscv_core/U14/Y (OA21X1_RVT)                         0.14       5.77 f
+  u_riscv_core/U15/Y (INVX4_RVT)                          0.09       5.86 r
+  u_riscv_core/U1606/Y (NAND2X0_HVT)                      0.07       5.92 f
+  u_riscv_core/U1608/Y (NAND2X0_HVT)                      0.07       6.00 r
+  u_riscv_core/U1610/Y (NAND2X0_HVT)                      0.10       6.09 f
+  u_riscv_core/U1616/Y (OAI21X1_HVT)                      0.20       6.29 r
+  u_riscv_core/U1627/Y (AOI21X1_HVT)                      0.14       6.43 f
+  u_riscv_core/U108/Y (OAI21X1_HVT)                       0.15       6.58 r
+  u_riscv_core/U105/Y (AO21X1_HVT)                        0.12       6.69 r
+  u_riscv_core/U1879/CO (FADDX1_HVT)                      0.14       6.83 r
+  u_riscv_core/U1897/CO (FADDX1_HVT)                      0.14       6.97 r
+  u_riscv_core/U1913/CO (FADDX1_HVT)                      0.14       7.11 r
+  u_riscv_core/U1929/CO (FADDX1_HVT)                      0.15       7.27 r
+  u_riscv_core/U1676/Y (NAND2X0_HVT)                      0.07       7.34 f
+  u_riscv_core/U103/Y (NAND3X0_RVT)                       0.06       7.40 r
+  u_riscv_core/U1938/CO (FADDX1_HVT)                      0.14       7.53 r
+  u_riscv_core/U1939/CO (FADDX1_HVT)                      0.15       7.69 r
+  u_riscv_core/U1677/Y (NAND2X0_HVT)                      0.07       7.76 f
+  u_riscv_core/U22/Y (NAND3X0_RVT)                        0.06       7.82 r
+  u_riscv_core/U2437/Y (NAND2X0_HVT)                      0.06       7.89 f
+  u_riscv_core/U101/Y (NAND3X0_RVT)                       0.06       7.94 r
+  u_riscv_core/U2465/CO (FADDX1_HVT)                      0.14       8.08 r
+  u_riscv_core/U2461/CO (FADDX1_HVT)                      0.14       8.22 r
+  u_riscv_core/U2457/CO (FADDX1_HVT)                      0.14       8.36 r
+  u_riscv_core/U2453/S (FADDX1_HVT)                       0.21       8.57 f
+  u_riscv_core/U2454/Y (MUX21X1_HVT)                      0.11       8.68 f
+  u_riscv_core/pc_if_reg[28]/D (DFFARX1_HVT)              0.00       8.68 f
+  data arrival time                                                  8.68
+
+  clock clk (rise edge)                                  10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.20       9.80
+  u_riscv_core/pc_if_reg[28]/CLK (DFFARX1_HVT)            0.00       9.80 r
+  library setup time                                     -0.04       9.76
+  data required time                                                 9.76
+  --------------------------------------------------------------------------
+  data required time                                                 9.76
+  data arrival time                                                 -8.68
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.08
+
+
+  Startpoint: u_riscv_core/rs2_addr_ex_reg[2]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_riscv_core/alu_result_mem_reg[30]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  riscv_core         70000                 saed32hvt_ss0p95v125c
+  m_extension        16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_riscv_core/rs2_addr_ex_reg[2]/CLK (DFFARX1_HVT)       0.00 #     0.00 r
+  u_riscv_core/rs2_addr_ex_reg[2]/Q (DFFARX1_HVT)         0.32       0.32 f
+  u_riscv_core/U399/Y (XOR2X1_HVT)                        0.19       0.52 r
+  u_riscv_core/U400/Y (AND3X1_HVT)                        0.11       0.62 r
+  u_riscv_core/U204/Y (NAND4X0_RVT)                       0.12       0.74 f
+  u_riscv_core/U78/Y (NAND3X0_RVT)                        0.11       0.86 r
+  u_riscv_core/U71/Y (INVX1_HVT)                          0.06       0.91 f
+  u_riscv_core/U70/Y (INVX1_HVT)                          0.06       0.97 r
+  u_riscv_core/U178/Y (NBUFFX2_HVT)                       0.12       1.09 r
+  u_riscv_core/U421/Y (OAI22X1_HVT)                       0.13       1.22 f
+  u_riscv_core/U160/Y (AO21X2_HVT)                        0.12       1.34 f
+  u_riscv_core/u_m_extension/operand_b_i[11] (m_extension)
+                                                          0.00       1.34 f
+  u_riscv_core/u_m_extension/U897/Y (NBUFFX2_HVT)         0.15       1.48 f
+  u_riscv_core/u_m_extension/U907/Y (NOR2X0_HVT)          0.14       1.63 r
+  u_riscv_core/u_m_extension/U908/Y (NOR2X0_HVT)          0.10       1.73 f
+  u_riscv_core/u_m_extension/U916/Y (AOI21X1_HVT)         0.13       1.85 r
+  u_riscv_core/u_m_extension/U924/Y (OAI21X1_HVT)         0.15       2.00 f
+  u_riscv_core/u_m_extension/U925/Y (AOI21X1_HVT)         0.10       2.10 r
+  u_riscv_core/u_m_extension/U926/Y (INVX0_HVT)           0.15       2.25 f
+  u_riscv_core/u_m_extension/U1206/Y (AOI21X1_HVT)        0.21       2.45 r
+  u_riscv_core/u_m_extension/U284/Y (XNOR2X1_HVT)         0.20       2.65 r
+  u_riscv_core/u_m_extension/U1688/Y (OAI21X1_HVT)        0.18       2.83 f
+  u_riscv_core/u_m_extension/U248/Y (XOR2X1_HVT)          0.16       2.99 r
+  u_riscv_core/u_m_extension/U1716/CO (FADDX1_HVT)        0.16       3.16 r
+  u_riscv_core/u_m_extension/U1701/CO (FADDX1_HVT)        0.14       3.30 r
+  u_riscv_core/u_m_extension/U1730/S (FADDX1_HVT)         0.22       3.52 f
+  u_riscv_core/u_m_extension/U1732/S (FADDX1_HVT)         0.20       3.72 r
+  u_riscv_core/u_m_extension/U2052/Y (NAND2X0_HVT)        0.07       3.79 f
+  u_riscv_core/u_m_extension/U197/Y (INVX0_HVT)           0.05       3.84 r
+  u_riscv_core/u_m_extension/U2055/Y (AOI21X1_HVT)        0.15       3.99 f
+  u_riscv_core/u_m_extension/U196/Y (OAI21X1_HVT)         0.15       4.13 r
+  u_riscv_core/u_m_extension/U2060/Y (AOI21X1_HVT)        0.13       4.27 f
+  u_riscv_core/u_m_extension/U195/Y (OAI21X1_HVT)         0.13       4.39 r
+  u_riscv_core/u_m_extension/U107/Y (AO21X1_HVT)          0.12       4.51 r
+  u_riscv_core/u_m_extension/U106/CO (FADDX1_RVT)         0.10       4.61 r
+  u_riscv_core/u_m_extension/U78/CO (FADDX1_HVT)          0.14       4.74 r
+  u_riscv_core/u_m_extension/U105/CO (FADDX1_RVT)         0.10       4.85 r
+  u_riscv_core/u_m_extension/U82/CO (FADDX1_HVT)          0.14       4.98 r
+  u_riscv_core/u_m_extension/U103/CO (FADDX1_RVT)         0.10       5.08 r
+  u_riscv_core/u_m_extension/U75/CO (FADDX1_HVT)          0.14       5.22 r
+  u_riscv_core/u_m_extension/U76/CO (FADDX1_HVT)          0.14       5.36 r
+  u_riscv_core/u_m_extension/U102/CO (FADDX1_RVT)         0.10       5.46 r
+  u_riscv_core/u_m_extension/U101/CO (FADDX1_RVT)         0.10       5.56 r
+  u_riscv_core/u_m_extension/U83/CO (FADDX1_HVT)          0.14       5.69 r
+  u_riscv_core/u_m_extension/U100/CO (FADDX1_RVT)         0.10       5.79 r
+  u_riscv_core/u_m_extension/U99/CO (FADDX1_RVT)          0.10       5.89 r
+  u_riscv_core/u_m_extension/U98/CO (FADDX1_RVT)          0.10       5.99 r
+  u_riscv_core/u_m_extension/U79/CO (FADDX1_HVT)          0.14       6.12 r
+  u_riscv_core/u_m_extension/U97/CO (FADDX1_RVT)          0.10       6.22 r
+  u_riscv_core/u_m_extension/U89/CO (FADDX1_HVT)          0.14       6.36 r
+  u_riscv_core/u_m_extension/U77/CO (FADDX1_HVT)          0.14       6.50 r
+  u_riscv_core/u_m_extension/U80/CO (FADDX1_HVT)          0.14       6.64 r
+  u_riscv_core/u_m_extension/U96/CO (FADDX1_RVT)          0.10       6.74 r
+  u_riscv_core/u_m_extension/U86/CO (FADDX1_HVT)          0.14       6.88 r
+  u_riscv_core/u_m_extension/U81/CO (FADDX1_HVT)          0.14       7.02 r
+  u_riscv_core/u_m_extension/U85/CO (FADDX1_HVT)          0.14       7.16 r
+  u_riscv_core/u_m_extension/U84/CO (FADDX1_HVT)          0.14       7.31 r
+  u_riscv_core/u_m_extension/U88/CO (FADDX1_HVT)          0.14       7.45 r
+  u_riscv_core/u_m_extension/U87/CO (FADDX1_HVT)          0.14       7.59 r
+  u_riscv_core/u_m_extension/U91/CO (FADDX1_HVT)          0.14       7.73 r
+  u_riscv_core/u_m_extension/U90/CO (FADDX1_HVT)          0.14       7.87 r
+  u_riscv_core/u_m_extension/U92/CO (FADDX1_HVT)          0.14       8.02 r
+  u_riscv_core/u_m_extension/U93/CO (FADDX1_HVT)          0.14       8.16 r
+  u_riscv_core/u_m_extension/U95/S (FADDX1_RVT)           0.08       8.24 r
+  u_riscv_core/u_m_extension/U3087/Y (AO21X1_HVT)         0.11       8.35 r
+  u_riscv_core/u_m_extension/m_result_o[30] (m_extension)
+                                                          0.00       8.35 r
+  u_riscv_core/U1936/Y (AOI21X1_HVT)                      0.13       8.48 f
+  u_riscv_core/U20/Y (OAI21X1_HVT)                        0.12       8.60 r
+  u_riscv_core/alu_result_mem_reg[30]/D (DFFARX1_HVT)     0.00       8.60 r
+  data arrival time                                                  8.60
+
+  clock clk (rise edge)                                  10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.20       9.80
+  u_riscv_core/alu_result_mem_reg[30]/CLK (DFFARX1_HVT)
+                                                          0.00       9.80 r
+  library setup time                                     -0.08       9.72
+  data required time                                                 9.72
+  --------------------------------------------------------------------------
+  data required time                                                 9.72
+  data arrival time                                                 -8.60
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.12
+
+
+  Startpoint: u_riscv_core/rs2_addr_ex_reg[2]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_riscv_core/alu_result_mem_reg[29]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  riscv_core         70000                 saed32hvt_ss0p95v125c
+  m_extension        16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_riscv_core/rs2_addr_ex_reg[2]/CLK (DFFARX1_HVT)       0.00 #     0.00 r
+  u_riscv_core/rs2_addr_ex_reg[2]/Q (DFFARX1_HVT)         0.32       0.32 f
+  u_riscv_core/U399/Y (XOR2X1_HVT)                        0.19       0.52 r
+  u_riscv_core/U400/Y (AND3X1_HVT)                        0.11       0.62 r
+  u_riscv_core/U204/Y (NAND4X0_RVT)                       0.12       0.74 f
+  u_riscv_core/U78/Y (NAND3X0_RVT)                        0.11       0.86 r
+  u_riscv_core/U71/Y (INVX1_HVT)                          0.06       0.91 f
+  u_riscv_core/U70/Y (INVX1_HVT)                          0.06       0.97 r
+  u_riscv_core/U178/Y (NBUFFX2_HVT)                       0.12       1.09 r
+  u_riscv_core/U421/Y (OAI22X1_HVT)                       0.13       1.22 f
+  u_riscv_core/U160/Y (AO21X2_HVT)                        0.12       1.34 f
+  u_riscv_core/u_m_extension/operand_b_i[11] (m_extension)
+                                                          0.00       1.34 f
+  u_riscv_core/u_m_extension/U897/Y (NBUFFX2_HVT)         0.15       1.48 f
+  u_riscv_core/u_m_extension/U907/Y (NOR2X0_HVT)          0.14       1.63 r
+  u_riscv_core/u_m_extension/U908/Y (NOR2X0_HVT)          0.10       1.73 f
+  u_riscv_core/u_m_extension/U916/Y (AOI21X1_HVT)         0.13       1.85 r
+  u_riscv_core/u_m_extension/U924/Y (OAI21X1_HVT)         0.15       2.00 f
+  u_riscv_core/u_m_extension/U925/Y (AOI21X1_HVT)         0.10       2.10 r
+  u_riscv_core/u_m_extension/U926/Y (INVX0_HVT)           0.15       2.25 f
+  u_riscv_core/u_m_extension/U1206/Y (AOI21X1_HVT)        0.21       2.45 r
+  u_riscv_core/u_m_extension/U284/Y (XNOR2X1_HVT)         0.20       2.65 r
+  u_riscv_core/u_m_extension/U1688/Y (OAI21X1_HVT)        0.18       2.83 f
+  u_riscv_core/u_m_extension/U248/Y (XOR2X1_HVT)          0.16       2.99 r
+  u_riscv_core/u_m_extension/U1716/CO (FADDX1_HVT)        0.16       3.16 r
+  u_riscv_core/u_m_extension/U1701/CO (FADDX1_HVT)        0.14       3.30 r
+  u_riscv_core/u_m_extension/U1730/S (FADDX1_HVT)         0.22       3.52 f
+  u_riscv_core/u_m_extension/U1732/S (FADDX1_HVT)         0.20       3.72 r
+  u_riscv_core/u_m_extension/U2052/Y (NAND2X0_HVT)        0.07       3.79 f
+  u_riscv_core/u_m_extension/U197/Y (INVX0_HVT)           0.05       3.84 r
+  u_riscv_core/u_m_extension/U2055/Y (AOI21X1_HVT)        0.15       3.99 f
+  u_riscv_core/u_m_extension/U196/Y (OAI21X1_HVT)         0.15       4.13 r
+  u_riscv_core/u_m_extension/U2060/Y (AOI21X1_HVT)        0.13       4.27 f
+  u_riscv_core/u_m_extension/U195/Y (OAI21X1_HVT)         0.13       4.39 r
+  u_riscv_core/u_m_extension/U107/Y (AO21X1_HVT)          0.12       4.51 r
+  u_riscv_core/u_m_extension/U106/CO (FADDX1_RVT)         0.10       4.61 r
+  u_riscv_core/u_m_extension/U78/CO (FADDX1_HVT)          0.14       4.74 r
+  u_riscv_core/u_m_extension/U105/CO (FADDX1_RVT)         0.10       4.85 r
+  u_riscv_core/u_m_extension/U82/CO (FADDX1_HVT)          0.14       4.98 r
+  u_riscv_core/u_m_extension/U103/CO (FADDX1_RVT)         0.10       5.08 r
+  u_riscv_core/u_m_extension/U75/CO (FADDX1_HVT)          0.14       5.22 r
+  u_riscv_core/u_m_extension/U76/CO (FADDX1_HVT)          0.14       5.36 r
+  u_riscv_core/u_m_extension/U102/CO (FADDX1_RVT)         0.10       5.46 r
+  u_riscv_core/u_m_extension/U101/CO (FADDX1_RVT)         0.10       5.56 r
+  u_riscv_core/u_m_extension/U83/CO (FADDX1_HVT)          0.14       5.69 r
+  u_riscv_core/u_m_extension/U100/CO (FADDX1_RVT)         0.10       5.79 r
+  u_riscv_core/u_m_extension/U99/CO (FADDX1_RVT)          0.10       5.89 r
+  u_riscv_core/u_m_extension/U98/CO (FADDX1_RVT)          0.10       5.99 r
+  u_riscv_core/u_m_extension/U79/CO (FADDX1_HVT)          0.14       6.12 r
+  u_riscv_core/u_m_extension/U97/CO (FADDX1_RVT)          0.10       6.22 r
+  u_riscv_core/u_m_extension/U89/CO (FADDX1_HVT)          0.14       6.36 r
+  u_riscv_core/u_m_extension/U77/CO (FADDX1_HVT)          0.14       6.50 r
+  u_riscv_core/u_m_extension/U80/CO (FADDX1_HVT)          0.14       6.64 r
+  u_riscv_core/u_m_extension/U96/CO (FADDX1_RVT)          0.10       6.74 r
+  u_riscv_core/u_m_extension/U86/CO (FADDX1_HVT)          0.14       6.88 r
+  u_riscv_core/u_m_extension/U81/CO (FADDX1_HVT)          0.14       7.02 r
+  u_riscv_core/u_m_extension/U85/CO (FADDX1_HVT)          0.14       7.16 r
+  u_riscv_core/u_m_extension/U84/CO (FADDX1_HVT)          0.14       7.31 r
+  u_riscv_core/u_m_extension/U88/CO (FADDX1_HVT)          0.14       7.45 r
+  u_riscv_core/u_m_extension/U87/CO (FADDX1_HVT)          0.14       7.59 r
+  u_riscv_core/u_m_extension/U91/CO (FADDX1_HVT)          0.14       7.73 r
+  u_riscv_core/u_m_extension/U90/CO (FADDX1_HVT)          0.14       7.87 r
+  u_riscv_core/u_m_extension/U92/CO (FADDX1_HVT)          0.14       8.02 r
+  u_riscv_core/u_m_extension/U93/S (FADDX1_HVT)           0.21       8.22 f
+  u_riscv_core/u_m_extension/U3074/Y (AO21X1_HVT)         0.09       8.32 f
+  u_riscv_core/u_m_extension/m_result_o[29] (m_extension)
+                                                          0.00       8.32 f
+  u_riscv_core/U1932/Y (AOI21X1_HVT)                      0.12       8.44 r
+  u_riscv_core/U1933/Y (OAI21X1_HVT)                      0.13       8.57 f
+  u_riscv_core/alu_result_mem_reg[29]/D (DFFARX1_HVT)     0.00       8.57 f
+  data arrival time                                                  8.57
+
+  clock clk (rise edge)                                  10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.20       9.80
+  u_riscv_core/alu_result_mem_reg[29]/CLK (DFFARX1_HVT)
+                                                          0.00       9.80 r
+  library setup time                                     -0.03       9.77
+  data required time                                                 9.77
+  --------------------------------------------------------------------------
+  data required time                                                 9.77
+  data arrival time                                                 -8.57
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.20
+
+
+  Startpoint: u_riscv_core/rs2_addr_ex_reg[2]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_riscv_core/pc_if_reg[27]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  riscv_core         70000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_riscv_core/rs2_addr_ex_reg[2]/CLK (DFFARX1_HVT)       0.00 #     0.00 r
+  u_riscv_core/rs2_addr_ex_reg[2]/Q (DFFARX1_HVT)         0.32       0.32 f
+  u_riscv_core/U399/Y (XOR2X1_HVT)                        0.19       0.52 r
+  u_riscv_core/U400/Y (AND3X1_HVT)                        0.11       0.62 r
+  u_riscv_core/U204/Y (NAND4X0_RVT)                       0.12       0.74 f
+  u_riscv_core/U78/Y (NAND3X0_RVT)                        0.11       0.86 r
+  u_riscv_core/U17/Y (AND2X4_HVT)                         0.18       1.03 r
+  u_riscv_core/U181/Y (AO21X2_RVT)                        0.16       1.19 r
+  u_riscv_core/U474/Y (OA21X2_HVT)                        0.19       1.38 r
+  u_riscv_core/U63/Y (XOR2X1_HVT)                         0.13       1.52 r
+  u_riscv_core/U649/Y (NAND2X0_HVT)                       0.07       1.59 f
+  u_riscv_core/U40/Y (INVX0_HVT)                          0.05       1.64 r
+  u_riscv_core/U651/Y (AOI21X1_HVT)                       0.14       1.77 f
+  u_riscv_core/U652/Y (OAI21X1_HVT)                       0.12       1.89 r
+  u_riscv_core/U653/Y (AOI21X1_HVT)                       0.10       2.00 f
+  u_riscv_core/U143/Y (OAI21X1_HVT)                       0.15       2.15 r
+  u_riscv_core/U34/Y (AO21X1_HVT)                         0.12       2.26 r
+  u_riscv_core/U1415/CO (FADDX1_HVT)                      0.14       2.40 r
+  u_riscv_core/U1382/CO (FADDX1_HVT)                      0.14       2.54 r
+  u_riscv_core/U1185/CO (FADDX1_HVT)                      0.14       2.68 r
+  u_riscv_core/U1426/CO (FADDX1_HVT)                      0.14       2.82 r
+  u_riscv_core/U974/CO (FADDX1_HVT)                       0.14       2.97 r
+  u_riscv_core/U1173/CO (FADDX1_HVT)                      0.14       3.11 r
+  u_riscv_core/U1455/CO (FADDX1_HVT)                      0.14       3.25 r
+  u_riscv_core/U1362/CO (FADDX1_HVT)                      0.14       3.39 r
+  u_riscv_core/U779/CO (FADDX1_HVT)                       0.14       3.53 r
+  u_riscv_core/U889/CO (FADDX1_HVT)                       0.14       3.68 r
+  u_riscv_core/U1239/CO (FADDX1_HVT)                      0.14       3.82 r
+  u_riscv_core/U1033/CO (FADDX1_HVT)                      0.14       3.96 r
+  u_riscv_core/U739/CO (FADDX1_HVT)                       0.14       4.10 r
+  u_riscv_core/U1136/CO (FADDX1_HVT)                      0.14       4.24 r
+  u_riscv_core/U1116/CO (FADDX1_HVT)                      0.14       4.39 r
+  u_riscv_core/U1322/CO (FADDX1_HVT)                      0.14       4.53 r
+  u_riscv_core/U1300/CO (FADDX1_HVT)                      0.14       4.67 r
+  u_riscv_core/U1283/S (FADDX1_HVT)                       0.21       4.88 f
+  u_riscv_core/U1284/Y (NAND2X0_HVT)                      0.05       4.93 r
+  u_riscv_core/U1286/Y (AND4X1_HVT)                       0.15       5.07 r
+  u_riscv_core/U31/Y (NAND3X0_HVT)                        0.08       5.15 f
+  u_riscv_core/U140/Y (AOI21X1_HVT)                       0.11       5.26 r
+  u_riscv_core/U1288/Y (OA21X1_HVT)                       0.09       5.35 r
+  u_riscv_core/U1330/Y (AND4X1_HVT)                       0.13       5.48 r
+  u_riscv_core/U137/Y (AND3X1_HVT)                        0.09       5.57 r
+  u_riscv_core/U134/Y (NAND4X0_RVT)                       0.06       5.63 f
+  u_riscv_core/U14/Y (OA21X1_RVT)                         0.14       5.77 f
+  u_riscv_core/U15/Y (INVX4_RVT)                          0.09       5.86 r
+  u_riscv_core/U1606/Y (NAND2X0_HVT)                      0.07       5.92 f
+  u_riscv_core/U1608/Y (NAND2X0_HVT)                      0.07       6.00 r
+  u_riscv_core/U1610/Y (NAND2X0_HVT)                      0.10       6.09 f
+  u_riscv_core/U1616/Y (OAI21X1_HVT)                      0.20       6.29 r
+  u_riscv_core/U1627/Y (AOI21X1_HVT)                      0.14       6.43 f
+  u_riscv_core/U108/Y (OAI21X1_HVT)                       0.15       6.58 r
+  u_riscv_core/U105/Y (AO21X1_HVT)                        0.12       6.69 r
+  u_riscv_core/U1879/CO (FADDX1_HVT)                      0.14       6.83 r
+  u_riscv_core/U1897/CO (FADDX1_HVT)                      0.14       6.97 r
+  u_riscv_core/U1913/CO (FADDX1_HVT)                      0.14       7.11 r
+  u_riscv_core/U1929/CO (FADDX1_HVT)                      0.15       7.27 r
+  u_riscv_core/U1676/Y (NAND2X0_HVT)                      0.07       7.34 f
+  u_riscv_core/U103/Y (NAND3X0_RVT)                       0.06       7.40 r
+  u_riscv_core/U1938/CO (FADDX1_HVT)                      0.14       7.53 r
+  u_riscv_core/U1939/CO (FADDX1_HVT)                      0.15       7.69 r
+  u_riscv_core/U1677/Y (NAND2X0_HVT)                      0.07       7.76 f
+  u_riscv_core/U22/Y (NAND3X0_RVT)                        0.06       7.82 r
+  u_riscv_core/U2437/Y (NAND2X0_HVT)                      0.06       7.89 f
+  u_riscv_core/U101/Y (NAND3X0_RVT)                       0.06       7.94 r
+  u_riscv_core/U2465/CO (FADDX1_HVT)                      0.14       8.08 r
+  u_riscv_core/U2461/CO (FADDX1_HVT)                      0.14       8.22 r
+  u_riscv_core/U2457/S (FADDX1_HVT)                       0.21       8.43 f
+  u_riscv_core/U2458/Y (MUX21X1_HVT)                      0.11       8.54 f
+  u_riscv_core/pc_if_reg[27]/D (DFFARX1_HVT)              0.00       8.54 f
+  data arrival time                                                  8.54
+
+  clock clk (rise edge)                                  10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.20       9.80
+  u_riscv_core/pc_if_reg[27]/CLK (DFFARX1_HVT)            0.00       9.80 r
+  library setup time                                     -0.04       9.76
+  data required time                                                 9.76
+  --------------------------------------------------------------------------
+  data required time                                                 9.76
+  data arrival time                                                 -8.54
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.22
+
+
+  Startpoint: u_riscv_core/rs2_addr_ex_reg[2]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_riscv_core/alu_result_mem_reg[28]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  riscv_core         70000                 saed32hvt_ss0p95v125c
+  m_extension        16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_riscv_core/rs2_addr_ex_reg[2]/CLK (DFFARX1_HVT)       0.00 #     0.00 r
+  u_riscv_core/rs2_addr_ex_reg[2]/Q (DFFARX1_HVT)         0.32       0.32 f
+  u_riscv_core/U399/Y (XOR2X1_HVT)                        0.19       0.52 r
+  u_riscv_core/U400/Y (AND3X1_HVT)                        0.11       0.62 r
+  u_riscv_core/U204/Y (NAND4X0_RVT)                       0.12       0.74 f
+  u_riscv_core/U78/Y (NAND3X0_RVT)                        0.11       0.86 r
+  u_riscv_core/U71/Y (INVX1_HVT)                          0.06       0.91 f
+  u_riscv_core/U70/Y (INVX1_HVT)                          0.06       0.97 r
+  u_riscv_core/U178/Y (NBUFFX2_HVT)                       0.12       1.09 r
+  u_riscv_core/U421/Y (OAI22X1_HVT)                       0.13       1.22 f
+  u_riscv_core/U160/Y (AO21X2_HVT)                        0.12       1.34 f
+  u_riscv_core/u_m_extension/operand_b_i[11] (m_extension)
+                                                          0.00       1.34 f
+  u_riscv_core/u_m_extension/U897/Y (NBUFFX2_HVT)         0.15       1.48 f
+  u_riscv_core/u_m_extension/U907/Y (NOR2X0_HVT)          0.14       1.63 r
+  u_riscv_core/u_m_extension/U908/Y (NOR2X0_HVT)          0.10       1.73 f
+  u_riscv_core/u_m_extension/U916/Y (AOI21X1_HVT)         0.13       1.85 r
+  u_riscv_core/u_m_extension/U924/Y (OAI21X1_HVT)         0.15       2.00 f
+  u_riscv_core/u_m_extension/U925/Y (AOI21X1_HVT)         0.10       2.10 r
+  u_riscv_core/u_m_extension/U926/Y (INVX0_HVT)           0.15       2.25 f
+  u_riscv_core/u_m_extension/U1206/Y (AOI21X1_HVT)        0.21       2.45 r
+  u_riscv_core/u_m_extension/U284/Y (XNOR2X1_HVT)         0.20       2.65 r
+  u_riscv_core/u_m_extension/U1688/Y (OAI21X1_HVT)        0.18       2.83 f
+  u_riscv_core/u_m_extension/U248/Y (XOR2X1_HVT)          0.16       2.99 r
+  u_riscv_core/u_m_extension/U1716/CO (FADDX1_HVT)        0.16       3.16 r
+  u_riscv_core/u_m_extension/U1701/CO (FADDX1_HVT)        0.14       3.30 r
+  u_riscv_core/u_m_extension/U1730/S (FADDX1_HVT)         0.22       3.52 f
+  u_riscv_core/u_m_extension/U1732/S (FADDX1_HVT)         0.20       3.72 r
+  u_riscv_core/u_m_extension/U2052/Y (NAND2X0_HVT)        0.07       3.79 f
+  u_riscv_core/u_m_extension/U197/Y (INVX0_HVT)           0.05       3.84 r
+  u_riscv_core/u_m_extension/U2055/Y (AOI21X1_HVT)        0.15       3.99 f
+  u_riscv_core/u_m_extension/U196/Y (OAI21X1_HVT)         0.15       4.13 r
+  u_riscv_core/u_m_extension/U2060/Y (AOI21X1_HVT)        0.13       4.27 f
+  u_riscv_core/u_m_extension/U195/Y (OAI21X1_HVT)         0.13       4.39 r
+  u_riscv_core/u_m_extension/U107/Y (AO21X1_HVT)          0.12       4.51 r
+  u_riscv_core/u_m_extension/U106/CO (FADDX1_RVT)         0.10       4.61 r
+  u_riscv_core/u_m_extension/U78/CO (FADDX1_HVT)          0.14       4.74 r
+  u_riscv_core/u_m_extension/U105/CO (FADDX1_RVT)         0.10       4.85 r
+  u_riscv_core/u_m_extension/U82/CO (FADDX1_HVT)          0.14       4.98 r
+  u_riscv_core/u_m_extension/U103/CO (FADDX1_RVT)         0.10       5.08 r
+  u_riscv_core/u_m_extension/U75/CO (FADDX1_HVT)          0.14       5.22 r
+  u_riscv_core/u_m_extension/U76/CO (FADDX1_HVT)          0.14       5.36 r
+  u_riscv_core/u_m_extension/U102/CO (FADDX1_RVT)         0.10       5.46 r
+  u_riscv_core/u_m_extension/U101/CO (FADDX1_RVT)         0.10       5.56 r
+  u_riscv_core/u_m_extension/U83/CO (FADDX1_HVT)          0.14       5.69 r
+  u_riscv_core/u_m_extension/U100/CO (FADDX1_RVT)         0.10       5.79 r
+  u_riscv_core/u_m_extension/U99/CO (FADDX1_RVT)          0.10       5.89 r
+  u_riscv_core/u_m_extension/U98/CO (FADDX1_RVT)          0.10       5.99 r
+  u_riscv_core/u_m_extension/U79/CO (FADDX1_HVT)          0.14       6.12 r
+  u_riscv_core/u_m_extension/U97/CO (FADDX1_RVT)          0.10       6.22 r
+  u_riscv_core/u_m_extension/U89/CO (FADDX1_HVT)          0.14       6.36 r
+  u_riscv_core/u_m_extension/U77/CO (FADDX1_HVT)          0.14       6.50 r
+  u_riscv_core/u_m_extension/U80/CO (FADDX1_HVT)          0.14       6.64 r
+  u_riscv_core/u_m_extension/U96/CO (FADDX1_RVT)          0.10       6.74 r
+  u_riscv_core/u_m_extension/U86/CO (FADDX1_HVT)          0.14       6.88 r
+  u_riscv_core/u_m_extension/U81/CO (FADDX1_HVT)          0.14       7.02 r
+  u_riscv_core/u_m_extension/U85/CO (FADDX1_HVT)          0.14       7.16 r
+  u_riscv_core/u_m_extension/U84/CO (FADDX1_HVT)          0.14       7.31 r
+  u_riscv_core/u_m_extension/U88/CO (FADDX1_HVT)          0.14       7.45 r
+  u_riscv_core/u_m_extension/U87/CO (FADDX1_HVT)          0.14       7.59 r
+  u_riscv_core/u_m_extension/U91/CO (FADDX1_HVT)          0.14       7.73 r
+  u_riscv_core/u_m_extension/U90/CO (FADDX1_HVT)          0.14       7.87 r
+  u_riscv_core/u_m_extension/U92/S (FADDX1_HVT)           0.21       8.08 f
+  u_riscv_core/u_m_extension/U3057/Y (AO21X1_HVT)         0.09       8.18 f
+  u_riscv_core/u_m_extension/m_result_o[28] (m_extension)
+                                                          0.00       8.18 f
+  u_riscv_core/U1922/Y (AOI21X1_HVT)                      0.12       8.29 r
+  u_riscv_core/U1923/Y (OAI21X1_HVT)                      0.13       8.43 f
+  u_riscv_core/alu_result_mem_reg[28]/D (DFFARX1_HVT)     0.00       8.43 f
+  data arrival time                                                  8.43
+
+  clock clk (rise edge)                                  10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.20       9.80
+  u_riscv_core/alu_result_mem_reg[28]/CLK (DFFARX1_HVT)
+                                                          0.00       9.80 r
+  library setup time                                     -0.03       9.77
+  data required time                                                 9.77
+  --------------------------------------------------------------------------
+  data required time                                                 9.77
+  data arrival time                                                 -8.43
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.34
+
+
+  Startpoint: u_riscv_core/rs2_addr_ex_reg[2]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_riscv_core/pc_if_reg[26]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  riscv_core         70000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_riscv_core/rs2_addr_ex_reg[2]/CLK (DFFARX1_HVT)       0.00 #     0.00 r
+  u_riscv_core/rs2_addr_ex_reg[2]/Q (DFFARX1_HVT)         0.32       0.32 f
+  u_riscv_core/U399/Y (XOR2X1_HVT)                        0.19       0.52 r
+  u_riscv_core/U400/Y (AND3X1_HVT)                        0.11       0.62 r
+  u_riscv_core/U204/Y (NAND4X0_RVT)                       0.12       0.74 f
+  u_riscv_core/U78/Y (NAND3X0_RVT)                        0.11       0.86 r
+  u_riscv_core/U17/Y (AND2X4_HVT)                         0.18       1.03 r
+  u_riscv_core/U181/Y (AO21X2_RVT)                        0.16       1.19 r
+  u_riscv_core/U474/Y (OA21X2_HVT)                        0.19       1.38 r
+  u_riscv_core/U63/Y (XOR2X1_HVT)                         0.13       1.52 r
+  u_riscv_core/U649/Y (NAND2X0_HVT)                       0.07       1.59 f
+  u_riscv_core/U40/Y (INVX0_HVT)                          0.05       1.64 r
+  u_riscv_core/U651/Y (AOI21X1_HVT)                       0.14       1.77 f
+  u_riscv_core/U652/Y (OAI21X1_HVT)                       0.12       1.89 r
+  u_riscv_core/U653/Y (AOI21X1_HVT)                       0.10       2.00 f
+  u_riscv_core/U143/Y (OAI21X1_HVT)                       0.15       2.15 r
+  u_riscv_core/U34/Y (AO21X1_HVT)                         0.12       2.26 r
+  u_riscv_core/U1415/CO (FADDX1_HVT)                      0.14       2.40 r
+  u_riscv_core/U1382/CO (FADDX1_HVT)                      0.14       2.54 r
+  u_riscv_core/U1185/CO (FADDX1_HVT)                      0.14       2.68 r
+  u_riscv_core/U1426/CO (FADDX1_HVT)                      0.14       2.82 r
+  u_riscv_core/U974/CO (FADDX1_HVT)                       0.14       2.97 r
+  u_riscv_core/U1173/CO (FADDX1_HVT)                      0.14       3.11 r
+  u_riscv_core/U1455/CO (FADDX1_HVT)                      0.14       3.25 r
+  u_riscv_core/U1362/CO (FADDX1_HVT)                      0.14       3.39 r
+  u_riscv_core/U779/CO (FADDX1_HVT)                       0.14       3.53 r
+  u_riscv_core/U889/CO (FADDX1_HVT)                       0.14       3.68 r
+  u_riscv_core/U1239/CO (FADDX1_HVT)                      0.14       3.82 r
+  u_riscv_core/U1033/CO (FADDX1_HVT)                      0.14       3.96 r
+  u_riscv_core/U739/CO (FADDX1_HVT)                       0.14       4.10 r
+  u_riscv_core/U1136/CO (FADDX1_HVT)                      0.14       4.24 r
+  u_riscv_core/U1116/CO (FADDX1_HVT)                      0.14       4.39 r
+  u_riscv_core/U1322/CO (FADDX1_HVT)                      0.14       4.53 r
+  u_riscv_core/U1300/CO (FADDX1_HVT)                      0.14       4.67 r
+  u_riscv_core/U1283/S (FADDX1_HVT)                       0.21       4.88 f
+  u_riscv_core/U1284/Y (NAND2X0_HVT)                      0.05       4.93 r
+  u_riscv_core/U1286/Y (AND4X1_HVT)                       0.15       5.07 r
+  u_riscv_core/U31/Y (NAND3X0_HVT)                        0.08       5.15 f
+  u_riscv_core/U140/Y (AOI21X1_HVT)                       0.11       5.26 r
+  u_riscv_core/U1288/Y (OA21X1_HVT)                       0.09       5.35 r
+  u_riscv_core/U1330/Y (AND4X1_HVT)                       0.13       5.48 r
+  u_riscv_core/U137/Y (AND3X1_HVT)                        0.09       5.57 r
+  u_riscv_core/U134/Y (NAND4X0_RVT)                       0.06       5.63 f
+  u_riscv_core/U14/Y (OA21X1_RVT)                         0.14       5.77 f
+  u_riscv_core/U15/Y (INVX4_RVT)                          0.09       5.86 r
+  u_riscv_core/U1606/Y (NAND2X0_HVT)                      0.07       5.92 f
+  u_riscv_core/U1608/Y (NAND2X0_HVT)                      0.07       6.00 r
+  u_riscv_core/U1610/Y (NAND2X0_HVT)                      0.10       6.09 f
+  u_riscv_core/U1616/Y (OAI21X1_HVT)                      0.20       6.29 r
+  u_riscv_core/U1627/Y (AOI21X1_HVT)                      0.14       6.43 f
+  u_riscv_core/U108/Y (OAI21X1_HVT)                       0.15       6.58 r
+  u_riscv_core/U105/Y (AO21X1_HVT)                        0.12       6.69 r
+  u_riscv_core/U1879/CO (FADDX1_HVT)                      0.14       6.83 r
+  u_riscv_core/U1897/CO (FADDX1_HVT)                      0.14       6.97 r
+  u_riscv_core/U1913/CO (FADDX1_HVT)                      0.14       7.11 r
+  u_riscv_core/U1929/CO (FADDX1_HVT)                      0.15       7.27 r
+  u_riscv_core/U1676/Y (NAND2X0_HVT)                      0.07       7.34 f
+  u_riscv_core/U103/Y (NAND3X0_RVT)                       0.06       7.40 r
+  u_riscv_core/U1938/CO (FADDX1_HVT)                      0.14       7.53 r
+  u_riscv_core/U1939/CO (FADDX1_HVT)                      0.15       7.69 r
+  u_riscv_core/U1677/Y (NAND2X0_HVT)                      0.07       7.76 f
+  u_riscv_core/U22/Y (NAND3X0_RVT)                        0.06       7.82 r
+  u_riscv_core/U2437/Y (NAND2X0_HVT)                      0.06       7.89 f
+  u_riscv_core/U101/Y (NAND3X0_RVT)                       0.06       7.94 r
+  u_riscv_core/U2465/CO (FADDX1_HVT)                      0.14       8.08 r
+  u_riscv_core/U2461/S (FADDX1_HVT)                       0.21       8.29 f
+  u_riscv_core/U2462/Y (MUX21X1_HVT)                      0.11       8.40 f
+  u_riscv_core/pc_if_reg[26]/D (DFFARX1_HVT)              0.00       8.40 f
+  data arrival time                                                  8.40
+
+  clock clk (rise edge)                                  10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.20       9.80
+  u_riscv_core/pc_if_reg[26]/CLK (DFFARX1_HVT)            0.00       9.80 r
+  library setup time                                     -0.04       9.76
+  data required time                                                 9.76
+  --------------------------------------------------------------------------
+  data required time                                                 9.76
+  data arrival time                                                 -8.40
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.36
+
+
+  Startpoint: u_riscv_core/rs2_addr_ex_reg[2]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_riscv_core/alu_result_mem_reg[27]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  riscv_core         70000                 saed32hvt_ss0p95v125c
+  m_extension        16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_riscv_core/rs2_addr_ex_reg[2]/CLK (DFFARX1_HVT)       0.00 #     0.00 r
+  u_riscv_core/rs2_addr_ex_reg[2]/Q (DFFARX1_HVT)         0.32       0.32 f
+  u_riscv_core/U399/Y (XOR2X1_HVT)                        0.19       0.52 r
+  u_riscv_core/U400/Y (AND3X1_HVT)                        0.11       0.62 r
+  u_riscv_core/U204/Y (NAND4X0_RVT)                       0.12       0.74 f
+  u_riscv_core/U78/Y (NAND3X0_RVT)                        0.11       0.86 r
+  u_riscv_core/U71/Y (INVX1_HVT)                          0.06       0.91 f
+  u_riscv_core/U70/Y (INVX1_HVT)                          0.06       0.97 r
+  u_riscv_core/U178/Y (NBUFFX2_HVT)                       0.12       1.09 r
+  u_riscv_core/U421/Y (OAI22X1_HVT)                       0.13       1.22 f
+  u_riscv_core/U160/Y (AO21X2_HVT)                        0.12       1.34 f
+  u_riscv_core/u_m_extension/operand_b_i[11] (m_extension)
+                                                          0.00       1.34 f
+  u_riscv_core/u_m_extension/U897/Y (NBUFFX2_HVT)         0.15       1.48 f
+  u_riscv_core/u_m_extension/U907/Y (NOR2X0_HVT)          0.14       1.63 r
+  u_riscv_core/u_m_extension/U908/Y (NOR2X0_HVT)          0.10       1.73 f
+  u_riscv_core/u_m_extension/U916/Y (AOI21X1_HVT)         0.13       1.85 r
+  u_riscv_core/u_m_extension/U924/Y (OAI21X1_HVT)         0.15       2.00 f
+  u_riscv_core/u_m_extension/U925/Y (AOI21X1_HVT)         0.10       2.10 r
+  u_riscv_core/u_m_extension/U926/Y (INVX0_HVT)           0.15       2.25 f
+  u_riscv_core/u_m_extension/U1206/Y (AOI21X1_HVT)        0.21       2.45 r
+  u_riscv_core/u_m_extension/U284/Y (XNOR2X1_HVT)         0.20       2.65 r
+  u_riscv_core/u_m_extension/U1688/Y (OAI21X1_HVT)        0.18       2.83 f
+  u_riscv_core/u_m_extension/U248/Y (XOR2X1_HVT)          0.16       2.99 r
+  u_riscv_core/u_m_extension/U1716/CO (FADDX1_HVT)        0.16       3.16 r
+  u_riscv_core/u_m_extension/U1701/CO (FADDX1_HVT)        0.14       3.30 r
+  u_riscv_core/u_m_extension/U1730/S (FADDX1_HVT)         0.22       3.52 f
+  u_riscv_core/u_m_extension/U1732/S (FADDX1_HVT)         0.20       3.72 r
+  u_riscv_core/u_m_extension/U2052/Y (NAND2X0_HVT)        0.07       3.79 f
+  u_riscv_core/u_m_extension/U197/Y (INVX0_HVT)           0.05       3.84 r
+  u_riscv_core/u_m_extension/U2055/Y (AOI21X1_HVT)        0.15       3.99 f
+  u_riscv_core/u_m_extension/U196/Y (OAI21X1_HVT)         0.15       4.13 r
+  u_riscv_core/u_m_extension/U2060/Y (AOI21X1_HVT)        0.13       4.27 f
+  u_riscv_core/u_m_extension/U195/Y (OAI21X1_HVT)         0.13       4.39 r
+  u_riscv_core/u_m_extension/U107/Y (AO21X1_HVT)          0.12       4.51 r
+  u_riscv_core/u_m_extension/U106/CO (FADDX1_RVT)         0.10       4.61 r
+  u_riscv_core/u_m_extension/U78/CO (FADDX1_HVT)          0.14       4.74 r
+  u_riscv_core/u_m_extension/U105/CO (FADDX1_RVT)         0.10       4.85 r
+  u_riscv_core/u_m_extension/U82/CO (FADDX1_HVT)          0.14       4.98 r
+  u_riscv_core/u_m_extension/U103/CO (FADDX1_RVT)         0.10       5.08 r
+  u_riscv_core/u_m_extension/U75/CO (FADDX1_HVT)          0.14       5.22 r
+  u_riscv_core/u_m_extension/U76/CO (FADDX1_HVT)          0.14       5.36 r
+  u_riscv_core/u_m_extension/U102/CO (FADDX1_RVT)         0.10       5.46 r
+  u_riscv_core/u_m_extension/U101/CO (FADDX1_RVT)         0.10       5.56 r
+  u_riscv_core/u_m_extension/U83/CO (FADDX1_HVT)          0.14       5.69 r
+  u_riscv_core/u_m_extension/U100/CO (FADDX1_RVT)         0.10       5.79 r
+  u_riscv_core/u_m_extension/U99/CO (FADDX1_RVT)          0.10       5.89 r
+  u_riscv_core/u_m_extension/U98/CO (FADDX1_RVT)          0.10       5.99 r
+  u_riscv_core/u_m_extension/U79/CO (FADDX1_HVT)          0.14       6.12 r
+  u_riscv_core/u_m_extension/U97/CO (FADDX1_RVT)          0.10       6.22 r
+  u_riscv_core/u_m_extension/U89/CO (FADDX1_HVT)          0.14       6.36 r
+  u_riscv_core/u_m_extension/U77/CO (FADDX1_HVT)          0.14       6.50 r
+  u_riscv_core/u_m_extension/U80/CO (FADDX1_HVT)          0.14       6.64 r
+  u_riscv_core/u_m_extension/U96/CO (FADDX1_RVT)          0.10       6.74 r
+  u_riscv_core/u_m_extension/U86/CO (FADDX1_HVT)          0.14       6.88 r
+  u_riscv_core/u_m_extension/U81/CO (FADDX1_HVT)          0.14       7.02 r
+  u_riscv_core/u_m_extension/U85/CO (FADDX1_HVT)          0.14       7.16 r
+  u_riscv_core/u_m_extension/U84/CO (FADDX1_HVT)          0.14       7.31 r
+  u_riscv_core/u_m_extension/U88/CO (FADDX1_HVT)          0.14       7.45 r
+  u_riscv_core/u_m_extension/U87/CO (FADDX1_HVT)          0.14       7.59 r
+  u_riscv_core/u_m_extension/U91/CO (FADDX1_HVT)          0.14       7.73 r
+  u_riscv_core/u_m_extension/U90/S (FADDX1_HVT)           0.21       7.94 f
+  u_riscv_core/u_m_extension/U3040/Y (AO21X1_HVT)         0.09       8.03 f
+  u_riscv_core/u_m_extension/m_result_o[27] (m_extension)
+                                                          0.00       8.03 f
+  u_riscv_core/U1900/Y (AOI21X1_HVT)                      0.12       8.15 r
+  u_riscv_core/U1901/Y (OAI21X1_HVT)                      0.13       8.29 f
+  u_riscv_core/alu_result_mem_reg[27]/D (DFFARX1_HVT)     0.00       8.29 f
+  data arrival time                                                  8.29
+
+  clock clk (rise edge)                                  10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.20       9.80
+  u_riscv_core/alu_result_mem_reg[27]/CLK (DFFARX1_HVT)
+                                                          0.00       9.80 r
+  library setup time                                     -0.03       9.77
+  data required time                                                 9.77
+  --------------------------------------------------------------------------
+  data required time                                                 9.77
+  data arrival time                                                 -8.29
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.49
+
+
+  Startpoint: u_riscv_core/rs2_addr_ex_reg[2]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_riscv_core/pc_if_reg[25]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  riscv_core         70000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_riscv_core/rs2_addr_ex_reg[2]/CLK (DFFARX1_HVT)       0.00 #     0.00 r
+  u_riscv_core/rs2_addr_ex_reg[2]/Q (DFFARX1_HVT)         0.32       0.32 f
+  u_riscv_core/U399/Y (XOR2X1_HVT)                        0.19       0.52 r
+  u_riscv_core/U400/Y (AND3X1_HVT)                        0.11       0.62 r
+  u_riscv_core/U204/Y (NAND4X0_RVT)                       0.12       0.74 f
+  u_riscv_core/U78/Y (NAND3X0_RVT)                        0.11       0.86 r
+  u_riscv_core/U17/Y (AND2X4_HVT)                         0.18       1.03 r
+  u_riscv_core/U181/Y (AO21X2_RVT)                        0.16       1.19 r
+  u_riscv_core/U474/Y (OA21X2_HVT)                        0.19       1.38 r
+  u_riscv_core/U63/Y (XOR2X1_HVT)                         0.13       1.52 r
+  u_riscv_core/U649/Y (NAND2X0_HVT)                       0.07       1.59 f
+  u_riscv_core/U40/Y (INVX0_HVT)                          0.05       1.64 r
+  u_riscv_core/U651/Y (AOI21X1_HVT)                       0.14       1.77 f
+  u_riscv_core/U652/Y (OAI21X1_HVT)                       0.12       1.89 r
+  u_riscv_core/U653/Y (AOI21X1_HVT)                       0.10       2.00 f
+  u_riscv_core/U143/Y (OAI21X1_HVT)                       0.15       2.15 r
+  u_riscv_core/U34/Y (AO21X1_HVT)                         0.12       2.26 r
+  u_riscv_core/U1415/CO (FADDX1_HVT)                      0.14       2.40 r
+  u_riscv_core/U1382/CO (FADDX1_HVT)                      0.14       2.54 r
+  u_riscv_core/U1185/CO (FADDX1_HVT)                      0.14       2.68 r
+  u_riscv_core/U1426/CO (FADDX1_HVT)                      0.14       2.82 r
+  u_riscv_core/U974/CO (FADDX1_HVT)                       0.14       2.97 r
+  u_riscv_core/U1173/CO (FADDX1_HVT)                      0.14       3.11 r
+  u_riscv_core/U1455/CO (FADDX1_HVT)                      0.14       3.25 r
+  u_riscv_core/U1362/CO (FADDX1_HVT)                      0.14       3.39 r
+  u_riscv_core/U779/CO (FADDX1_HVT)                       0.14       3.53 r
+  u_riscv_core/U889/CO (FADDX1_HVT)                       0.14       3.68 r
+  u_riscv_core/U1239/CO (FADDX1_HVT)                      0.14       3.82 r
+  u_riscv_core/U1033/CO (FADDX1_HVT)                      0.14       3.96 r
+  u_riscv_core/U739/CO (FADDX1_HVT)                       0.14       4.10 r
+  u_riscv_core/U1136/CO (FADDX1_HVT)                      0.14       4.24 r
+  u_riscv_core/U1116/CO (FADDX1_HVT)                      0.14       4.39 r
+  u_riscv_core/U1322/CO (FADDX1_HVT)                      0.14       4.53 r
+  u_riscv_core/U1300/CO (FADDX1_HVT)                      0.14       4.67 r
+  u_riscv_core/U1283/S (FADDX1_HVT)                       0.21       4.88 f
+  u_riscv_core/U1284/Y (NAND2X0_HVT)                      0.05       4.93 r
+  u_riscv_core/U1286/Y (AND4X1_HVT)                       0.15       5.07 r
+  u_riscv_core/U31/Y (NAND3X0_HVT)                        0.08       5.15 f
+  u_riscv_core/U140/Y (AOI21X1_HVT)                       0.11       5.26 r
+  u_riscv_core/U1288/Y (OA21X1_HVT)                       0.09       5.35 r
+  u_riscv_core/U1330/Y (AND4X1_HVT)                       0.13       5.48 r
+  u_riscv_core/U137/Y (AND3X1_HVT)                        0.09       5.57 r
+  u_riscv_core/U134/Y (NAND4X0_RVT)                       0.06       5.63 f
+  u_riscv_core/U14/Y (OA21X1_RVT)                         0.14       5.77 f
+  u_riscv_core/U15/Y (INVX4_RVT)                          0.09       5.86 r
+  u_riscv_core/U1606/Y (NAND2X0_HVT)                      0.07       5.92 f
+  u_riscv_core/U1608/Y (NAND2X0_HVT)                      0.07       6.00 r
+  u_riscv_core/U1610/Y (NAND2X0_HVT)                      0.10       6.09 f
+  u_riscv_core/U1616/Y (OAI21X1_HVT)                      0.20       6.29 r
+  u_riscv_core/U1627/Y (AOI21X1_HVT)                      0.14       6.43 f
+  u_riscv_core/U108/Y (OAI21X1_HVT)                       0.15       6.58 r
+  u_riscv_core/U105/Y (AO21X1_HVT)                        0.12       6.69 r
+  u_riscv_core/U1879/CO (FADDX1_HVT)                      0.14       6.83 r
+  u_riscv_core/U1897/CO (FADDX1_HVT)                      0.14       6.97 r
+  u_riscv_core/U1913/CO (FADDX1_HVT)                      0.14       7.11 r
+  u_riscv_core/U1929/CO (FADDX1_HVT)                      0.15       7.27 r
+  u_riscv_core/U1676/Y (NAND2X0_HVT)                      0.07       7.34 f
+  u_riscv_core/U103/Y (NAND3X0_RVT)                       0.06       7.40 r
+  u_riscv_core/U1938/CO (FADDX1_HVT)                      0.14       7.53 r
+  u_riscv_core/U1939/CO (FADDX1_HVT)                      0.15       7.69 r
+  u_riscv_core/U1677/Y (NAND2X0_HVT)                      0.07       7.76 f
+  u_riscv_core/U22/Y (NAND3X0_RVT)                        0.06       7.82 r
+  u_riscv_core/U2437/Y (NAND2X0_HVT)                      0.06       7.89 f
+  u_riscv_core/U101/Y (NAND3X0_RVT)                       0.06       7.94 r
+  u_riscv_core/U2465/S (FADDX1_HVT)                       0.20       8.15 f
+  u_riscv_core/U2466/Y (MUX21X1_HVT)                      0.11       8.26 f
+  u_riscv_core/pc_if_reg[25]/D (DFFARX1_HVT)              0.00       8.26 f
+  data arrival time                                                  8.26
+
+  clock clk (rise edge)                                  10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.20       9.80
+  u_riscv_core/pc_if_reg[25]/CLK (DFFARX1_HVT)            0.00       9.80 r
+  library setup time                                     -0.04       9.76
+  data required time                                                 9.76
+  --------------------------------------------------------------------------
+  data required time                                                 9.76
+  data arrival time                                                 -8.26
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.51
+
+
+  Startpoint: u_riscv_core/rs1_addr_ex_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_riscv_core/u_simd_accelerator/u_mac_engine/dot_acc_q_reg[31]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  riscv_core         70000                 saed32hvt_ss0p95v125c
+  simd_accelerator_top
+                     35000                 saed32hvt_ss0p95v125c
+  simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_riscv_core/rs1_addr_ex_reg[0]/CLK (DFFARX1_HVT)       0.00 #     0.00 r
+  u_riscv_core/rs1_addr_ex_reg[0]/Q (DFFARX1_HVT)         0.32       0.32 f
+  u_riscv_core/U304/Y (XOR2X1_HVT)                        0.19       0.51 r
+  u_riscv_core/U306/Y (AND3X1_HVT)                        0.11       0.62 r
+  u_riscv_core/U309/Y (AND3X1_HVT)                        0.09       0.71 r
+  u_riscv_core/U82/Y (NAND3X0_RVT)                        0.10       0.81 f
+  u_riscv_core/U74/Y (INVX1_HVT)                          0.07       0.88 r
+  u_riscv_core/U69/Y (INVX2_RVT)                          0.08       0.97 f
+  u_riscv_core/U350/Y (OAI22X1_HVT)                       0.12       1.09 r
+  u_riscv_core/U64/Y (AOI21X1_HVT)                        0.13       1.22 f
+  u_riscv_core/U49/Y (INVX4_HVT)                          0.08       1.30 r
+  u_riscv_core/u_simd_accelerator/scalar_in1_i[17] (simd_accelerator_top)
+                                                          0.00       1.30 r
+  u_riscv_core/u_simd_accelerator/U83/Y (AO22X1_HVT)      0.21       1.51 r
+  u_riscv_core/u_simd_accelerator/u_vrf/wdata_i[17] (simd_vrf_NUM_REGS16_VEC_WIDTH64_ADDR_WIDTH4)
+                                                          0.00       1.51 r
+  u_riscv_core/u_simd_accelerator/u_vrf/U410/Y (AO22X1_HVT)
+                                                          0.16       1.67 r
+  u_riscv_core/u_simd_accelerator/u_vrf/rdata_a_o[17] (simd_vrf_NUM_REGS16_VEC_WIDTH64_ADDR_WIDTH4)
+                                                          0.00       1.67 r
+  u_riscv_core/u_simd_accelerator/U184/Y (AO22X1_HVT)     0.11       1.78 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/vec_a_i[17] (simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64)
+                                                          0.00       1.78 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U582/Y (MUX21X1_HVT)
+                                                          0.14       1.92 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U594/Y (XNOR2X2_HVT)
+                                                          0.21       2.14 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U596/Y (NAND2X0_HVT)
+                                                          0.13       2.26 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U597/Y (NBUFFX2_HVT)
+                                                          0.14       2.40 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1687/Y (OAI22X1_HVT)
+                                                          0.12       2.52 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_59J6_131_2730/U187/SO (HADDX1_HVT)
+                                                          0.15       2.67 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_59J6_131_2730/U79/S (FADDX1_HVT)
+                                                          0.22       2.89 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U160/S (FADDX1_HVT)
+                                                          0.24       3.13 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U159/S (FADDX1_HVT)
+                                                          0.21       3.34 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U97/CO (FADDX1_HVT)
+                                                          0.15       3.49 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U96/CO (FADDX1_HVT)
+                                                          0.14       3.63 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U95/CO (FADDX1_HVT)
+                                                          0.14       3.77 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U94/CO (FADDX1_HVT)
+                                                          0.14       3.92 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U93/CO (FADDX1_HVT)
+                                                          0.14       4.06 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U92/CO (FADDX1_HVT)
+                                                          0.14       4.20 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U91/CO (FADDX1_HVT)
+                                                          0.14       4.34 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U90/CO (FADDX1_HVT)
+                                                          0.14       4.48 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U89/CO (FADDX1_HVT)
+                                                          0.14       4.63 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U88/CO (FADDX1_HVT)
+                                                          0.14       4.77 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U87/CO (FADDX1_HVT)
+                                                          0.14       4.91 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U86/CO (FADDX1_HVT)
+                                                          0.14       5.05 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U85/CO (FADDX1_HVT)
+                                                          0.14       5.19 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U84/CO (FADDX1_HVT)
+                                                          0.14       5.34 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U83/CO (FADDX1_HVT)
+                                                          0.14       5.48 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U82/CO (FADDX1_HVT)
+                                                          0.14       5.62 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U81/CO (FADDX1_HVT)
+                                                          0.14       5.76 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U80/CO (FADDX1_HVT)
+                                                          0.14       5.90 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U79/CO (FADDX1_HVT)
+                                                          0.14       6.05 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U78/CO (FADDX1_HVT)
+                                                          0.14       6.19 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U77/CO (FADDX1_HVT)
+                                                          0.14       6.33 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U76/CO (FADDX1_HVT)
+                                                          0.14       6.47 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U75/CO (FADDX1_HVT)
+                                                          0.14       6.62 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U74/CO (FADDX1_HVT)
+                                                          0.14       6.76 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U73/CO (FADDX1_HVT)
+                                                          0.14       6.90 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U72/CO (FADDX1_HVT)
+                                                          0.14       7.04 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U71/CO (FADDX1_HVT)
+                                                          0.14       7.18 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_113J6_134_3005/U70/CO (FADDX1_HVT)
+                                                          0.14       7.32 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U2704/Y (XOR2X1_HVT)
+                                                          0.18       7.49 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U2706/Y (XOR2X1_HVT)
+                                                          0.16       7.65 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U2708/Y (XOR2X1_HVT)
+                                                          0.17       7.82 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U2709/Y (XOR2X1_HVT)
+                                                          0.15       7.97 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U2710/Y (AOI22X1_HVT)
+                                                          0.12       8.09 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U2712/Y (NAND3X0_HVT)
+                                                          0.04       8.13 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/dot_acc_q_reg[31]/D (DFFARX1_HVT)
+                                                          0.00       8.13 r
+  data arrival time                                                  8.13
+
+  clock clk (rise edge)                                  10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.20       9.80
+  u_riscv_core/u_simd_accelerator/u_mac_engine/dot_acc_q_reg[31]/CLK (DFFARX1_HVT)
+                                                          0.00       9.80 r
+  library setup time                                     -0.08       9.72
+  data required time                                                 9.72
+  --------------------------------------------------------------------------
+  data required time                                                 9.72
+  data arrival time                                                 -8.13
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.59
+
+
+  Startpoint: u_riscv_core/rs2_addr_ex_reg[2]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_riscv_core/alu_result_mem_reg[26]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  riscv_core         70000                 saed32hvt_ss0p95v125c
+  m_extension        16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_riscv_core/rs2_addr_ex_reg[2]/CLK (DFFARX1_HVT)       0.00 #     0.00 r
+  u_riscv_core/rs2_addr_ex_reg[2]/Q (DFFARX1_HVT)         0.32       0.32 f
+  u_riscv_core/U399/Y (XOR2X1_HVT)                        0.19       0.52 r
+  u_riscv_core/U400/Y (AND3X1_HVT)                        0.11       0.62 r
+  u_riscv_core/U204/Y (NAND4X0_RVT)                       0.12       0.74 f
+  u_riscv_core/U78/Y (NAND3X0_RVT)                        0.11       0.86 r
+  u_riscv_core/U71/Y (INVX1_HVT)                          0.06       0.91 f
+  u_riscv_core/U70/Y (INVX1_HVT)                          0.06       0.97 r
+  u_riscv_core/U178/Y (NBUFFX2_HVT)                       0.12       1.09 r
+  u_riscv_core/U421/Y (OAI22X1_HVT)                       0.13       1.22 f
+  u_riscv_core/U160/Y (AO21X2_HVT)                        0.12       1.34 f
+  u_riscv_core/u_m_extension/operand_b_i[11] (m_extension)
+                                                          0.00       1.34 f
+  u_riscv_core/u_m_extension/U897/Y (NBUFFX2_HVT)         0.15       1.48 f
+  u_riscv_core/u_m_extension/U907/Y (NOR2X0_HVT)          0.14       1.63 r
+  u_riscv_core/u_m_extension/U908/Y (NOR2X0_HVT)          0.10       1.73 f
+  u_riscv_core/u_m_extension/U916/Y (AOI21X1_HVT)         0.13       1.85 r
+  u_riscv_core/u_m_extension/U924/Y (OAI21X1_HVT)         0.15       2.00 f
+  u_riscv_core/u_m_extension/U925/Y (AOI21X1_HVT)         0.10       2.10 r
+  u_riscv_core/u_m_extension/U926/Y (INVX0_HVT)           0.15       2.25 f
+  u_riscv_core/u_m_extension/U1206/Y (AOI21X1_HVT)        0.21       2.45 r
+  u_riscv_core/u_m_extension/U284/Y (XNOR2X1_HVT)         0.20       2.65 r
+  u_riscv_core/u_m_extension/U1688/Y (OAI21X1_HVT)        0.18       2.83 f
+  u_riscv_core/u_m_extension/U248/Y (XOR2X1_HVT)          0.16       2.99 r
+  u_riscv_core/u_m_extension/U1716/CO (FADDX1_HVT)        0.16       3.16 r
+  u_riscv_core/u_m_extension/U1701/CO (FADDX1_HVT)        0.14       3.30 r
+  u_riscv_core/u_m_extension/U1730/S (FADDX1_HVT)         0.22       3.52 f
+  u_riscv_core/u_m_extension/U1732/S (FADDX1_HVT)         0.20       3.72 r
+  u_riscv_core/u_m_extension/U2052/Y (NAND2X0_HVT)        0.07       3.79 f
+  u_riscv_core/u_m_extension/U197/Y (INVX0_HVT)           0.05       3.84 r
+  u_riscv_core/u_m_extension/U2055/Y (AOI21X1_HVT)        0.15       3.99 f
+  u_riscv_core/u_m_extension/U196/Y (OAI21X1_HVT)         0.15       4.13 r
+  u_riscv_core/u_m_extension/U2060/Y (AOI21X1_HVT)        0.13       4.27 f
+  u_riscv_core/u_m_extension/U195/Y (OAI21X1_HVT)         0.13       4.39 r
+  u_riscv_core/u_m_extension/U107/Y (AO21X1_HVT)          0.12       4.51 r
+  u_riscv_core/u_m_extension/U106/CO (FADDX1_RVT)         0.10       4.61 r
+  u_riscv_core/u_m_extension/U78/CO (FADDX1_HVT)          0.14       4.74 r
+  u_riscv_core/u_m_extension/U105/CO (FADDX1_RVT)         0.10       4.85 r
+  u_riscv_core/u_m_extension/U82/CO (FADDX1_HVT)          0.14       4.98 r
+  u_riscv_core/u_m_extension/U103/CO (FADDX1_RVT)         0.10       5.08 r
+  u_riscv_core/u_m_extension/U75/CO (FADDX1_HVT)          0.14       5.22 r
+  u_riscv_core/u_m_extension/U76/CO (FADDX1_HVT)          0.14       5.36 r
+  u_riscv_core/u_m_extension/U102/CO (FADDX1_RVT)         0.10       5.46 r
+  u_riscv_core/u_m_extension/U101/CO (FADDX1_RVT)         0.10       5.56 r
+  u_riscv_core/u_m_extension/U83/CO (FADDX1_HVT)          0.14       5.69 r
+  u_riscv_core/u_m_extension/U100/CO (FADDX1_RVT)         0.10       5.79 r
+  u_riscv_core/u_m_extension/U99/CO (FADDX1_RVT)          0.10       5.89 r
+  u_riscv_core/u_m_extension/U98/CO (FADDX1_RVT)          0.10       5.99 r
+  u_riscv_core/u_m_extension/U79/CO (FADDX1_HVT)          0.14       6.12 r
+  u_riscv_core/u_m_extension/U97/CO (FADDX1_RVT)          0.10       6.22 r
+  u_riscv_core/u_m_extension/U89/CO (FADDX1_HVT)          0.14       6.36 r
+  u_riscv_core/u_m_extension/U77/CO (FADDX1_HVT)          0.14       6.50 r
+  u_riscv_core/u_m_extension/U80/CO (FADDX1_HVT)          0.14       6.64 r
+  u_riscv_core/u_m_extension/U96/CO (FADDX1_RVT)          0.10       6.74 r
+  u_riscv_core/u_m_extension/U86/CO (FADDX1_HVT)          0.14       6.88 r
+  u_riscv_core/u_m_extension/U81/CO (FADDX1_HVT)          0.14       7.02 r
+  u_riscv_core/u_m_extension/U85/CO (FADDX1_HVT)          0.14       7.16 r
+  u_riscv_core/u_m_extension/U84/CO (FADDX1_HVT)          0.14       7.31 r
+  u_riscv_core/u_m_extension/U88/CO (FADDX1_HVT)          0.14       7.45 r
+  u_riscv_core/u_m_extension/U87/CO (FADDX1_HVT)          0.14       7.59 r
+  u_riscv_core/u_m_extension/U91/S (FADDX1_HVT)           0.21       7.80 f
+  u_riscv_core/u_m_extension/U3018/Y (AO21X1_HVT)         0.09       7.89 f
+  u_riscv_core/u_m_extension/m_result_o[26] (m_extension)
+                                                          0.00       7.89 f
+  u_riscv_core/U1872/Y (AOI21X1_HVT)                      0.12       8.01 r
+  u_riscv_core/U1873/Y (OAI21X1_HVT)                      0.13       8.14 f
+  u_riscv_core/alu_result_mem_reg[26]/D (DFFARX1_HVT)     0.00       8.14 f
+  data arrival time                                                  8.14
+
+  clock clk (rise edge)                                  10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.20       9.80
+  u_riscv_core/alu_result_mem_reg[26]/CLK (DFFARX1_HVT)
+                                                          0.00       9.80 r
+  library setup time                                     -0.03       9.77
+  data required time                                                 9.77
+  --------------------------------------------------------------------------
+  data required time                                                 9.77
+  data arrival time                                                 -8.14
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.63
+
+
+  Startpoint: u_riscv_core/rs2_addr_ex_reg[2]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_riscv_core/pc_if_reg[24]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  riscv_core         70000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_riscv_core/rs2_addr_ex_reg[2]/CLK (DFFARX1_HVT)       0.00 #     0.00 r
+  u_riscv_core/rs2_addr_ex_reg[2]/Q (DFFARX1_HVT)         0.32       0.32 f
+  u_riscv_core/U399/Y (XOR2X1_HVT)                        0.19       0.52 r
+  u_riscv_core/U400/Y (AND3X1_HVT)                        0.11       0.62 r
+  u_riscv_core/U204/Y (NAND4X0_RVT)                       0.12       0.74 f
+  u_riscv_core/U78/Y (NAND3X0_RVT)                        0.11       0.86 r
+  u_riscv_core/U17/Y (AND2X4_HVT)                         0.18       1.03 r
+  u_riscv_core/U181/Y (AO21X2_RVT)                        0.16       1.19 r
+  u_riscv_core/U474/Y (OA21X2_HVT)                        0.19       1.38 r
+  u_riscv_core/U63/Y (XOR2X1_HVT)                         0.13       1.52 r
+  u_riscv_core/U649/Y (NAND2X0_HVT)                       0.07       1.59 f
+  u_riscv_core/U40/Y (INVX0_HVT)                          0.05       1.64 r
+  u_riscv_core/U651/Y (AOI21X1_HVT)                       0.14       1.77 f
+  u_riscv_core/U652/Y (OAI21X1_HVT)                       0.12       1.89 r
+  u_riscv_core/U653/Y (AOI21X1_HVT)                       0.10       2.00 f
+  u_riscv_core/U143/Y (OAI21X1_HVT)                       0.15       2.15 r
+  u_riscv_core/U34/Y (AO21X1_HVT)                         0.12       2.26 r
+  u_riscv_core/U1415/CO (FADDX1_HVT)                      0.14       2.40 r
+  u_riscv_core/U1382/CO (FADDX1_HVT)                      0.14       2.54 r
+  u_riscv_core/U1185/CO (FADDX1_HVT)                      0.14       2.68 r
+  u_riscv_core/U1426/CO (FADDX1_HVT)                      0.14       2.82 r
+  u_riscv_core/U974/CO (FADDX1_HVT)                       0.14       2.97 r
+  u_riscv_core/U1173/CO (FADDX1_HVT)                      0.14       3.11 r
+  u_riscv_core/U1455/CO (FADDX1_HVT)                      0.14       3.25 r
+  u_riscv_core/U1362/CO (FADDX1_HVT)                      0.14       3.39 r
+  u_riscv_core/U779/CO (FADDX1_HVT)                       0.14       3.53 r
+  u_riscv_core/U889/CO (FADDX1_HVT)                       0.14       3.68 r
+  u_riscv_core/U1239/CO (FADDX1_HVT)                      0.14       3.82 r
+  u_riscv_core/U1033/CO (FADDX1_HVT)                      0.14       3.96 r
+  u_riscv_core/U739/CO (FADDX1_HVT)                       0.14       4.10 r
+  u_riscv_core/U1136/CO (FADDX1_HVT)                      0.14       4.24 r
+  u_riscv_core/U1116/CO (FADDX1_HVT)                      0.14       4.39 r
+  u_riscv_core/U1322/CO (FADDX1_HVT)                      0.14       4.53 r
+  u_riscv_core/U1300/CO (FADDX1_HVT)                      0.14       4.67 r
+  u_riscv_core/U1283/S (FADDX1_HVT)                       0.21       4.88 f
+  u_riscv_core/U1284/Y (NAND2X0_HVT)                      0.05       4.93 r
+  u_riscv_core/U1286/Y (AND4X1_HVT)                       0.15       5.07 r
+  u_riscv_core/U31/Y (NAND3X0_HVT)                        0.08       5.15 f
+  u_riscv_core/U140/Y (AOI21X1_HVT)                       0.11       5.26 r
+  u_riscv_core/U1288/Y (OA21X1_HVT)                       0.09       5.35 r
+  u_riscv_core/U1330/Y (AND4X1_HVT)                       0.13       5.48 r
+  u_riscv_core/U137/Y (AND3X1_HVT)                        0.09       5.57 r
+  u_riscv_core/U134/Y (NAND4X0_RVT)                       0.06       5.63 f
+  u_riscv_core/U14/Y (OA21X1_RVT)                         0.14       5.77 f
+  u_riscv_core/U15/Y (INVX4_RVT)                          0.09       5.86 r
+  u_riscv_core/U1606/Y (NAND2X0_HVT)                      0.07       5.92 f
+  u_riscv_core/U1608/Y (NAND2X0_HVT)                      0.07       6.00 r
+  u_riscv_core/U1610/Y (NAND2X0_HVT)                      0.10       6.09 f
+  u_riscv_core/U1616/Y (OAI21X1_HVT)                      0.20       6.29 r
+  u_riscv_core/U1627/Y (AOI21X1_HVT)                      0.14       6.43 f
+  u_riscv_core/U108/Y (OAI21X1_HVT)                       0.15       6.58 r
+  u_riscv_core/U105/Y (AO21X1_HVT)                        0.12       6.69 r
+  u_riscv_core/U1879/CO (FADDX1_HVT)                      0.14       6.83 r
+  u_riscv_core/U1897/CO (FADDX1_HVT)                      0.14       6.97 r
+  u_riscv_core/U1913/CO (FADDX1_HVT)                      0.14       7.11 r
+  u_riscv_core/U1929/CO (FADDX1_HVT)                      0.15       7.27 r
+  u_riscv_core/U1676/Y (NAND2X0_HVT)                      0.07       7.34 f
+  u_riscv_core/U103/Y (NAND3X0_RVT)                       0.06       7.40 r
+  u_riscv_core/U1938/CO (FADDX1_HVT)                      0.14       7.53 r
+  u_riscv_core/U1939/CO (FADDX1_HVT)                      0.15       7.69 r
+  u_riscv_core/U1677/Y (NAND2X0_HVT)                      0.07       7.76 f
+  u_riscv_core/U22/Y (NAND3X0_RVT)                        0.06       7.82 r
+  u_riscv_core/U1681/Y (XOR2X1_HVT)                       0.12       7.95 r
+  u_riscv_core/U1699/Y (MUX21X1_HVT)                      0.12       8.07 r
+  u_riscv_core/pc_if_reg[24]/D (DFFARX1_HVT)              0.00       8.07 r
+  data arrival time                                                  8.07
+
+  clock clk (rise edge)                                  10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.20       9.80
+  u_riscv_core/pc_if_reg[24]/CLK (DFFARX1_HVT)            0.00       9.80 r
+  library setup time                                     -0.08       9.72
+  data required time                                                 9.72
+  --------------------------------------------------------------------------
+  data required time                                                 9.72
+  data arrival time                                                 -8.07
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.65
+
+
+  Startpoint: u_riscv_core/rs1_addr_ex_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[2].u_mac_lane/acc_q_reg[3]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  riscv_core         70000                 saed32hvt_ss0p95v125c
+  simd_accelerator_top
+                     35000                 saed32hvt_ss0p95v125c
+  simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_riscv_core/rs1_addr_ex_reg[0]/CLK (DFFARX1_HVT)       0.00 #     0.00 r
+  u_riscv_core/rs1_addr_ex_reg[0]/Q (DFFARX1_HVT)         0.32       0.32 f
+  u_riscv_core/U304/Y (XOR2X1_HVT)                        0.19       0.51 r
+  u_riscv_core/U306/Y (AND3X1_HVT)                        0.11       0.62 r
+  u_riscv_core/U309/Y (AND3X1_HVT)                        0.09       0.71 r
+  u_riscv_core/U82/Y (NAND3X0_RVT)                        0.10       0.81 f
+  u_riscv_core/U74/Y (INVX1_HVT)                          0.07       0.88 r
+  u_riscv_core/U69/Y (INVX2_RVT)                          0.08       0.97 f
+  u_riscv_core/U350/Y (OAI22X1_HVT)                       0.12       1.09 r
+  u_riscv_core/U64/Y (AOI21X1_HVT)                        0.13       1.22 f
+  u_riscv_core/U49/Y (INVX4_HVT)                          0.08       1.30 r
+  u_riscv_core/u_simd_accelerator/scalar_in1_i[17] (simd_accelerator_top)
+                                                          0.00       1.30 r
+  u_riscv_core/u_simd_accelerator/U83/Y (AO22X1_HVT)      0.21       1.51 r
+  u_riscv_core/u_simd_accelerator/u_vrf/wdata_i[17] (simd_vrf_NUM_REGS16_VEC_WIDTH64_ADDR_WIDTH4)
+                                                          0.00       1.51 r
+  u_riscv_core/u_simd_accelerator/u_vrf/U410/Y (AO22X1_HVT)
+                                                          0.16       1.67 r
+  u_riscv_core/u_simd_accelerator/u_vrf/rdata_a_o[17] (simd_vrf_NUM_REGS16_VEC_WIDTH64_ADDR_WIDTH4)
+                                                          0.00       1.67 r
+  u_riscv_core/u_simd_accelerator/U184/Y (AO22X1_HVT)     0.11       1.78 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/vec_a_i[17] (simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64)
+                                                          0.00       1.78 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U349/Y (MUX21X1_HVT)
+                                                          0.14       1.92 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U361/Y (XNOR2X2_HVT)
+                                                          0.20       2.13 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U363/Y (NAND2X0_HVT)
+                                                          0.12       2.25 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U364/Y (NBUFFX2_HVT)
+                                                          0.12       2.37 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1767/Y (OAI22X1_HVT)
+                                                          0.12       2.49 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U187/SO (HADDX1_HVT)
+                                                          0.15       2.64 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U79/CO (FADDX1_HVT)
+                                                          0.14       2.78 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U78/CO (FADDX1_HVT)
+                                                          0.14       2.93 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U77/CO (FADDX1_HVT)
+                                                          0.14       3.07 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U76/CO (FADDX1_HVT)
+                                                          0.14       3.21 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U75/CO (FADDX1_HVT)
+                                                          0.14       3.35 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U74/CO (FADDX1_HVT)
+                                                          0.14       3.49 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U73/CO (FADDX1_HVT)
+                                                          0.14       3.64 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U72/CO (FADDX1_HVT)
+                                                          0.14       3.78 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U71/CO (FADDX1_HVT)
+                                                          0.14       3.92 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U70/CO (FADDX1_HVT)
+                                                          0.14       4.06 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U69/CO (FADDX1_HVT)
+                                                          0.14       4.20 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U68/CO (FADDX1_HVT)
+                                                          0.14       4.35 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U67/CO (FADDX1_HVT)
+                                                          0.14       4.49 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U66/CO (FADDX1_HVT)
+                                                          0.14       4.63 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U65/CO (FADDX1_HVT)
+                                                          0.14       4.77 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U64/CO (FADDX1_HVT)
+                                                          0.14       4.92 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U63/CO (FADDX1_HVT)
+                                                          0.14       5.06 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U62/CO (FADDX1_HVT)
+                                                          0.14       5.20 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U61/CO (FADDX1_HVT)
+                                                          0.14       5.34 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U60/CO (FADDX1_HVT)
+                                                          0.14       5.48 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U59/CO (FADDX1_HVT)
+                                                          0.14       5.63 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U58/CO (FADDX1_HVT)
+                                                          0.14       5.77 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U57/CO (FADDX1_HVT)
+                                                          0.14       5.91 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U56/CO (FADDX1_HVT)
+                                                          0.14       6.05 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U55/CO (FADDX1_HVT)
+                                                          0.14       6.19 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U54/CO (FADDX1_HVT)
+                                                          0.14       6.34 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U53/CO (FADDX1_HVT)
+                                                          0.14       6.48 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U52/S (FADDX1_HVT)
+                                                          0.24       6.71 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1505/Y (INVX0_HVT)
+                                                          0.04       6.76 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1506/Y (NAND3X0_HVT)
+                                                          0.10       6.86 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1514/Y (NAND2X0_HVT)
+                                                          0.08       6.94 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U48/Y (XOR2X1_HVT)
+                                                          0.19       7.13 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1515/Y (XOR2X1_HVT)
+                                                          0.16       7.30 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U45/Y (XNOR2X1_HVT)
+                                                          0.17       7.47 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1532/Y (INVX0_HVT)
+                                                          0.04       7.51 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U44/Y (NAND3X0_RVT)
+                                                          0.20       7.71 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U43/Y (INVX2_HVT)
+                                                          0.16       7.87 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1950/Y (OR3X1_HVT)
+                                                          0.16       8.02 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[2].u_mac_lane/acc_q_reg[3]/D (DFFARX1_HVT)
+                                                          0.00       8.02 r
+  data arrival time                                                  8.02
+
+  clock clk (rise edge)                                  10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.20       9.80
+  u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[2].u_mac_lane/acc_q_reg[3]/CLK (DFFARX1_HVT)
+                                                          0.00       9.80 r
+  library setup time                                     -0.08       9.72
+  data required time                                                 9.72
+  --------------------------------------------------------------------------
+  data required time                                                 9.72
+  data arrival time                                                 -8.02
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.70
+
+
+  Startpoint: u_riscv_core/rs1_addr_ex_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[2].u_mac_lane/acc_q_reg[6]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  riscv_core         70000                 saed32hvt_ss0p95v125c
+  simd_accelerator_top
+                     35000                 saed32hvt_ss0p95v125c
+  simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_riscv_core/rs1_addr_ex_reg[0]/CLK (DFFARX1_HVT)       0.00 #     0.00 r
+  u_riscv_core/rs1_addr_ex_reg[0]/Q (DFFARX1_HVT)         0.32       0.32 f
+  u_riscv_core/U304/Y (XOR2X1_HVT)                        0.19       0.51 r
+  u_riscv_core/U306/Y (AND3X1_HVT)                        0.11       0.62 r
+  u_riscv_core/U309/Y (AND3X1_HVT)                        0.09       0.71 r
+  u_riscv_core/U82/Y (NAND3X0_RVT)                        0.10       0.81 f
+  u_riscv_core/U74/Y (INVX1_HVT)                          0.07       0.88 r
+  u_riscv_core/U69/Y (INVX2_RVT)                          0.08       0.97 f
+  u_riscv_core/U350/Y (OAI22X1_HVT)                       0.12       1.09 r
+  u_riscv_core/U64/Y (AOI21X1_HVT)                        0.13       1.22 f
+  u_riscv_core/U49/Y (INVX4_HVT)                          0.08       1.30 r
+  u_riscv_core/u_simd_accelerator/scalar_in1_i[17] (simd_accelerator_top)
+                                                          0.00       1.30 r
+  u_riscv_core/u_simd_accelerator/U83/Y (AO22X1_HVT)      0.21       1.51 r
+  u_riscv_core/u_simd_accelerator/u_vrf/wdata_i[17] (simd_vrf_NUM_REGS16_VEC_WIDTH64_ADDR_WIDTH4)
+                                                          0.00       1.51 r
+  u_riscv_core/u_simd_accelerator/u_vrf/U410/Y (AO22X1_HVT)
+                                                          0.16       1.67 r
+  u_riscv_core/u_simd_accelerator/u_vrf/rdata_a_o[17] (simd_vrf_NUM_REGS16_VEC_WIDTH64_ADDR_WIDTH4)
+                                                          0.00       1.67 r
+  u_riscv_core/u_simd_accelerator/U184/Y (AO22X1_HVT)     0.11       1.78 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/vec_a_i[17] (simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64)
+                                                          0.00       1.78 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U349/Y (MUX21X1_HVT)
+                                                          0.14       1.92 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U361/Y (XNOR2X2_HVT)
+                                                          0.20       2.13 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U363/Y (NAND2X0_HVT)
+                                                          0.12       2.25 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U364/Y (NBUFFX2_HVT)
+                                                          0.12       2.37 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1767/Y (OAI22X1_HVT)
+                                                          0.12       2.49 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U187/SO (HADDX1_HVT)
+                                                          0.15       2.64 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U79/CO (FADDX1_HVT)
+                                                          0.14       2.78 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U78/CO (FADDX1_HVT)
+                                                          0.14       2.93 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U77/CO (FADDX1_HVT)
+                                                          0.14       3.07 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U76/CO (FADDX1_HVT)
+                                                          0.14       3.21 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U75/CO (FADDX1_HVT)
+                                                          0.14       3.35 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U74/CO (FADDX1_HVT)
+                                                          0.14       3.49 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U73/CO (FADDX1_HVT)
+                                                          0.14       3.64 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U72/CO (FADDX1_HVT)
+                                                          0.14       3.78 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U71/CO (FADDX1_HVT)
+                                                          0.14       3.92 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U70/CO (FADDX1_HVT)
+                                                          0.14       4.06 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U69/CO (FADDX1_HVT)
+                                                          0.14       4.20 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U68/CO (FADDX1_HVT)
+                                                          0.14       4.35 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U67/CO (FADDX1_HVT)
+                                                          0.14       4.49 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U66/CO (FADDX1_HVT)
+                                                          0.14       4.63 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U65/CO (FADDX1_HVT)
+                                                          0.14       4.77 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U64/CO (FADDX1_HVT)
+                                                          0.14       4.92 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U63/CO (FADDX1_HVT)
+                                                          0.14       5.06 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U62/CO (FADDX1_HVT)
+                                                          0.14       5.20 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U61/CO (FADDX1_HVT)
+                                                          0.14       5.34 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U60/CO (FADDX1_HVT)
+                                                          0.14       5.48 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U59/CO (FADDX1_HVT)
+                                                          0.14       5.63 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U58/CO (FADDX1_HVT)
+                                                          0.14       5.77 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U57/CO (FADDX1_HVT)
+                                                          0.14       5.91 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U56/CO (FADDX1_HVT)
+                                                          0.14       6.05 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U55/CO (FADDX1_HVT)
+                                                          0.14       6.19 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U54/CO (FADDX1_HVT)
+                                                          0.14       6.34 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U53/CO (FADDX1_HVT)
+                                                          0.14       6.48 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U52/S (FADDX1_HVT)
+                                                          0.24       6.71 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1505/Y (INVX0_HVT)
+                                                          0.04       6.76 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1506/Y (NAND3X0_HVT)
+                                                          0.10       6.86 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1514/Y (NAND2X0_HVT)
+                                                          0.08       6.94 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U48/Y (XOR2X1_HVT)
+                                                          0.19       7.13 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1515/Y (XOR2X1_HVT)
+                                                          0.16       7.30 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U45/Y (XNOR2X1_HVT)
+                                                          0.17       7.47 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1532/Y (INVX0_HVT)
+                                                          0.04       7.51 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U44/Y (NAND3X0_RVT)
+                                                          0.20       7.71 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U43/Y (INVX2_HVT)
+                                                          0.16       7.87 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1955/Y (OR3X1_HVT)
+                                                          0.16       8.02 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[2].u_mac_lane/acc_q_reg[6]/D (DFFARX1_HVT)
+                                                          0.00       8.02 r
+  data arrival time                                                  8.02
+
+  clock clk (rise edge)                                  10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.20       9.80
+  u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[2].u_mac_lane/acc_q_reg[6]/CLK (DFFARX1_HVT)
+                                                          0.00       9.80 r
+  library setup time                                     -0.08       9.72
+  data required time                                                 9.72
+  --------------------------------------------------------------------------
+  data required time                                                 9.72
+  data arrival time                                                 -8.02
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.70
+
+
+  Startpoint: u_riscv_core/rs1_addr_ex_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[2].u_mac_lane/acc_q_reg[7]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  riscv_core         70000                 saed32hvt_ss0p95v125c
+  simd_accelerator_top
+                     35000                 saed32hvt_ss0p95v125c
+  simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_riscv_core/rs1_addr_ex_reg[0]/CLK (DFFARX1_HVT)       0.00 #     0.00 r
+  u_riscv_core/rs1_addr_ex_reg[0]/Q (DFFARX1_HVT)         0.32       0.32 f
+  u_riscv_core/U304/Y (XOR2X1_HVT)                        0.19       0.51 r
+  u_riscv_core/U306/Y (AND3X1_HVT)                        0.11       0.62 r
+  u_riscv_core/U309/Y (AND3X1_HVT)                        0.09       0.71 r
+  u_riscv_core/U82/Y (NAND3X0_RVT)                        0.10       0.81 f
+  u_riscv_core/U74/Y (INVX1_HVT)                          0.07       0.88 r
+  u_riscv_core/U69/Y (INVX2_RVT)                          0.08       0.97 f
+  u_riscv_core/U350/Y (OAI22X1_HVT)                       0.12       1.09 r
+  u_riscv_core/U64/Y (AOI21X1_HVT)                        0.13       1.22 f
+  u_riscv_core/U49/Y (INVX4_HVT)                          0.08       1.30 r
+  u_riscv_core/u_simd_accelerator/scalar_in1_i[17] (simd_accelerator_top)
+                                                          0.00       1.30 r
+  u_riscv_core/u_simd_accelerator/U83/Y (AO22X1_HVT)      0.21       1.51 r
+  u_riscv_core/u_simd_accelerator/u_vrf/wdata_i[17] (simd_vrf_NUM_REGS16_VEC_WIDTH64_ADDR_WIDTH4)
+                                                          0.00       1.51 r
+  u_riscv_core/u_simd_accelerator/u_vrf/U410/Y (AO22X1_HVT)
+                                                          0.16       1.67 r
+  u_riscv_core/u_simd_accelerator/u_vrf/rdata_a_o[17] (simd_vrf_NUM_REGS16_VEC_WIDTH64_ADDR_WIDTH4)
+                                                          0.00       1.67 r
+  u_riscv_core/u_simd_accelerator/U184/Y (AO22X1_HVT)     0.11       1.78 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/vec_a_i[17] (simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64)
+                                                          0.00       1.78 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U349/Y (MUX21X1_HVT)
+                                                          0.14       1.92 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U361/Y (XNOR2X2_HVT)
+                                                          0.20       2.13 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U363/Y (NAND2X0_HVT)
+                                                          0.12       2.25 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U364/Y (NBUFFX2_HVT)
+                                                          0.12       2.37 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1767/Y (OAI22X1_HVT)
+                                                          0.12       2.49 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U187/SO (HADDX1_HVT)
+                                                          0.15       2.64 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U79/CO (FADDX1_HVT)
+                                                          0.14       2.78 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U78/CO (FADDX1_HVT)
+                                                          0.14       2.93 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U77/CO (FADDX1_HVT)
+                                                          0.14       3.07 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U76/CO (FADDX1_HVT)
+                                                          0.14       3.21 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U75/CO (FADDX1_HVT)
+                                                          0.14       3.35 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U74/CO (FADDX1_HVT)
+                                                          0.14       3.49 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U73/CO (FADDX1_HVT)
+                                                          0.14       3.64 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U72/CO (FADDX1_HVT)
+                                                          0.14       3.78 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U71/CO (FADDX1_HVT)
+                                                          0.14       3.92 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U70/CO (FADDX1_HVT)
+                                                          0.14       4.06 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U69/CO (FADDX1_HVT)
+                                                          0.14       4.20 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U68/CO (FADDX1_HVT)
+                                                          0.14       4.35 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U67/CO (FADDX1_HVT)
+                                                          0.14       4.49 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U66/CO (FADDX1_HVT)
+                                                          0.14       4.63 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U65/CO (FADDX1_HVT)
+                                                          0.14       4.77 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U64/CO (FADDX1_HVT)
+                                                          0.14       4.92 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U63/CO (FADDX1_HVT)
+                                                          0.14       5.06 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U62/CO (FADDX1_HVT)
+                                                          0.14       5.20 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U61/CO (FADDX1_HVT)
+                                                          0.14       5.34 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U60/CO (FADDX1_HVT)
+                                                          0.14       5.48 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U59/CO (FADDX1_HVT)
+                                                          0.14       5.63 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U58/CO (FADDX1_HVT)
+                                                          0.14       5.77 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U57/CO (FADDX1_HVT)
+                                                          0.14       5.91 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U56/CO (FADDX1_HVT)
+                                                          0.14       6.05 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U55/CO (FADDX1_HVT)
+                                                          0.14       6.19 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U54/CO (FADDX1_HVT)
+                                                          0.14       6.34 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U53/CO (FADDX1_HVT)
+                                                          0.14       6.48 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U52/S (FADDX1_HVT)
+                                                          0.24       6.71 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1505/Y (INVX0_HVT)
+                                                          0.04       6.76 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1506/Y (NAND3X0_HVT)
+                                                          0.10       6.86 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1514/Y (NAND2X0_HVT)
+                                                          0.08       6.94 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U48/Y (XOR2X1_HVT)
+                                                          0.19       7.13 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1515/Y (XOR2X1_HVT)
+                                                          0.16       7.30 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U45/Y (XNOR2X1_HVT)
+                                                          0.17       7.47 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1532/Y (INVX0_HVT)
+                                                          0.04       7.51 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U44/Y (NAND3X0_RVT)
+                                                          0.20       7.71 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U43/Y (INVX2_HVT)
+                                                          0.16       7.87 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1960/Y (OR3X1_HVT)
+                                                          0.16       8.02 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[2].u_mac_lane/acc_q_reg[7]/D (DFFARX1_HVT)
+                                                          0.00       8.02 r
+  data arrival time                                                  8.02
+
+  clock clk (rise edge)                                  10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.20       9.80
+  u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[2].u_mac_lane/acc_q_reg[7]/CLK (DFFARX1_HVT)
+                                                          0.00       9.80 r
+  library setup time                                     -0.08       9.72
+  data required time                                                 9.72
+  --------------------------------------------------------------------------
+  data required time                                                 9.72
+  data arrival time                                                 -8.02
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.70
+
+
+  Startpoint: u_riscv_core/rs1_addr_ex_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[2].u_mac_lane/acc_q_reg[8]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  riscv_core         70000                 saed32hvt_ss0p95v125c
+  simd_accelerator_top
+                     35000                 saed32hvt_ss0p95v125c
+  simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_riscv_core/rs1_addr_ex_reg[0]/CLK (DFFARX1_HVT)       0.00 #     0.00 r
+  u_riscv_core/rs1_addr_ex_reg[0]/Q (DFFARX1_HVT)         0.32       0.32 f
+  u_riscv_core/U304/Y (XOR2X1_HVT)                        0.19       0.51 r
+  u_riscv_core/U306/Y (AND3X1_HVT)                        0.11       0.62 r
+  u_riscv_core/U309/Y (AND3X1_HVT)                        0.09       0.71 r
+  u_riscv_core/U82/Y (NAND3X0_RVT)                        0.10       0.81 f
+  u_riscv_core/U74/Y (INVX1_HVT)                          0.07       0.88 r
+  u_riscv_core/U69/Y (INVX2_RVT)                          0.08       0.97 f
+  u_riscv_core/U350/Y (OAI22X1_HVT)                       0.12       1.09 r
+  u_riscv_core/U64/Y (AOI21X1_HVT)                        0.13       1.22 f
+  u_riscv_core/U49/Y (INVX4_HVT)                          0.08       1.30 r
+  u_riscv_core/u_simd_accelerator/scalar_in1_i[17] (simd_accelerator_top)
+                                                          0.00       1.30 r
+  u_riscv_core/u_simd_accelerator/U83/Y (AO22X1_HVT)      0.21       1.51 r
+  u_riscv_core/u_simd_accelerator/u_vrf/wdata_i[17] (simd_vrf_NUM_REGS16_VEC_WIDTH64_ADDR_WIDTH4)
+                                                          0.00       1.51 r
+  u_riscv_core/u_simd_accelerator/u_vrf/U410/Y (AO22X1_HVT)
+                                                          0.16       1.67 r
+  u_riscv_core/u_simd_accelerator/u_vrf/rdata_a_o[17] (simd_vrf_NUM_REGS16_VEC_WIDTH64_ADDR_WIDTH4)
+                                                          0.00       1.67 r
+  u_riscv_core/u_simd_accelerator/U184/Y (AO22X1_HVT)     0.11       1.78 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/vec_a_i[17] (simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64)
+                                                          0.00       1.78 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U349/Y (MUX21X1_HVT)
+                                                          0.14       1.92 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U361/Y (XNOR2X2_HVT)
+                                                          0.20       2.13 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U363/Y (NAND2X0_HVT)
+                                                          0.12       2.25 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U364/Y (NBUFFX2_HVT)
+                                                          0.12       2.37 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1767/Y (OAI22X1_HVT)
+                                                          0.12       2.49 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U187/SO (HADDX1_HVT)
+                                                          0.15       2.64 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U79/CO (FADDX1_HVT)
+                                                          0.14       2.78 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U78/CO (FADDX1_HVT)
+                                                          0.14       2.93 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U77/CO (FADDX1_HVT)
+                                                          0.14       3.07 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U76/CO (FADDX1_HVT)
+                                                          0.14       3.21 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U75/CO (FADDX1_HVT)
+                                                          0.14       3.35 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U74/CO (FADDX1_HVT)
+                                                          0.14       3.49 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U73/CO (FADDX1_HVT)
+                                                          0.14       3.64 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U72/CO (FADDX1_HVT)
+                                                          0.14       3.78 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U71/CO (FADDX1_HVT)
+                                                          0.14       3.92 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U70/CO (FADDX1_HVT)
+                                                          0.14       4.06 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U69/CO (FADDX1_HVT)
+                                                          0.14       4.20 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U68/CO (FADDX1_HVT)
+                                                          0.14       4.35 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U67/CO (FADDX1_HVT)
+                                                          0.14       4.49 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U66/CO (FADDX1_HVT)
+                                                          0.14       4.63 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U65/CO (FADDX1_HVT)
+                                                          0.14       4.77 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U64/CO (FADDX1_HVT)
+                                                          0.14       4.92 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U63/CO (FADDX1_HVT)
+                                                          0.14       5.06 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U62/CO (FADDX1_HVT)
+                                                          0.14       5.20 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U61/CO (FADDX1_HVT)
+                                                          0.14       5.34 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U60/CO (FADDX1_HVT)
+                                                          0.14       5.48 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U59/CO (FADDX1_HVT)
+                                                          0.14       5.63 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U58/CO (FADDX1_HVT)
+                                                          0.14       5.77 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U57/CO (FADDX1_HVT)
+                                                          0.14       5.91 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U56/CO (FADDX1_HVT)
+                                                          0.14       6.05 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U55/CO (FADDX1_HVT)
+                                                          0.14       6.19 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U54/CO (FADDX1_HVT)
+                                                          0.14       6.34 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U53/CO (FADDX1_HVT)
+                                                          0.14       6.48 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U52/S (FADDX1_HVT)
+                                                          0.24       6.71 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1505/Y (INVX0_HVT)
+                                                          0.04       6.76 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1506/Y (NAND3X0_HVT)
+                                                          0.10       6.86 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1514/Y (NAND2X0_HVT)
+                                                          0.08       6.94 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U48/Y (XOR2X1_HVT)
+                                                          0.19       7.13 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1515/Y (XOR2X1_HVT)
+                                                          0.16       7.30 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U45/Y (XNOR2X1_HVT)
+                                                          0.17       7.47 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1532/Y (INVX0_HVT)
+                                                          0.04       7.51 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U44/Y (NAND3X0_RVT)
+                                                          0.20       7.71 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U43/Y (INVX2_HVT)
+                                                          0.16       7.87 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1966/Y (OR3X1_HVT)
+                                                          0.16       8.02 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[2].u_mac_lane/acc_q_reg[8]/D (DFFARX1_HVT)
+                                                          0.00       8.02 r
+  data arrival time                                                  8.02
+
+  clock clk (rise edge)                                  10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.20       9.80
+  u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[2].u_mac_lane/acc_q_reg[8]/CLK (DFFARX1_HVT)
+                                                          0.00       9.80 r
+  library setup time                                     -0.08       9.72
+  data required time                                                 9.72
+  --------------------------------------------------------------------------
+  data required time                                                 9.72
+  data arrival time                                                 -8.02
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.70
+
+
+  Startpoint: u_riscv_core/rs1_addr_ex_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[2].u_mac_lane/acc_q_reg[10]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  riscv_core_dcache_top
+                     2000000               saed32hvt_ss0p95v125c
+  riscv_core         70000                 saed32hvt_ss0p95v125c
+  simd_accelerator_top
+                     35000                 saed32hvt_ss0p95v125c
+  simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64
+                     16000                 saed32hvt_ss0p95v125c
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  u_riscv_core/rs1_addr_ex_reg[0]/CLK (DFFARX1_HVT)       0.00 #     0.00 r
+  u_riscv_core/rs1_addr_ex_reg[0]/Q (DFFARX1_HVT)         0.32       0.32 f
+  u_riscv_core/U304/Y (XOR2X1_HVT)                        0.19       0.51 r
+  u_riscv_core/U306/Y (AND3X1_HVT)                        0.11       0.62 r
+  u_riscv_core/U309/Y (AND3X1_HVT)                        0.09       0.71 r
+  u_riscv_core/U82/Y (NAND3X0_RVT)                        0.10       0.81 f
+  u_riscv_core/U74/Y (INVX1_HVT)                          0.07       0.88 r
+  u_riscv_core/U69/Y (INVX2_RVT)                          0.08       0.97 f
+  u_riscv_core/U350/Y (OAI22X1_HVT)                       0.12       1.09 r
+  u_riscv_core/U64/Y (AOI21X1_HVT)                        0.13       1.22 f
+  u_riscv_core/U49/Y (INVX4_HVT)                          0.08       1.30 r
+  u_riscv_core/u_simd_accelerator/scalar_in1_i[17] (simd_accelerator_top)
+                                                          0.00       1.30 r
+  u_riscv_core/u_simd_accelerator/U83/Y (AO22X1_HVT)      0.21       1.51 r
+  u_riscv_core/u_simd_accelerator/u_vrf/wdata_i[17] (simd_vrf_NUM_REGS16_VEC_WIDTH64_ADDR_WIDTH4)
+                                                          0.00       1.51 r
+  u_riscv_core/u_simd_accelerator/u_vrf/U410/Y (AO22X1_HVT)
+                                                          0.16       1.67 r
+  u_riscv_core/u_simd_accelerator/u_vrf/rdata_a_o[17] (simd_vrf_NUM_REGS16_VEC_WIDTH64_ADDR_WIDTH4)
+                                                          0.00       1.67 r
+  u_riscv_core/u_simd_accelerator/U184/Y (AO22X1_HVT)     0.11       1.78 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/vec_a_i[17] (simd_mac_engine_NUM_LANES4_ACC_WIDTH32_VEC_WIDTH64)
+                                                          0.00       1.78 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U349/Y (MUX21X1_HVT)
+                                                          0.14       1.92 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U361/Y (XNOR2X2_HVT)
+                                                          0.20       2.13 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U363/Y (NAND2X0_HVT)
+                                                          0.12       2.25 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U364/Y (NBUFFX2_HVT)
+                                                          0.12       2.37 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1767/Y (OAI22X1_HVT)
+                                                          0.12       2.49 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U187/SO (HADDX1_HVT)
+                                                          0.15       2.64 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U79/CO (FADDX1_HVT)
+                                                          0.14       2.78 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U78/CO (FADDX1_HVT)
+                                                          0.14       2.93 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U77/CO (FADDX1_HVT)
+                                                          0.14       3.07 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U76/CO (FADDX1_HVT)
+                                                          0.14       3.21 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U75/CO (FADDX1_HVT)
+                                                          0.14       3.35 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U74/CO (FADDX1_HVT)
+                                                          0.14       3.49 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U73/CO (FADDX1_HVT)
+                                                          0.14       3.64 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U72/CO (FADDX1_HVT)
+                                                          0.14       3.78 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U71/CO (FADDX1_HVT)
+                                                          0.14       3.92 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U70/CO (FADDX1_HVT)
+                                                          0.14       4.06 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U69/CO (FADDX1_HVT)
+                                                          0.14       4.20 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U68/CO (FADDX1_HVT)
+                                                          0.14       4.35 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U67/CO (FADDX1_HVT)
+                                                          0.14       4.49 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U66/CO (FADDX1_HVT)
+                                                          0.14       4.63 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U65/CO (FADDX1_HVT)
+                                                          0.14       4.77 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U64/CO (FADDX1_HVT)
+                                                          0.14       4.92 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U63/CO (FADDX1_HVT)
+                                                          0.14       5.06 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U62/CO (FADDX1_HVT)
+                                                          0.14       5.20 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U61/CO (FADDX1_HVT)
+                                                          0.14       5.34 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U60/CO (FADDX1_HVT)
+                                                          0.14       5.48 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U59/CO (FADDX1_HVT)
+                                                          0.14       5.63 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U58/CO (FADDX1_HVT)
+                                                          0.14       5.77 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U57/CO (FADDX1_HVT)
+                                                          0.14       5.91 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U56/CO (FADDX1_HVT)
+                                                          0.14       6.05 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U55/CO (FADDX1_HVT)
+                                                          0.14       6.19 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U54/CO (FADDX1_HVT)
+                                                          0.14       6.34 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U53/CO (FADDX1_HVT)
+                                                          0.14       6.48 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/DP_OP_49J6_128_6826/U52/S (FADDX1_HVT)
+                                                          0.24       6.71 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1505/Y (INVX0_HVT)
+                                                          0.04       6.76 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1506/Y (NAND3X0_HVT)
+                                                          0.10       6.86 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1514/Y (NAND2X0_HVT)
+                                                          0.08       6.94 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U48/Y (XOR2X1_HVT)
+                                                          0.19       7.13 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1515/Y (XOR2X1_HVT)
+                                                          0.16       7.30 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U45/Y (XNOR2X1_HVT)
+                                                          0.17       7.47 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1532/Y (INVX0_HVT)
+                                                          0.04       7.51 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U44/Y (NAND3X0_RVT)
+                                                          0.20       7.71 f
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U43/Y (INVX2_HVT)
+                                                          0.16       7.87 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/U1971/Y (OR3X1_HVT)
+                                                          0.16       8.02 r
+  u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[2].u_mac_lane/acc_q_reg[10]/D (DFFARX1_HVT)
+                                                          0.00       8.02 r
+  data arrival time                                                  8.02
+
+  clock clk (rise edge)                                  10.00      10.00
+  clock network delay (ideal)                             0.00      10.00
+  clock uncertainty                                      -0.20       9.80
+  u_riscv_core/u_simd_accelerator/u_mac_engine/GEN_LANES[2].u_mac_lane/acc_q_reg[10]/CLK (DFFARX1_HVT)
+                                                          0.00       9.80 r
+  library setup time                                     -0.08       9.72
+  data required time                                                 9.72
+  --------------------------------------------------------------------------
+  data required time                                                 9.72
+  data arrival time                                                 -8.02
+  --------------------------------------------------------------------------
+  slack (MET)                                                        1.70
+
+
+1
