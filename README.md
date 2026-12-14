@@ -79,6 +79,19 @@ counts. Overall PG connectivity is therefore not claimed as clean.
 | Signal routing | Not claimed complete |
 | Post-layout STA | Not claimed complete |
 
+## Physical Design Scripts
+
+ICC2 Tcl automation scripts (Synopsys IC Compiler II `U-2022.12-SP3`) are located under `physical_design/scripts/`:
+
+- `00_setup.tcl` — Creates the ICC2 NDM library, reads synthesized Verilog and SDC constraints (`riscv_core_dcache_top`), and saves the initial setup checkpoint.
+- `01_floorplan_v3.tcl` — Initializes a 1:1 rectangular core floorplan at 60% target utilization with 50 um core-to-IO offsets.
+- `02_powerplan.tcl` — Builds M8/M9 power rings and mesh straps plus M1 standard-cell rails, followed by `check_pg_connectivity` and `check_pg_drc`.
+- `07_run_remaining_flow.tcl` — Checkpoint-safe resume driver (`riscv_core_dcache_top_pgnet_fixed`) with unplaced-cell and return-code guards before CTS/routing.
+- `08_diagnose_place_setup.tcl` — Extracts `report_scenarios`, `report_clocks`, `report_qor`, and `report_timing` snapshots for placement debug.
+- `09_master_remaining_flow.tcl` — Diagnostic master driver enforcing parasitic layer-mapping validation prior to `place_opt`.
+
+*Note: Proprietary foundry PDK decks (`.ndm`, `.tluplus`, `.db`, `.lib`, `.gds`) are excluded from this repository. Update library paths to match your local lab SAED32 environment before running.*
+
 ## Tools
 
 - SystemVerilog
